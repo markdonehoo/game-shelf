@@ -4,6 +4,11 @@ import { wavelengthGame } from './wavelength';
 import { chronoLineGame } from './chrono-line';
 import { teaTimeWhodunitGame } from './tea-time-whodunit';
 import { cryptogramPostcardsGame } from './cryptogram-postcards';
+import { postmarkUsaGame } from './postmark-usa';
+import { foldingStoryGame } from './folding-story';
+import { cozyMiniCrosswordsGame } from './cozy-mini-crosswords';
+import { telephoneSketchbookGame } from './telephone-sketchbook';
+import { parlorSolitaireGame } from './parlor-solitaire';
 
 /**
  * Central Game Registry for Game Shelf.
@@ -16,6 +21,11 @@ export const GAME_REGISTRY: readonly GameDefinition[] = [
   chronoLineGame,
   teaTimeWhodunitGame,
   cryptogramPostcardsGame,
+  postmarkUsaGame,
+  foldingStoryGame,
+  cozyMiniCrosswordsGame,
+  telephoneSketchbookGame,
+  parlorSolitaireGame,
 ];
 
 export function getGameById(id: string): GameDefinition | undefined {

@@ -17,6 +17,19 @@ export default defineConfig(({ mode }) => {
           if (id.includes('word-hive/data/')) {
             return 'word-hive-data';
           }
+          if (
+            id.includes('postmark-usa/data/') ||
+            id.includes('tea-time-whodunit/data/') ||
+            id.includes('chrono-line/data/') ||
+            id.includes('cryptogram-postcards/data/') ||
+            id.includes('wavelength/data/') ||
+            id.includes('folding-story/data/') ||
+            id.includes('cozy-mini-crosswords/data/') ||
+            id.includes('telephone-sketchbook/data/') ||
+            id.includes('parlor-solitaire/data/')
+          ) {
+            return 'games-data';
+          }
           if (id.includes('node_modules/react')) {
             return 'react-vendor';
           }

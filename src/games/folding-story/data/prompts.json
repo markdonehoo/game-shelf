@@ -1,0 +1,290 @@
+[
+  {
+    "id": "fs-01",
+    "title": "A Regency Dinner Party Goes Wrong",
+    "genre": "Historical",
+    "openingLine": "Lady Featherstone had barely rung the silver dinner bell when the prized roast pheasant mysteriously rolled off the platter and straight under the Duke’s chair."
+  },
+  {
+    "id": "fs-02",
+    "title": "The Worst Family Road Trip",
+    "genre": "Family Comedy",
+    "openingLine": "Three hours into our scenic cross-country drive, Dad proudly announced he had found a 'shortcut' that wasn’t actually on any map."
+  },
+  {
+    "id": "fs-03",
+    "title": "A Mystery at the County Fair",
+    "genre": "Mystery",
+    "openingLine": "Right before the blue-ribbon pie judging began, someone replaced Grandma’s famous apple pie with a suspiciously cheerful cardboard replica."
+  },
+  {
+    "id": "fs-04",
+    "title": "The Cat Who Ran for Mayor",
+    "genre": "Whimsical",
+    "openingLine": "Nobody expected Barnaby the orange tabby to win the town hall debate, especially since his entire campaign platform consisted of longer afternoon naps."
+  },
+  {
+    "id": "fs-05",
+    "title": "Lost in the Smithsonian After Dark",
+    "genre": "Cozy Adventure",
+    "openingLine": "We only ducked behind the giant wooly mammoth to tie our shoelaces, and when we stood back up, the museum lights clicked off and the doors locked."
+  },
+  {
+    "id": "fs-06",
+    "title": "The Great Sourdough Starter Escape",
+    "genre": "Family Comedy",
+    "openingLine": "Aunt Martha warned us not to feed her twenty-year-old sourdough starter twice in one day, yet by breakfast it had opened the pantry door by itself."
+  },
+  {
+    "id": "fs-07",
+    "title": "Tea with a Time Traveler",
+    "genre": "Historical",
+    "openingLine": "The polite gentleman who stepped out of our garden shed asked for the year, checked his brass pocket watch, and murmured, 'Oh dear, I’ve missed the 1893 World’s Fair again.'"
+  },
+  {
+    "id": "fs-08",
+    "title": "The Suspiciously Talented Parrot",
+    "genre": "Whimsical",
+    "openingLine": "Everything was peaceful at the seaside bed-and-breakfast until the lobby parrot began giving shockingly accurate stock market advice to the guests."
+  },
+  {
+    "id": "fs-09",
+    "title": "A Mix-Up on the Midnight Train",
+    "genre": "Mystery",
+    "openingLine": "When I opened my vintage leather suitcase in the sleeper car, my sweaters were gone—replaced by three brass teapots and a map of Venice."
+  },
+  {
+    "id": "fs-10",
+    "title": "Grandpa’s Secret Attic Invention",
+    "genre": "Cozy Adventure",
+    "openingLine": "Hidden under a quilt in the attic sat a gleaming copper contraption labeled 'DO NOT PRESS BEFORE TEA,' which naturally someone immediately pressed."
+  },
+  {
+    "id": "fs-11",
+    "title": "The Overly Competitive Book Club",
+    "genre": "Family Comedy",
+    "openingLine": "It was supposed to be a gentle discussion of Jane Austen, right up until Mrs. Henderson unveiled a four-foot whiteboard and a laser pointer."
+  },
+  {
+    "id": "fs-12",
+    "title": "The Lighthouse Keeper’s Unusual Visitor",
+    "genre": "Cozy Adventure",
+    "openingLine": "During the foggiest autumn evening of the decade, a tiny wooden rowboat bumped against the lighthouse dock carrying nothing but a brass lantern and a very dignified pelican."
+  },
+  {
+    "id": "fs-13",
+    "title": "The Day the GPS Got Dramatic",
+    "genre": "Travel",
+    "openingLine": "Instead of telling us to turn left on Main Street, our car’s navigation voice sighed deeply and asked if we were truly sure about our life choices."
+  },
+  {
+    "id": "fs-14",
+    "title": "The Haunted Antique Teacup",
+    "genre": "Mystery",
+    "openingLine": "Every time someone poured Earl Grey into the blue-and-white flea market teacup, a polite Victorian voice whispered, 'Needs one more lump of sugar.'"
+  },
+  {
+    "id": "fs-15",
+    "title": "Operation: Squirrel-Proof Birdfeeder",
+    "genre": "Family Comedy",
+    "openingLine": "We spent four weekends engineering an impenetrable fortress of a birdfeeder, only to watch a chubby gray squirrel arrive wearing what looked suspiciously like a tiny toolbelt."
+  },
+  {
+    "id": "fs-16",
+    "title": "The Secret Room Behind the Bookshelf",
+    "genre": "Cozy Adventure",
+    "openingLine": "While reaching for a dusty encyclopedia at the village library, I accidentally tugged a false spine and heard a gentle click behind the wall."
+  },
+  {
+    "id": "fs-17",
+    "title": "A Balloon Ride Over the Wrong Town",
+    "genre": "Travel",
+    "openingLine": "Our hot-air balloon pilot squinted through his binoculars at the cows below and cheerfully remarked, 'Well, good news—we’re definitely still in the Northern Hemisphere!'"
+  },
+  {
+    "id": "fs-18",
+    "title": "The Dog Who Joined the Symphony",
+    "genre": "Whimsical",
+    "openingLine": "No one knew how a golden retriever in a red bow tie slipped onto the concert hall stage, yet he waited for the conductor’s downbeat with absolute professionalism."
+  },
+  {
+    "id": "fs-19",
+    "title": "The Holiday Fruitcake That Refused to Leave",
+    "genre": "Family Comedy",
+    "openingLine": "For twelve consecutive Decembers, the same unmistakably heavy tin of fruitcake had been quietly regifted across our family—until this year it arrived with a passport stamp."
+  },
+  {
+    "id": "fs-20",
+    "title": "The Postman Who Delivered Yesterday’s Letters",
+    "genre": "Historical",
+    "openingLine": "Sitting right on top of the electric bill was a yellowing envelope postmarked 1924, addressed to our exact house and sealed with green wax."
+  },
+  {
+    "id": "fs-21",
+    "title": "Chaos at the Botanical Conservatory",
+    "genre": "Whimsical",
+    "openingLine": "The rare midnight orchid only blooms once every fifty years, which made it rather awkward when it chose that exact moment to sneeze."
+  },
+  {
+    "id": "fs-22",
+    "title": "The Accidental Cruise Ship Captain",
+    "genre": "Travel",
+    "openingLine": "I merely stepped onto the bridge to return a dropped pair of sunglasses, and somehow five minutes later everyone was asking me where we should sail for lunch."
+  },
+  {
+    "id": "fs-23",
+    "title": "The Case of the Missing Croquet Ball",
+    "genre": "Mystery",
+    "openingLine": "All six lawn guests swore they watched the striped red croquet ball roll into the hydrangea bush, yet only a shiny brass key rolled back out."
+  },
+  {
+    "id": "fs-24",
+    "title": "A Very Polite Burglar",
+    "genre": "Mystery",
+    "openingLine": "The morning after the mysterious break-in, nothing was missing from the kitchen—except all our spice jars had been alphabetized and someone left a recipe for lemon scones."
+  },
+  {
+    "id": "fs-25",
+    "title": "The Great Neighborhood Garage Sale",
+    "genre": "Family Comedy",
+    "openingLine": "We put a $5 sticker on the wobbly brass lamp we’d been trying to donate for years, right before three rival antique dealers dove across the driveway for it."
+  },
+  {
+    "id": "fs-26",
+    "title": "Snowed In at a Cozy Mountain Inn",
+    "genre": "Cozy Adventure",
+    "openingLine": "With six feet of snow drifting past the parlor windows, the innkeeper placed a glowing tin box on the hearth and said, 'Well, I suppose we’d better tell you about the legend.'"
+  },
+  {
+    "id": "fs-27",
+    "title": "The Bakery That Only Opened at Midnight",
+    "genre": "Whimsical",
+    "openingLine": "We had walked down Elm Street a hundred times without noticing the tiny blue door—until the scent of warm cardamom buns drifted out under the moonlight."
+  },
+  {
+    "id": "fs-28",
+    "title": "The Tour Guide Who Made Everything Up",
+    "genre": "Travel",
+    "openingLine": "Our historic walking tour started out normal enough, until the guide pointed at a perfectly ordinary fire hydrant and solemnly called it 'George Washington’s favorite hat rack.'"
+  },
+  {
+    "id": "fs-29",
+    "title": "The Victorian Ghost Who Hated Clutter",
+    "genre": "Historical",
+    "openingLine": "Moving into the 1880s farmhouse was a dream, except every time we left our shoes in the hallway, an invisible hand neatly lined them up by color."
+  },
+  {
+    "id": "fs-30",
+    "title": "The Great Pumpkin Heist of Autumn Lane",
+    "genre": "Mystery",
+    "openingLine": "At dawn on October 30th, every single porch pumpkin on the block had been gently arranged into a neat circle around the neighborhood fountain."
+  },
+  {
+    "id": "fs-31",
+    "title": "When the Family Reunion Met the Wrong Tour Bus",
+    "genre": "Family Comedy",
+    "openingLine": "Uncle Jerry enthusiastically hugged four complete strangers in matching yellow visors before realizing they were a visiting polka band from Milwaukee."
+  },
+  {
+    "id": "fs-32",
+    "title": "The Message Inside the Beach Glass Bottle",
+    "genre": "Cozy Adventure",
+    "openingLine": "At low tide, the sea-green glass bottle clinked against my sneaker, holding a neatly folded watercolor map marked with a tiny golden teacup."
+  },
+  {
+    "id": "fs-33",
+    "title": "The World’s Most Overprepared Camper",
+    "genre": "Travel",
+    "openingLine": "Everyone else brought a sleeping bag and a flashlight to Yellowstone, whereas Cousin Arthur arrived with a folding espresso bar and a tuxedo 'just in case.'"
+  },
+  {
+    "id": "fs-34",
+    "title": "The Clockmaker’s Extra Hour",
+    "genre": "Whimsical",
+    "openingLine": "When Mr. Aldridge wound the grandfather clock backwards by accident, the entire village enjoyed an extra sixty minutes of sunny Saturday afternoon."
+  },
+  {
+    "id": "fs-35",
+    "title": "A Stowaway in the Picnic Basket",
+    "genre": "Family Comedy",
+    "openingLine": "We spread our gingham blanket beside the lake and lifted the wicker lid, only to make direct eye contact with a very unapologetic raccoon holding a cucumber sandwich."
+  },
+  {
+    "id": "fs-36",
+    "title": "The Duchess’s Runaway Hat",
+    "genre": "Historical",
+    "openingLine": "A mischievous spring breeze lifted the Duchess’s feathered bonnet straight off the grandstand and sent it sailing cleanly onto the head of a startled carriage horse."
+  },
+  {
+    "id": "fs-37",
+    "title": "The Mystery of the Singing Kettle",
+    "genre": "Whimsical",
+    "openingLine": "Instead of whistling when the water boiled, our thrifted copper kettle burst into a surprisingly pitch-perfect rendition of 'The Blue Danube.'"
+  },
+  {
+    "id": "fs-38",
+    "title": "The Airport Lounge Mix-Up",
+    "genre": "Travel",
+    "openingLine": "Waiting out a two-hour flight delay, I accidentally grabbed the identical blue carry-on beside mine—and discovered a sparkling tiara resting on top of the socks."
+  },
+  {
+    "id": "fs-39",
+    "title": "The Secret Society of Garden Gnomes",
+    "genre": "Whimsical",
+    "openingLine": "I could have sworn our porcelain garden gnome was holding a tiny fishing pole yesterday, yet this morning he was holding a miniature clipboard and staring at the tomatoes."
+  },
+  {
+    "id": "fs-40",
+    "title": "The World’s Longest Board Game Night",
+    "genre": "Family Comedy",
+    "openingLine": "At 11:45 p.m., Grandma quietly bought both Boardwalk and Park Place, smiled sweetly, and asked if anyone would like a fresh pot of decaf."
+  },
+  {
+    "id": "fs-41",
+    "title": "A Postcard From a Town That Doesn’t Exist",
+    "genre": "Mystery",
+    "openingLine": "The glossy vintage postcard showed a charming seaside town called 'Periwinkle Cove,' complete with a lighthouse—yet no atlas on Earth had ever heard of it."
+  },
+  {
+    "id": "fs-42",
+    "title": "The Great Pancake Flip of Sunday Morning",
+    "genre": "Family Comedy",
+    "openingLine": "I only meant to toss the blueberry pancake a few inches above the skillet, which still doesn’t explain how it landed squarely on the ceiling fan."
+  },
+  {
+    "id": "fs-43",
+    "title": "The Train Conductor’s Secret Hobby",
+    "genre": "Cozy Adventure",
+    "openingLine": "Halfway across the Rocky Mountains, the conductor paused while punching our tickets to whisper, 'Would you care to see the secret greenhouse in the caboose?'"
+  },
+  {
+    "id": "fs-44",
+    "title": "The Painting That Kept Changing",
+    "genre": "Mystery",
+    "openingLine": "When we hung the quiet pastoral landscape over the mantel on Monday, there were three sheep in the meadow—by Thursday, one of them was wearing a tiny scarf."
+  },
+  {
+    "id": "fs-45",
+    "title": "The 1920s Speakeasy That Served Only Pie",
+    "genre": "Historical",
+    "openingLine": "After tapping three times on the unmarked oak door and whispering 'rhubarb,' we were ushered into the most glamorous secret pie parlour in Chicago."
+  },
+  {
+    "id": "fs-46",
+    "title": "The Cat Who Hijacked a Video Call",
+    "genre": "Family Comedy",
+    "openingLine": "Right in the middle of the big neighborhood committee meeting, Mr. Whiskers trotted across the keyboard, accidentally unmuted the microphone, and demanded dinner."
+  },
+  {
+    "id": "fs-47",
+    "title": "The Floating Bookshop of Willow Harbor",
+    "genre": "Cozy Adventure",
+    "openingLine": "Moored right beside the shrimp boats sat a brightly painted barge stuffed floor-to-ceiling with rare novels, its hand-lettered sign reading: 'Browsers Welcome, Mermaids Half Off.'"
+  },
+  {
+    "id": "fs-48",
+    "title": "The Day Every Umbrella Flew South",
+    "genre": "Whimsical",
+    "openingLine": "At precisely three o’clock during an April drizzle, every umbrella on Main Street gently tugged upward and formed a colorful flock drifting toward the park."
+  }
+]

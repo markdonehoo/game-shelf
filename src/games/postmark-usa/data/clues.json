@@ -1,0 +1,848 @@
+[
+  {
+    "id": "st-al",
+    "stateCode": "AL",
+    "stateName": "Alabama",
+    "subject": "Alabama",
+    "kind": "state",
+    "clues": [
+      "Huntsville’s Marshall Space Flight Center helped engineer the Saturn V rocket that sent Apollo 11 to the Moon.",
+      "Its capital city was the birthplace of the historic bus boycott sparked by Rosa Parks in 1955.",
+      "Known as the Yellowhammer State, it borders Georgia to the east and Mississippi to the west."
+    ],
+    "funFact": "Huntsville earned the nickname 'Rocket City' in the 1950s and is home to the world’s largest spaceflight museum, featuring a full-size Saturn V suspended right overhead."
+  },
+  {
+    "id": "st-ak",
+    "stateCode": "AK",
+    "stateName": "Alaska",
+    "subject": "Alaska",
+    "kind": "state",
+    "clues": [
+      "Purchased in 1867 for just two cents an acre—a deal critics once teased as 'Seward’s Folly.'",
+      "Its capital city of Juneau cannot be reached by road—visitors arrive only by boat or airplane.",
+      "Known as The Last Frontier, it is by far the largest state in the country and sits far to the northwest."
+    ],
+    "funFact": "This vast northern state contains more coastline than all of the other 49 states combined, along with North America’s highest peak, Denali."
+  },
+  {
+    "id": "st-az",
+    "stateCode": "AZ",
+    "stateName": "Arizona",
+    "subject": "Arizona",
+    "kind": "state",
+    "clues": [
+      "Home to the mile-deep Grand Canyon, carved over millions of years by the Colorado River.",
+      "Most of the state stays on Mountain Standard Time year-round and skips Daylight Saving Time.",
+      "Known as the Grand Canyon State, it sits in the Southwest between California and New Mexico."
+    ],
+    "funFact": "The iconic Saguaro cactus—the tallest cactus species in the United States—grows naturally almost exclusively in this state’s Sonoran Desert."
+  },
+  {
+    "id": "st-ar",
+    "stateCode": "AR",
+    "stateName": "Arkansas",
+    "subject": "Arkansas",
+    "kind": "state",
+    "clues": [
+      "In 1832, Congress protected its steaming Hot Springs decades before Yellowstone became a national park.",
+      "It is home to Crater of Diamonds State Park, the only diamond-bearing site in the world open to public digging.",
+      "Known as The Natural State, it sits directly north of Louisiana and south of Missouri."
+    ],
+    "funFact": "At Crater of Diamonds State Park, visitors follow a strict 'finders keepers' policy—over 35,000 genuine diamonds have been unearthed by everyday travelers since 1972!"
+  },
+  {
+    "id": "st-ca",
+    "stateCode": "CA",
+    "stateName": "California",
+    "subject": "California",
+    "kind": "state",
+    "clues": [
+      "The discovery of gleaming gold flakes at Sutter’s Mill in 1848 triggered a famous migration of 'Forty-Niners.'",
+      "It is home to both the tallest living trees on Earth (coastal redwoods) and the lowest point in North America (Death Valley).",
+      "Known as the Golden State, it stretches along the Pacific Coast south of Oregon."
+    ],
+    "funFact": "With nine national parks—including Yosemite, Sequoia, and Joshua Tree—this coastal giant boasts more national parks than any other state."
+  },
+  {
+    "id": "st-co",
+    "stateCode": "CO",
+    "stateName": "Colorado",
+    "subject": "Colorado",
+    "kind": "state",
+    "clues": [
+      "Joined the Union exactly 100 years after the Declaration of Independence was signed.",
+      "Its capital sits exactly one mile above sea level, earning it the nickname the 'Mile High City.'",
+      "Known as the Centennial State, it forms a neat rectangle in the Rockies north of New Mexico and south of Wyoming."
+    ],
+    "funFact": "A brass step on the west side of the State Capitol in Denver marks an elevation of precisely 5,280 feet—though a modern survey later shifted the exact spot three steps higher!"
+  },
+  {
+    "id": "st-ct",
+    "stateCode": "CT",
+    "stateName": "Connecticut",
+    "subject": "Connecticut",
+    "kind": "state",
+    "clues": [
+      "Adopted the Fundamental Orders of 1639, often considered one of the earliest written constitutions in Western history.",
+      "Mark Twain wrote 'Adventures of Huckleberry Finn' in a whimsical Victorian brick home in Hartford.",
+      "Known as the Constitution State, it is a compact New England state tucked between New York and Rhode Island."
+    ],
+    "funFact": "This cozy New England state also lays claim to the first American lollipop, the first telephone book (with just 50 names!), and the beloved PEZ dispenser museum."
+  },
+  {
+    "id": "st-de",
+    "stateCode": "DE",
+    "stateName": "Delaware",
+    "subject": "Delaware",
+    "kind": "state",
+    "clues": [
+      "On December 7, 1787, it became the very first state to ratify the U.S. Constitution.",
+      "Its northern border is uniquely shaped like a 12-mile-radius circular arc drawn around historic New Castle.",
+      "Known as The First State, it is a small coastal Mid-Atlantic state bordering Maryland and Pennsylvania."
+    ],
+    "funFact": "Every single U.S. Presidential Inauguration Parade traditionally places this state’s delegation first in line in honor of its 1787 ratification."
+  },
+  {
+    "id": "st-fl",
+    "stateCode": "FL",
+    "stateName": "Florida",
+    "subject": "Florida",
+    "kind": "state",
+    "clues": [
+      "Founded in 1565, St. Augustine here is the oldest continuously inhabited European-established settlement in the continental U.S.",
+      "Its Space Coast at Cape Canaveral launched Apollo 11, every Space Shuttle, and the James Webb Space Telescope.",
+      "Known as the Sunshine State, it is the long southeastern peninsula extending south from Georgia."
+    ],
+    "funFact": "No matter where you stand anywhere in this sun-drenched peninsula, you are never more than 60 miles away from saltwater."
+  },
+  {
+    "id": "st-ga",
+    "stateCode": "GA",
+    "stateName": "Georgia",
+    "subject": "Georgia",
+    "kind": "state",
+    "clues": [
+      "Founded in 1733 as the last of the original thirteen British colonies, anchored by Savannah’s leafy historic squares.",
+      "Home to the birthplace of Dr. Martin Luther King Jr. and the invention of Coca-Cola in an Atlanta pharmacy.",
+      "Known as the Peach State, it sits along the Atlantic Coast directly north of Florida."
+    ],
+    "funFact": "Savannah’s historic district preserves 22 shaded park squares draped in Spanish moss—one of the earliest and best-preserved city plans in America."
+  },
+  {
+    "id": "st-hi",
+    "stateCode": "HI",
+    "stateName": "Hawaii",
+    "subject": "Hawaii",
+    "kind": "state",
+    "clues": [
+      "Joined the Union in August 1959 as the 50th and newest state.",
+      "It is the only U.S. state with a royal palace—Iolani Palace in Honolulu—and the only one that grows coffee commercially on a large scale.",
+      "Known as the Aloha State, this volcanic island chain sits in the Pacific Ocean (inset at the bottom-left of the map)."
+    ],
+    "funFact": "Because its Mauna Kea volcano rises dramatically from the deep ocean floor, measured base-to-peak it is actually taller than Mount Everest!"
+  },
+  {
+    "id": "st-id",
+    "stateCode": "ID",
+    "stateName": "Idaho",
+    "subject": "Idaho",
+    "kind": "state",
+    "clues": [
+      "Shoshone guide Sacagawea was born near the Salmon River Valley here before joining the Lewis and Clark Expedition.",
+      "Its volcanic soil and sunny days produce roughly a third of all potatoes grown in the United States.",
+      "Known as the Gem State, its tall panhandle sits between Washington/Oregon and Montana/Wyoming."
+    ],
+    "funFact": "Over 70 varieties of precious and semi-precious gemstones—including the rare star garnet—have been discovered in its mountains, inspiring its sparkling nickname."
+  },
+  {
+    "id": "st-il",
+    "stateCode": "IL",
+    "stateName": "Illinois",
+    "subject": "Illinois",
+    "kind": "state",
+    "clues": [
+      "Its largest city unveiled the world’s very first Ferris wheel at the 1893 World’s Columbian Exposition.",
+      "Route 66 officially begins here on Michigan Avenue, and engineers famously reversed its main river’s flow in 1900.",
+      "Known as the Land of Lincoln, it sits in the Midwest on the southern shore of Lake Michigan."
+    ],
+    "funFact": "Abraham Lincoln spent 24 formative years in Springfield as a prairie lawyer before departing by train for the White House in 1861."
+  },
+  {
+    "id": "st-in",
+    "stateCode": "IN",
+    "stateName": "Indiana",
+    "subject": "Indiana",
+    "kind": "state",
+    "clues": [
+      "Since 1911, its capital has hosted the legendary Memorial Day 'Greatest Spectacle in Racing' on a brick-paved oval.",
+      "Its northern dunes along Lake Michigan became one of America’s newest national parks in 2019.",
+      "Known as the Hoosier State, it lies directly between Illinois and Ohio."
+    ],
+    "funFact": "The Indianapolis Motor Speedway still keeps a single yard-wide strip of its original 1909 paving bricks right at the start-finish line—earning it the affectionate name 'The Brickyard.'"
+  },
+  {
+    "id": "st-ia",
+    "stateCode": "IA",
+    "stateName": "Iowa",
+    "subject": "Iowa",
+    "kind": "state",
+    "clues": [
+      "Famous for its iconic covered wooden bridges in Madison County and Grant Wood’s painting 'American Gothic.'",
+      "It is the only state whose eastern and western borders are formed entirely by major rivers—the Mississippi and the Missouri.",
+      "Known as the Hawkeye State, it sits in the heart of the Midwest south of Minnesota and north of Missouri."
+    ],
+    "funFact": "Every summer since 1973, thousands of cyclists gather here for RAGBRAI—the oldest, largest, and longest recreational bicycle touring event in the world."
+  },
+  {
+    "id": "st-ks",
+    "stateCode": "KS",
+    "stateName": "Kansas",
+    "subject": "Kansas",
+    "kind": "state",
+    "clues": [
+      "Aviation pioneer Amelia Earhart was born in the river town of Atchison here in 1897.",
+      "A small town near Lebanon marks the exact geographic center of the 48 contiguous United States.",
+      "Known as the Sunflower State, it sits right in the center of the Great Plains south of Nebraska."
+    ],
+    "funFact": "Thanks to L. Frank Baum’s classic story, this prairie state’s name is forever linked with Dorothy, Toto, and the comforting phrase 'There’s no place like home.'"
+  },
+  {
+    "id": "st-ky",
+    "stateCode": "KY",
+    "stateName": "Kentucky",
+    "subject": "Kentucky",
+    "kind": "state",
+    "clues": [
+      "Home to Mammoth Cave, the longest known underground cave system anywhere on Earth.",
+      "Every first Saturday in May since 1875, spectators don festive hats at Churchill Downs for 'the most exciting two minutes in sports.'",
+      "Known as the Bluegrass State, it sits directly north of Tennessee and south of the Ohio River."
+    ],
+    "funFact": "The bluegrass that gave this state its famous name is actually green—its tiny spring flower buds simply give rolling pastures a soft bluish shimmer in morning light."
+  },
+  {
+    "id": "st-la",
+    "stateCode": "LA",
+    "stateName": "Louisiana",
+    "subject": "Louisiana",
+    "kind": "state",
+    "clues": [
+      "Its namesake 1803 land purchase from France doubled the entire territory of the young United States.",
+      "Birthplace of jazz, beignets, zydeco music, and the only state divided into 'parishes' instead of counties.",
+      "Known as the Pelican State, its boot-shaped coastline sits on the Gulf of Mexico east of Texas."
+    ],
+    "funFact": "New Orleans’s historic St. Charles Streetcar has been clanging past live oaks and porches since 1835, making it the oldest continuously operating streetcar line in the world."
+  },
+  {
+    "id": "st-me",
+    "stateCode": "ME",
+    "stateName": "Maine",
+    "subject": "Maine",
+    "kind": "state",
+    "clues": [
+      "Cadillac Mountain here is the first place in the United States to catch the morning sunrise during autumn and winter.",
+      "It is the only state in the country that borders just one other U.S. state—and supplies about 90% of the nation’s lobster.",
+      "Known as the Pine Tree State, it occupies the far northeastern tip of New England."
+    ],
+    "funFact": "Its rugged rocky coast is dotted with more than 65 historic lighthouses—including the much-photographed Portland Head Light, commissioned by George Washington in 1791."
+  },
+  {
+    "id": "st-md",
+    "stateCode": "MD",
+    "stateName": "Maryland",
+    "subject": "Maryland",
+    "kind": "state",
+    "clues": [
+      "Watching Fort McHenry endure an overnight bombardment in Baltimore Harbor inspired Francis Scott Key to write our national anthem.",
+      "Home to the U.S. Naval Academy in Annapolis and famous Chesapeake Bay blue crabs.",
+      "Known as the Old Line State, it wraps around the Chesapeake Bay just north of Virginia."
+    ],
+    "funFact": "In 1962, it became the only U.S. state to adopt jousting as its official state sport—a graceful medieval ring-spearing tradition kept alive at county fairs."
+  },
+  {
+    "id": "st-ma",
+    "stateCode": "MA",
+    "stateName": "Massachusetts",
+    "subject": "Massachusetts",
+    "kind": "state",
+    "clues": [
+      "Site of the Mayflower’s landing in 1620, the Boston Tea Party, and the opening battles of the American Revolution.",
+      "Both basketball and the chocolate chip cookie were invented right here!",
+      "Known as the Bay State, its distinctive curved peninsula of Cape Cod juts into the Atlantic south of New Hampshire."
+    ],
+    "funFact": "From Louisa May Alcott’s Orchard House to Thoreau’s Walden Pond, the small town of Concord here hosted one of the greatest literary circles in American history."
+  },
+  {
+    "id": "st-mi",
+    "stateCode": "MI",
+    "stateName": "Michigan",
+    "subject": "Michigan",
+    "kind": "state",
+    "clues": [
+      "Henry Ford’s moving assembly line near Detroit put everyday Americans on wheels with the Model T.",
+      "Uniquely split into two peninsulas joined by the five-mile-long Mackinac Bridge, touching four of the five Great Lakes.",
+      "Known as the Great Lakes State (and the Wolverine State), its lower peninsula famously looks like a warm winter mitten."
+    ],
+    "funFact": "Car-free Mackinac Island here banned motorized vehicles back in 1898—to this day, visitors explore its Victorian cottages and fudge shops strictly by bicycle or horse-drawn carriage."
+  },
+  {
+    "id": "st-mn",
+    "stateCode": "MN",
+    "stateName": "Minnesota",
+    "subject": "Minnesota",
+    "kind": "state",
+    "clues": [
+      "The mighty Mississippi River begins here at Lake Itasca as a calm stream narrow enough to step right across.",
+      "Cartoonist Charles M. Schulz grew up in St. Paul, and rollerblades, Post-it Notes, and Bundt pans were all born here.",
+      "Known as the Land of 10,000 Lakes, it sits in the Upper Midwest west of Wisconsin."
+    ],
+    "funFact": "Its famous nickname is actually a modest understatement—surveyors count 11,842 lakes of ten acres or more sparkling across the state!"
+  },
+  {
+    "id": "st-ms",
+    "stateCode": "MS",
+    "stateName": "Mississippi",
+    "subject": "Mississippi",
+    "kind": "state",
+    "clues": [
+      "Widely celebrated as the 'Birthplace of America’s Music,' where Delta blues took root along Highway 61.",
+      "President Theodore Roosevelt’s refusal to shoot a bear cub during a 1902 hunt near Onward inspired the beloved teddy bear.",
+      "Known as the Magnolia State, it sits along the river of the same name between Louisiana and Alabama."
+    ],
+    "funFact": "From William Faulkner’s Rowan Oak to Eudora Welty’s garden home in Jackson, this river state has nurtured an extraordinary legacy of Pulitzer Prize-winning writers."
+  },
+  {
+    "id": "st-mo",
+    "stateCode": "MO",
+    "stateName": "Missouri",
+    "subject": "Missouri",
+    "kind": "state",
+    "clues": [
+      "Its 630-foot stainless steel Gateway Arch marks the historic starting point of the Lewis and Clark Expedition.",
+      "At the 1904 St. Louis World’s Fair, waffle ice cream cones and iced tea swept the nation—and pre-sliced bread debuted in Chillicothe in 1928.",
+      "Known as the Show-Me State, it borders eight different states right in the middle of the country."
+    ],
+    "funFact": "Mark Twain grew up watching paddle-wheel riverboats pass Hannibal along the Mississippi here, turning his childhood adventures into 'Tom Sawyer.'"
+  },
+  {
+    "id": "st-mt",
+    "stateCode": "MT",
+    "stateName": "Montana",
+    "subject": "Montana",
+    "kind": "state",
+    "clues": [
+      "Home to the breathtaking Going-to-the-Sun Road winding across the Continental Divide in Glacier National Park.",
+      "Paleontologists have uncovered some of the world’s richest dinosaur fossils here, including Tyrannosaurus rex skeletons.",
+      "Known as Big Sky Country, it stretches along the Canadian border east of Idaho and north of Wyoming."
+    ],
+    "funFact": "Its sweeping ranches and mountains hold roughly twice as many cattle as human residents, with skies so wide they inspired its iconic nickname."
+  },
+  {
+    "id": "st-ne",
+    "stateCode": "NE",
+    "stateName": "Nebraska",
+    "subject": "Nebraska",
+    "kind": "state",
+    "clues": [
+      "Pioneers traveling the Oregon Trail relied on the towering 300-foot spire of Chimney Rock here as a welcome landmark.",
+      "Arbor Day was founded here in 1872, and Kool-Aid was invented in the town of Hastings in 1927.",
+      "Known as the Cornhusker State, it sits in the Great Plains directly north of Kansas and south of South Dakota."
+    ],
+    "funFact": "Every spring, more than half a million sandhill cranes pause along the Platte River here—one of the greatest wildlife migrations anywhere on Earth."
+  },
+  {
+    "id": "st-nv",
+    "stateCode": "NV",
+    "stateName": "Nevada",
+    "subject": "Nevada",
+    "kind": "state",
+    "clues": [
+      "Admitted to the Union in 1864 following the dazzling Comstock Lode silver discovery.",
+      "Shares the monumental Art Deco Hoover Dam along the Colorado River and the cobalt waters of Lake Tahoe.",
+      "Known as the Silver State, it sits in the Great Basin directly east of California."
+    ],
+    "funFact": "Though famous for desert valleys, it is actually the most mountainous state in the lower 48, containing more than 300 distinct mountain ranges!"
+  },
+  {
+    "id": "st-nh",
+    "stateCode": "NH",
+    "stateName": "New Hampshire",
+    "subject": "New Hampshire",
+    "kind": "state",
+    "clues": [
+      "In 1776, it became the very first colony to establish its own state constitution independent of British rule.",
+      "The summit of Mount Washington here once recorded a surface wind gust of 231 mph—and hosts a charming 1869 steam cog railway.",
+      "Known as the Granite State, it sits in New England right between Vermont and Maine."
+    ],
+    "funFact": "Every autumn, leaf-peepers wind along the Kancamagus Highway through its White Mountains, one of the most celebrated fall-foliage drives in America."
+  },
+  {
+    "id": "st-nj",
+    "stateCode": "NJ",
+    "stateName": "New Jersey",
+    "subject": "New Jersey",
+    "kind": "state",
+    "clues": [
+      "Thomas Edison’s famed Menlo Park laboratory here invented the phonograph and practical incandescent light bulb.",
+      "Atlantic City’s colorful street names inspired the classic board game Monopoly, and the world’s first wooden boardwalk opened here in 1870.",
+      "Known as the Garden State, it sits on the Atlantic Coast directly south of New York and east of Pennsylvania."
+    ],
+    "funFact": "Home to more classic chrome-plated diners than anywhere else in the world, it also boasts Cape May’s Victorian seaside cottages and the invention of the transistor at Bell Labs."
+  },
+  {
+    "id": "st-nm",
+    "stateCode": "NM",
+    "stateName": "New Mexico",
+    "subject": "New Mexico",
+    "kind": "state",
+    "clues": [
+      "Its capital of Santa Fe, founded in 1610, is the oldest state capital city in the United States.",
+      "Every October, hundreds of colorful hot-air balloons fill the crisp morning sky over Albuquerque, and painter Georgia O’Keeffe made her home here.",
+      "Known as the Land of Enchantment, it sits in the Southwest between Arizona and Texas."
+    ],
+    "funFact": "It is the only state with an official state question—'Red or Green?'—referring to its beloved roasted chile sauces (say 'Christmas' if you’d like both!)."
+  },
+  {
+    "id": "st-ny",
+    "stateCode": "NY",
+    "stateName": "New York",
+    "subject": "New York",
+    "kind": "state",
+    "clues": [
+      "George Washington took his first presidential oath here in 1789, and the 1848 Seneca Falls Convention launched women’s suffrage upstate.",
+      "Home to Niagara Falls, the Adirondack Mountains, the Erie Canal, and the Statue of Liberty.",
+      "Known as the Empire State, it stretches from the Great Lakes down to Long Island beside Pennsylvania and New England."
+    ],
+    "funFact": "At six million acres, its upstate Adirondack Park is larger than Yellowstone, Everglades, Glacier, and Grand Canyon National Parks combined!"
+  },
+  {
+    "id": "st-nc",
+    "stateCode": "NC",
+    "stateName": "North Carolina",
+    "subject": "North Carolina",
+    "kind": "state",
+    "clues": [
+      "On a windy December morning in 1903, Orville and Wilbur Wright achieved humanity’s first powered airplane flight at Kitty Hawk.",
+      "Home to the scenic Blue Ridge Parkway and Asheville’s grand Biltmore Estate, America’s largest private home.",
+      "Known as the Tar Heel State, it sits on the Atlantic Coast directly south of Virginia."
+    ],
+    "funFact": "Its barrier islands of the Outer Banks feature the tallest brick lighthouse in the United States—the black-and-white spiral-striped Cape Hatteras Lighthouse."
+  },
+  {
+    "id": "st-nd",
+    "stateCode": "ND",
+    "stateName": "North Dakota",
+    "subject": "North Dakota",
+    "kind": "state",
+    "clues": [
+      "Young Theodore Roosevelt ranched in its rugged Badlands here, an experience he credited with inspiring his love of conservation.",
+      "Lewis and Clark spent their cozy first winter along the Missouri River here at Fort Mandan, where they met Sacagawea.",
+      "Known as the Peace Garden State, it sits along the Canadian border west of Minnesota and north of South Dakota."
+    ],
+    "funFact": "Straddling the border with Manitoba sits the International Peace Garden, a lush 2,300-acre floral park celebrating over two centuries of peaceful friendship with Canada."
+  },
+  {
+    "id": "st-oh",
+    "stateCode": "OH",
+    "stateName": "Ohio",
+    "subject": "Ohio",
+    "kind": "state",
+    "clues": [
+      "Birthplace of aviation pioneers Orville Wright and astronauts John Glenn and Neil Armstrong—plus eight U.S. Presidents.",
+      "In 1974, a supermarket in Troy scanned the world’s very first UPC barcode on a pack of Juicy Fruit gum.",
+      "Known as the Buckeye State, it sits south of Lake Erie between Indiana and Pennsylvania."
+    ],
+    "funFact": "A high school student in Lancaster here stitched our current 50-star American flag as a class project in 1958—and President Eisenhower selected his design!"
+  },
+  {
+    "id": "st-ok",
+    "stateCode": "OK",
+    "stateName": "Oklahoma",
+    "subject": "Oklahoma",
+    "kind": "state",
+    "clues": [
+      "Boasts the longest drivable stretch of historic Route 66 of any state, complete with vintage diners and the Blue Whale of Catoosa.",
+      "Its vibrant cultural heritage includes 39 federally recognized Tribal Nations, and the shopping cart was invented in its capital city in 1937!",
+      "Known as the Sooner State, its distinctive panhandle sits directly north of Texas and south of Kansas."
+    ],
+    "funFact": "Grocery owner Sylvan Goldman invented the folding shopping cart here so customers wouldn’t stop shopping once their hand baskets grew heavy—even hiring actors to push them around at first!"
+  },
+  {
+    "id": "st-or",
+    "stateCode": "OR",
+    "stateName": "Oregon",
+    "subject": "Oregon",
+    "kind": "state",
+    "clues": [
+      "Marked the lush green destination for hundreds of thousands of pioneers who journeyed 2,000 miles along its namesake trail.",
+      "Home to Crater Lake—the deepest lake in the United States, famed for its astonishing sapphire-blue water inside an ancient volcano.",
+      "Known as the Beaver State, it sits on the Pacific Northwest coast between Washington and California."
+    ],
+    "funFact": "Its state flag is the only two-sided state flag in America—featuring the state seal on the front and a cheerful golden beaver on the back!"
+  },
+  {
+    "id": "st-pa",
+    "stateCode": "PA",
+    "stateName": "Pennsylvania",
+    "subject": "Pennsylvania",
+    "kind": "state",
+    "clues": [
+      "Both the Declaration of Independence and the U.S. Constitution were signed in Philadelphia’s brick State House.",
+      "Home to the Gettysburg battlefield, Hershey’s chocolate town, and America’s oldest subscription library founded by Benjamin Franklin.",
+      "Known as the Keystone State, it lies between Ohio and New Jersey south of New York."
+    ],
+    "funFact": "William Penn’s peaceful 'City of Brotherly Love' was also where America’s very first zoo, first hospital, and first daily newspaper opened their doors."
+  },
+  {
+    "id": "st-ri",
+    "stateCode": "RI",
+    "stateName": "Rhode Island",
+    "subject": "Rhode Island",
+    "kind": "state",
+    "clues": [
+      "Founded in 1636 by Roger Williams as a sanctuary of religious freedom, and home to Newport’s dazzling Gilded Age seaside mansions.",
+      "Although it is the smallest state in geographic area, it still boasts more than 400 miles of scenic bays and coastline.",
+      "Known as the Ocean State, it is a tiny coastal gem nestled between Connecticut and Massachusetts."
+    ],
+    "funFact": "The Newport Cliff Walk offers a breezy 3.5-mile seaside stroll right between crashing Atlantic waves on one side and historic storybook mansions on the other."
+  },
+  {
+    "id": "st-sc",
+    "stateCode": "SC",
+    "stateName": "South Carolina",
+    "subject": "South Carolina",
+    "kind": "state",
+    "clues": [
+      "Charleston’s pastel-painted Rainbow Row and Fort Sumter sit along one of America’s most historic Atlantic harbors.",
+      "It is home to America’s only commercial tea plantation—growing real Camellia sinensis tea leaves near Charleston!",
+      "Known as the Palmetto State, its triangular coastline sits between North Carolina and Georgia."
+    ],
+    "funFact": "Its graceful Angel Oak near Charleston is estimated to be over 400 years old, with sweeping live-oak limbs shading 17,000 square feet of ground."
+  },
+  {
+    "id": "st-sd",
+    "stateCode": "SD",
+    "stateName": "South Dakota",
+    "subject": "South Dakota",
+    "kind": "state",
+    "clues": [
+      "In the granite Black Hills, four 60-foot presidential portraits gaze over the pines at Mount Rushmore.",
+      "Visitors crossing the prairie love stopping at the quirky roadside Wall Drug and the striped spires of Badlands National Park.",
+      "Known as the Mount Rushmore State, it sits in the Northern Plains directly south of North Dakota and north of Nebraska."
+    ],
+    "funFact": "Each year in Mitchell, artists decorate the world’s only Corn Palace with fresh murals crafted entirely out of naturally colored ears of corn, grains, and native grasses!"
+  },
+  {
+    "id": "st-tn",
+    "stateCode": "TN",
+    "stateName": "Tennessee",
+    "subject": "Tennessee",
+    "kind": "state",
+    "clues": [
+      "Cast the dramatic final deciding vote in 1920 that ratified the 19th Amendment guaranteeing women’s right to vote.",
+      "From Memphis’s Beale Street and Graceland to Nashville’s Grand Ole Opry, its music heritage shaped American song.",
+      "Known as the Volunteer State, it is a long east-west state sitting directly south of Kentucky."
+    ],
+    "funFact": "Along its misty eastern border sits Great Smoky Mountains National Park—the most-visited national park in the entire United States, welcoming over 12 million visitors a year."
+  },
+  {
+    "id": "st-tx",
+    "stateCode": "TX",
+    "stateName": "Texas",
+    "subject": "Texas",
+    "kind": "state",
+    "clues": [
+      "Remembered for the historic 1836 Battle of the Alamo in San Antonio and Houston’s famous 'Mission Control' for NASA.",
+      "Every spring, highways here bloom with brilliant blankets of bluebonnets—a wildflower tradition championed by Lady Bird Johnson.",
+      "Known as the Lone Star State, it is the largest state in the lower 48 along the Gulf Coast and Rio Grande."
+    ],
+    "funFact": "Austin’s Congress Avenue Bridge shelters the largest urban bat colony in North America—on warm summer evenings, over a million bats swoop into the sunset sky!"
+  },
+  {
+    "id": "st-ut",
+    "stateCode": "UT",
+    "stateName": "Utah",
+    "subject": "Utah",
+    "kind": "state",
+    "clues": [
+      "In 1869, the Golden Spike was hammered in at Promontory Summit here, uniting the First Transcontinental Railroad.",
+      "Home to the dramatic 'Mighty Five' red-rock national parks—Zion, Bryce Canyon, Arches, Canyonlands, and Capitol Reef.",
+      "Known as the Beehive State, it sits in the Mountain West between Nevada and Colorado."
+    ],
+    "funFact": "Arches National Park preserves more than 2,000 natural sandstone arches—the densest concentration of natural stone arches anywhere on Earth."
+  },
+  {
+    "id": "st-vt",
+    "stateCode": "VT",
+    "stateName": "Vermont",
+    "subject": "Vermont",
+    "kind": "state",
+    "clues": [
+      "Admitted in 1791 as the 14th state—the very first state added to the Union after the original thirteen colonies.",
+      "Produces more pure maple syrup than any other state, and banned roadside highway billboards back in 1968 to keep its hills scenic!",
+      "Known as the Green Mountain State, it sits in New England right between New York and New Hampshire."
+    ],
+    "funFact": "Montpelier is the smallest state capital in the country by population—and famously the only U.S. state capital without a McDonald’s!"
+  },
+  {
+    "id": "st-va",
+    "stateCode": "VA",
+    "stateName": "Virginia",
+    "subject": "Virginia",
+    "kind": "state",
+    "clues": [
+      "Site of Jamestown (1607), historic Colonial Williamsburg, and the Revolutionary War triumph at Yorktown.",
+      "Eight U.S. Presidents—including Washington, Jefferson, Madison, and Monroe—were born here, earning it 'Mother of Presidents.'",
+      "Known as the Old Dominion, it stretches from the Chesapeake Bay to the Blue Ridge south of Maryland."
+    ],
+    "funFact": "Skyline Drive winds 105 serene miles right along the crest of Shenandoah National Park here, offering 75 scenic overlooks over the Shenandoah Valley."
+  },
+  {
+    "id": "st-wa",
+    "stateCode": "WA",
+    "stateName": "Washington",
+    "subject": "Washington",
+    "kind": "state",
+    "clues": [
+      "Seattle’s futuristic 605-foot Space Needle debuted here for the 1962 World’s Fair, alongside iconic ferryboats crossing Puget Sound.",
+      "Produces more apples than any other state and is home to the misty Hoh Rain Forest and snow-capped Mount Rainier.",
+      "Known as the Evergreen State, it occupies the far northwestern corner of the contiguous United States north of Oregon."
+    ],
+    "funFact": "It is the only state in the Union named after a U.S. President—and its Olympic Peninsula contains one of the quietest temperate rainforests in the Northern Hemisphere."
+  },
+  {
+    "id": "st-wv",
+    "stateCode": "WV",
+    "stateName": "West Virginia",
+    "subject": "West Virginia",
+    "kind": "state",
+    "clues": [
+      "Became a separate state in 1863 during the Civil War, and Mother’s Day was first celebrated at a church in Grafton here in 1908.",
+      "Its dramatic New River Gorge became America’s 63rd National Park in 2020, spanned by a soaring single-arch steel bridge.",
+      "Known as the Mountain State, it lies entirely within the Appalachian Mountains west of Virginia."
+    ],
+    "funFact": "Because it sits wholly inside the Appalachians, its average elevation of 1,500 feet is the highest of any state east of the Mississippi River."
+  },
+  {
+    "id": "st-wi",
+    "stateCode": "WI",
+    "stateName": "Wisconsin",
+    "subject": "Wisconsin",
+    "kind": "state",
+    "clues": [
+      "Famous architect Frank Lloyd Wright built his serene Taliesin estate here, and the first Earth Day was proposed by its Senator Gaylord Nelson.",
+      "America’s Dairyland crafts more than 600 varieties of cheese and is home to the community-owned Green Bay Packers.",
+      "Known as the Badger State, it sits between Lake Michigan and Minnesota north of Illinois."
+    ],
+    "funFact": "The cheerful ice cream sundae is proudly claimed by Two Rivers here—created in 1881 when a soda-fountain customer asked for chocolate syrup poured over plain vanilla ice cream!"
+  },
+  {
+    "id": "st-wy",
+    "stateCode": "WY",
+    "stateName": "Wyoming",
+    "subject": "Wyoming",
+    "kind": "state",
+    "clues": [
+      "In 1869, it became the very first territory in America to grant women the right to vote—and later elected the first female governor.",
+      "Home to Old Faithful geyser, the jagged peaks of Grand Teton, and towering Devils Tower, America’s first National Monument.",
+      "Known as the Equality State, it is a wide rectangular state south of Montana and north of Colorado."
+    ],
+    "funFact": "Though it has the smallest population of all 50 states, its vast plains and parks hold some of the richest intact wildlife ecosystems in North America."
+  },
+
+  {
+    "id": "bonus-yellowstone",
+    "stateCode": "WY",
+    "stateName": "Wyoming",
+    "subject": "Yellowstone National Park",
+    "kind": "park",
+    "clues": [
+      "Signed into law by President Ulysses S. Grant in 1872 as the world’s very first National Park.",
+      "Its Old Faithful geyser erupts roughly twenty times a day alongside rainbow-ringed Grand Prismatic Spring.",
+      "Nearly 96% of this geothermal wonderland lies inside the Equality State, directly south of Montana."
+    ],
+    "funFact": "Containing more than half of all the world’s active geysers, Yellowstone sits atop a vast ancient caldera where bison still roam freely across open valleys."
+  },
+  {
+    "id": "bonus-grand-canyon",
+    "stateCode": "AZ",
+    "stateName": "Arizona",
+    "subject": "Grand Canyon National Park",
+    "kind": "park",
+    "clues": [
+      "President Theodore Roosevelt urged Americans to 'leave it as it is—you cannot improve on it' before Congress made it a National Park in 1919.",
+      "Its layered red and amber canyon walls reveal nearly two billion years of Earth’s geological history.",
+      "Stretching 277 miles across the northern plateau of the Grand Canyon State, east of Nevada."
+    ],
+    "funFact": "Because the canyon is a mile deep, temperatures at the sunny Colorado River floor can be 25 degrees warmer than on the pine-shaded rim above!"
+  },
+  {
+    "id": "bonus-yosemite",
+    "stateCode": "CA",
+    "stateName": "California",
+    "subject": "Yosemite National Park",
+    "kind": "park",
+    "clues": [
+      "Abraham Lincoln signed a landmark 1864 federal grant protecting this granite valley and its giant sequoias during the Civil War.",
+      "Naturalist John Muir championed its towering cliffs of El Capitan, Half Dome, and misty Bridalveil Fall.",
+      "Nestled in the Sierra Nevada mountains of the Golden State, east of San Francisco."
+    ],
+    "funFact": "At 2,425 feet from top to bottom, Yosemite Falls is one of the tallest waterfalls in North America—best heard roaring in late spring snowmelt."
+  },
+  {
+    "id": "bonus-statue-liberty",
+    "stateCode": "NY",
+    "stateName": "New York",
+    "subject": "Statue of Liberty",
+    "kind": "historic",
+    "clues": [
+      "A friendship gift from France dedicated in 1886, designed by Frédéric Auguste Bartholdi with an iron skeleton engineered by Gustave Eiffel.",
+      "Emma Lazarus’s famous sonnet 'Give me your tired, your poor' is inscribed on a bronze plaque inside her pedestal.",
+      "Stands proudly welcoming ships into the harbor of the Empire State."
+    ],
+    "funFact": "For her first twenty years standing in the harbor, Lady Liberty gleamed a warm reddish-brown copper before sea air gently weathered her into her iconic mint-green patina."
+  },
+  {
+    "id": "bonus-smokies",
+    "stateCode": "TN",
+    "stateName": "Tennessee",
+    "subject": "Great Smoky Mountains",
+    "kind": "park",
+    "clues": [
+      "Funded in the 1930s through schoolchild penny drives, state grants, and philanthropy to preserve ancient Appalachian forests.",
+      "Its famous blue-tinted mist comes from natural organic vapor exhaled by millions of dense hillside trees.",
+      "Straddles North Carolina and the Volunteer State—tap the western half famous for Cades Cove and Gatlinburg!"
+    ],
+    "funFact": "Scientists call this lush park the 'Salamander Capital of the World'—more than 30 different species of salamanders live in its mossy mountain streams."
+  },
+  {
+    "id": "bonus-acadia",
+    "stateCode": "ME",
+    "stateName": "Maine",
+    "subject": "Acadia National Park",
+    "kind": "park",
+    "clues": [
+      "Established in 1919 as the very first National Park east of the Mississippi River.",
+      "Visitors bike along 45 miles of car-free stone carriage roads gifted by John D. Rockefeller Jr. and pause for popovers at Jordan Pond House.",
+      "Crowns rugged Mount Desert Island along the rocky Atlantic coast of the Pine Tree State."
+    ],
+    "funFact": "Jordan Pond House has been serving warm, airy popovers with strawberry jam and afternoon tea overlooking the twin Bubble Mountains since the 1890s!"
+  },
+  {
+    "id": "bonus-everglades",
+    "stateCode": "FL",
+    "stateName": "Florida",
+    "subject": "Everglades National Park",
+    "kind": "park",
+    "clues": [
+      "Dedicated by President Truman in 1947 as the first National Park created specifically to protect a living wetland ecosystem.",
+      "Conservationist Marjory Stoneman Douglas affectionately renamed this slow-moving 50-mile-wide waterway the 'River of Grass.'",
+      "Covers the subtropical southern tip of the Sunshine State."
+    ],
+    "funFact": "It is the only place on Earth where both wild alligators and American crocodiles peacefully share the same coastal habitat."
+  },
+  {
+    "id": "bonus-glacier",
+    "stateCode": "MT",
+    "stateName": "Montana",
+    "subject": "Glacier National Park",
+    "kind": "park",
+    "clues": [
+      "Linked with Canada’s Waterton Lakes in 1932 to form the world’s very first International Peace Park.",
+      "Iconic 1930s red 'Jammer' touring buses with roll-back canvas roofs still carry sightseers up its alpine passes.",
+      "Crowns the northern Rocky Mountains of Big Sky Country along the Canadian border."
+    ],
+    "funFact": "Triple Divide Peak inside this park is a true hydrological crown of North America—rain falling there can flow to the Pacific Ocean, the Atlantic Ocean, or Hudson Bay!"
+  },
+  {
+    "id": "bonus-mount-rushmore",
+    "stateCode": "SD",
+    "stateName": "South Dakota",
+    "subject": "Mount Rushmore",
+    "kind": "historic",
+    "clues": [
+      "Sculptor Gutzon Borglum and 400 workers carved these 60-foot granite portraits over fourteen years, finishing in 1941.",
+      "Honors Washington, Jefferson, Theodore Roosevelt, and Lincoln—representing the birth, growth, development, and preservation of the nation.",
+      "Set high in the pine-scented Black Hills of the state sitting directly south of North Dakota."
+    ],
+    "funFact": "Tucked behind Lincoln’s sculpted head lies a hidden granite chamber called the Hall of Records, housing porcelain enamel panels preserving America’s founding documents."
+  },
+  {
+    "id": "bonus-independence-hall",
+    "stateCode": "PA",
+    "stateName": "Pennsylvania",
+    "subject": "Independence Hall",
+    "kind": "historic",
+    "clues": [
+      "In its Assembly Room, delegates debated and adopted the Declaration of Independence in 1776 and drafted the Constitution in 1787.",
+      "The iconic cracked Liberty Bell once hung right in its wooden steeple before moving across the grassy mall.",
+      "Located in the historic heart of Philadelphia inside the Keystone State."
+    ],
+    "funFact": "George Washington’s actual mahogany 'Rising Sun' armchair from the 1787 Constitutional Convention still sits on the Assembly Room dais—Benjamin Franklin famously declared it a rising, not setting, sun."
+  },
+  {
+    "id": "bonus-zion",
+    "stateCode": "UT",
+    "stateName": "Utah",
+    "subject": "Zion National Park",
+    "kind": "park",
+    "clues": [
+      "Elevated to National Park status in 1919 after a scenic tunnel was blasted through towering Navajo sandstone cliffs.",
+      "Adventurous hikers wade straight up the cool Virgin River through 'The Narrows,' where canyon walls rise 1,000 feet overhead.",
+      "Anchors the red-rock southwest corner of the Beehive State, just north of Arizona."
+    ],
+    "funFact": "Because the canyon floor is narrow and peaceful, electric-style shuttle buses replaced private cars in 2000—making birdsong and rushing water easy to hear along the trails."
+  },
+  {
+    "id": "bonus-golden-gate",
+    "stateCode": "CA",
+    "stateName": "California",
+    "subject": "Golden Gate Bridge",
+    "kind": "historic",
+    "clues": [
+      "When it opened in 1937, this 1.7-mile suspension span was the longest and tallest of its kind anywhere in the world.",
+      "Architect Irving Morrow chose its warm 'International Orange' paint so ships could spot it easily through swirling coastal fog.",
+      "Links Marin County to San Francisco along the scenic coast of the Golden State."
+    ],
+    "funFact": "Over 200,000 joyful pedestrians strolled across the bridge on its opening 'Pedestrian Day' before a single car was allowed onto the roadway."
+  },
+  {
+    "id": "bonus-mesa-verde",
+    "stateCode": "CO",
+    "stateName": "Colorado",
+    "subject": "Mesa Verde National Park",
+    "kind": "park",
+    "clues": [
+      "Established in 1906 as the very first National Park created specifically to preserve the works of human history and architecture.",
+      "Protects over 600 remarkable Ancestral Puebloan sandstone cliff dwellings—including the 150-room Cliff Palace.",
+      "Rises high in the sunlit Four Corners region of the Centennial State."
+    ],
+    "funFact": "Built around 1200 CE beneath overhanging canyon alcoves, the cliff dwellings stayed naturally shaded during blazing summers and warmed by low winter sunshine!"
+  },
+  {
+    "id": "bonus-gettysburg",
+    "stateCode": "PA",
+    "stateName": "Pennsylvania",
+    "subject": "Gettysburg National Military Park",
+    "kind": "historic",
+    "clues": [
+      "In November 1863, Abraham Lincoln delivered an immortal 272-word address dedicating the new Soldiers’ National Cemetery here.",
+      "Today, over 1,300 stone monuments, peaceful stone fences, and historic farmhouses dot its rolling hills.",
+      "Located in the southern rolling farmland of the Keystone State, just north of the Maryland border."
+    ],
+    "funFact": "Lincoln’s entire speech lasted barely two minutes—so short that photographers barely finished removing their lens caps before he sat back down!"
+  },
+  {
+    "id": "bonus-carlsbad",
+    "stateCode": "NM",
+    "stateName": "New Mexico",
+    "subject": "Carlsbad Caverns National Park",
+    "kind": "park",
+    "clues": [
+      "Teenage cowboy Jim White explored these glittering limestone chambers by kerosene lantern after spotting a dark swirl of bats rising at dusk.",
+      "Its colossal 'Big Room' is the largest single cave chamber by volume in North America—easily wide enough to fit six football fields.",
+      "Tucked beneath the Guadalupe Mountains in the southern corner of the Land of Enchantment."
+    ],
+    "funFact": "Every summer evening, visitors gather quietly in a stone amphitheater to watch hundreds of thousands of Brazilian free-tailed bats spiral skyward like a living ribbon."
+  }
+]

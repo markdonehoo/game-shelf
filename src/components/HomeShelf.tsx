@@ -46,6 +46,36 @@ const ACCENT_STYLES: Record<
     pill: 'bg-terracotta-soft/80 text-terracotta',
     borderTop: 'bg-terracotta',
   },
+  pine: {
+    badge: 'bg-pine-soft text-pine border-pine/25',
+    button: 'bg-pine text-white hover:bg-pine-hover',
+    pill: 'bg-pine-soft/80 text-pine',
+    borderTop: 'bg-pine',
+  },
+  sepia: {
+    badge: 'bg-sepia-soft text-sepia border-sepia/25',
+    button: 'bg-sepia text-white hover:bg-sepia-hover',
+    pill: 'bg-sepia-soft/80 text-sepia',
+    borderTop: 'bg-sepia',
+  },
+  slate: {
+    badge: 'bg-slate-ink-soft text-slate-ink border-slate-ink/25',
+    button: 'bg-slate-ink text-white hover:bg-slate-ink-hover',
+    pill: 'bg-slate-ink-soft/80 text-slate-ink',
+    borderTop: 'bg-slate-ink',
+  },
+  coral: {
+    badge: 'bg-coral-soft text-coral border-coral/25',
+    button: 'bg-coral text-white hover:bg-coral-hover',
+    pill: 'bg-coral-soft/80 text-coral',
+    borderTop: 'bg-coral',
+  },
+  emerald: {
+    badge: 'bg-emerald-soft text-emerald border-emerald/25',
+    button: 'bg-emerald text-white hover:bg-emerald-hover',
+    pill: 'bg-emerald-soft/80 text-emerald',
+    borderTop: 'bg-emerald',
+  },
 };
 
 function getGreeting(): string {
@@ -197,7 +227,17 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
                             ? 'border-plum-deep/20 bg-plum-soft/65'
                             : game.accent === 'terracotta'
                               ? 'border-terracotta/25 bg-terracotta-soft/65'
-                              : 'border-amber-honey/25 bg-amber-soft/65'
+                              : game.accent === 'pine'
+                                ? 'border-pine/25 bg-pine-soft/65'
+                                : game.accent === 'sepia'
+                                  ? 'border-sepia/25 bg-sepia-soft/65'
+                                  : game.accent === 'slate'
+                                    ? 'border-slate-ink/25 bg-slate-ink-soft/65'
+                                    : game.accent === 'coral'
+                                      ? 'border-coral/25 bg-coral-soft/65'
+                                      : game.accent === 'emerald'
+                                        ? 'border-emerald/25 bg-emerald-soft/65'
+                                        : 'border-amber-honey/25 bg-amber-soft/65'
                     }`}
                   >
                     <div className="font-semibold text-ink">{liveMeta.primary}</div>

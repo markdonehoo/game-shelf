@@ -1,0 +1,3974 @@
+[
+  {
+    "id": "us-01",
+    "puzzleNumber": 1,
+    "title": "Founding Letters",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#MAMA",
+      "#ODOR",
+      "EVADE",
+      "LIME#",
+      "MESS#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "MAMA",
+        "clue": "Affectionate word for Mom"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "ODOR",
+        "clue": "Wafting scent of fresh baking"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "EVADE",
+        "clue": "Cleverly slip past"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "LIME",
+        "clue": "Zesty green cousin of the lemon"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "MESS",
+        "clue": "Flour-dusted kitchen after baking scones"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "MOVIE",
+        "clue": "Classic Saturday matinee at the cinema"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ADAMS",
+        "clue": "Abigail or John of early American history"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "MODES",
+        "clue": "Relaxed and Classic, in a puzzle app"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "ARE",
+        "clue": "'How ___ you?'"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "ELM",
+        "clue": "Graceful shade tree of classic main streets"
+      }
+    ]
+  },
+  {
+    "id": "us-02",
+    "puzzleNumber": 2,
+    "title": "Soaring Emblem",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "SLAB#",
+      "HERE#",
+      "EAGLE",
+      "#DULL",
+      "#SEEM"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "SLAB",
+        "clue": "Thick slice of homemade pie or granite"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "HERE",
+        "clue": "'Wish you were ___!' (classic postcard line)"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "EAGLE",
+        "clue": "Majestic national bird of the United States"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "DULL",
+        "clue": "In need of a pencil sharpener"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "SEEM",
+        "clue": "Appear to be"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "SHE",
+        "clue": "Pronoun for Miss Marple"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "LEADS",
+        "clue": "Promising clues in a detective’s notebook"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ARGUE",
+        "clue": "Have a lively friendly debate"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "BELLE",
+        "clue": "Charming southern hostess or beauty"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "length": 3,
+        "answer": "ELM",
+        "clue": "Graceful shade tree of classic main streets"
+      }
+    ]
+  },
+  {
+    "id": "us-03",
+    "puzzleNumber": 3,
+    "title": "United States",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#MAP#",
+      "FOLIO",
+      "UNION",
+      "REVUE",
+      "#YES#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "MAP",
+        "clue": "Folded travel guide for a road trip"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "FOLIO",
+        "clue": "Large vintage printed book edition"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "UNION",
+        "clue": "United states joined together as one"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "REVUE",
+        "clue": "Lively musical variety show"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "YES",
+        "clue": "Enthusiastic 'I’d love another cup!'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "MONEY",
+        "clue": "Monopoly bills stacked beside the board"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ALIVE",
+        "clue": "Full of energy and bounce"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "PIOUS",
+        "clue": "Deeply devout and reverent"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "FUR",
+        "clue": "Cozy velvet coat on a purring cat"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "ONE",
+        "clue": "Single lump of sugar in a teacup"
+      }
+    ]
+  },
+  {
+    "id": "us-04",
+    "puzzleNumber": 4,
+    "title": "Westward Ho",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "BEG##",
+      "EARLS",
+      "TRAIL",
+      "ALIKE",
+      "##NEW"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "BEG",
+        "clue": "What a hopeful puppy does for treats"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "EARLS",
+        "clue": "British noblemen ranked below dukes"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "TRAIL",
+        "clue": "Scenic Oregon ___ or national park footpath"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "ALIKE",
+        "clue": "Cut from the same cloth"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "length": 3,
+        "answer": "NEW",
+        "clue": "Fresh off the printing press"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "BETA",
+        "clue": "Second letter of the Greek alphabet"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "EARL",
+        "clue": "___ Grey, fragrant bergamot tea"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "GRAIN",
+        "clue": "Amber waves of ___ across the plains"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "LIKE",
+        "clue": "Fond of; similar to"
+      },
+      {
+        "number": 6,
+        "row": 1,
+        "col": 4,
+        "length": 4,
+        "answer": "SLEW",
+        "clue": "A whole joyful bunch ('a ___ of puzzles')"
+      }
+    ]
+  },
+  {
+    "id": "us-05",
+    "puzzleNumber": 5,
+    "title": "Lone Star",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#OBEY",
+      "#MOVE",
+      "TEXAS",
+      "AGED#",
+      "BASE#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "OBEY",
+        "clue": "Follow the rules of the road"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "MOVE",
+        "clue": "Slide a chess piece across the board"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "TEXAS",
+        "clue": "Lone Star State home to the Alamo"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "AGED",
+        "clue": "Matured, like sharp cheddar cheese"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "BASE",
+        "clue": "Home plate or first, in baseball"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "OMEGA",
+        "clue": "Final letter of the Greek alphabet"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "BOXES",
+        "clue": "Board game cases lined up on a shelf"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "EVADE",
+        "clue": "Cleverly slip past"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "YES",
+        "clue": "Enthusiastic 'I’d love another cup!'"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "TAB",
+        "clue": "Browser window marker or cafe bill"
+      }
+    ]
+  },
+  {
+    "id": "us-06",
+    "puzzleNumber": 6,
+    "title": "Pine Tree Coast",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "ERAS#",
+      "LOGO#",
+      "MAINE",
+      "#CLAN",
+      "#HERD"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "ERAS",
+        "clue": "Memorable chapters of history"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "LOGO",
+        "clue": "Signature emblem on a vintage sign"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "MAINE",
+        "clue": "Pine Tree State of lighthouses and Acadia"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "CLAN",
+        "clue": "Close-knit Scottish family group"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "HERD",
+        "clue": "Bison roaming together in Yellowstone"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "ELM",
+        "clue": "Graceful shade tree of classic main streets"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "ROACH",
+        "clue": "Freshwater silver fish in English rivers"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "AGILE",
+        "clue": "Nimble and light on one’s feet"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "SONAR",
+        "clue": "Sound-wave navigator used by ships"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "length": 3,
+        "answer": "END",
+        "clue": "Final page of a cozy story"
+      }
+    ]
+  },
+  {
+    "id": "us-07",
+    "puzzleNumber": 7,
+    "title": "San Antonio Fort",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#DID#",
+      "LEMON",
+      "ALAMO",
+      "WAGED",
+      "#YES#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "DID",
+        "clue": "Accomplished or carried out"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "LEMON",
+        "clue": "Bright citrus slice for iced tea"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ALAMO",
+        "clue": "Historic San Antonio mission to 'remember'"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "WAGED",
+        "clue": "Carried on, as a spirited campaign"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "YES",
+        "clue": "Enthusiastic 'I’d love another cup!'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "DELAY",
+        "clue": "Extra time at the airport gate"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "IMAGE",
+        "clue": "Snapshot inside a vintage postcard"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "DOMES",
+        "clue": "Rounded rooftops like the U.S. Capitol’s"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "LAW",
+        "clue": "Bill signed by the President"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "NOD",
+        "clue": "Polite silent 'yes'"
+      }
+    ]
+  },
+  {
+    "id": "us-08",
+    "puzzleNumber": 8,
+    "title": "Eighteenth President",
+    "theme": "us-history",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#TAB#",
+      "TELLS",
+      "ARGUE",
+      "GRANT",
+      "#YET#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "TAB",
+        "clue": "Browser window marker or cafe bill"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "TELLS",
+        "clue": "Shares a fireside story"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ARGUE",
+        "clue": "Have a lively friendly debate"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "GRANT",
+        "clue": "Ulysses S. ___, Civil War general and 18th president"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "YET",
+        "clue": "'Are we there ___?'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "TERRY",
+        "clue": "Fluffy cotton weave of beach towels"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ALGAE",
+        "clue": "Green pond-dwelling water plants"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "BLUNT",
+        "clue": "Direct and plainspoken"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "TAG",
+        "clue": "Gift label or playground game"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "SET",
+        "clue": "Matching porcelain tea ___"
+      }
+    ]
+  },
+  {
+    "id": "us-09",
+    "puzzleNumber": 9,
+    "title": "Bell of Philadelphia",
+    "theme": "us-history",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###ALL#",
+      "###DIES",
+      "###HANK",
+      "LIBERTY",
+      "ODOR###",
+      "WERE###",
+      "#AND###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 3,
+        "answer": "ALL",
+        "clue": "Every single one ('___ aboard!')"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "DIES",
+        "clue": "Fades out, as an evening campfire"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "HANK",
+        "clue": "Coil of knitting yarn"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "LIBERTY",
+        "clue": "Iconic cracked Bell of Philadelphia"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "ODOR",
+        "clue": "Wafting scent of fresh baking"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "WERE",
+        "clue": "'Wish you ___ here!'"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 1,
+        "length": 3,
+        "answer": "AND",
+        "clue": "Word between 'tea' and 'scones'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "ADHERED",
+        "clue": "Stuck faithfully to a plan"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "LIAR",
+        "clue": "Fibber caught out in a whodunit"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "LENT",
+        "clue": "Shared a favorite book with a friend"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 6,
+        "length": 3,
+        "answer": "SKY",
+        "clue": "Big ___ Country (Montana’s nickname)"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 3,
+        "answer": "LOW",
+        "clue": "Gentle, as a crackling hearth fire"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "IDEA",
+        "clue": "Bright lightbulb moment"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "BORN",
+        "clue": "Brought into the world"
+      }
+    ]
+  },
+  {
+    "id": "us-10",
+    "puzzleNumber": 10,
+    "title": "Revolutionary Spirit",
+    "theme": "us-history",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "SPUN###",
+      "LANE###",
+      "ARIA###",
+      "PATRIOT",
+      "###ENVY",
+      "###STEP",
+      "###TORE"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "SPUN",
+        "clue": "Wove wool thread on a wooden wheel"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "LANE",
+        "clue": "Quiet tree-lined country road"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "ARIA",
+        "clue": "Solo showstopper in an opera"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "PATRIOT",
+        "clue": "Paul Revere or Abigail Adams, in 1776"
+      },
+      {
+        "number": 11,
+        "row": 4,
+        "col": 3,
+        "length": 4,
+        "answer": "ENVY",
+        "clue": "Green-eyed admiration"
+      },
+      {
+        "number": 12,
+        "row": 5,
+        "col": 3,
+        "length": 4,
+        "answer": "STEP",
+        "clue": "First stride of a thousand-mile journey"
+      },
+      {
+        "number": 13,
+        "row": 6,
+        "col": 3,
+        "length": 4,
+        "answer": "TORE",
+        "clue": "Opened an exciting letter eagerly"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "SLAP",
+        "clue": "Playful ___stick comedy"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "PARA",
+        "clue": "Prefix meaning 'beside' (as in paragraph)"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 4,
+        "answer": "UNIT",
+        "clue": "Single inch, ounce, or mile"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "NEAREST",
+        "clue": "Closest around the corner"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "INTO",
+        "clue": "Stepping ___ a cozy bookshop"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 5,
+        "length": 4,
+        "answer": "OVER",
+        "clue": "Finished, or above the rainbow"
+      },
+      {
+        "number": 10,
+        "row": 3,
+        "col": 6,
+        "length": 4,
+        "answer": "TYPE",
+        "clue": "Tap letters onto a keyboard"
+      }
+    ]
+  },
+  {
+    "id": "us-11",
+    "puzzleNumber": 11,
+    "title": "Dome on the Hill",
+    "theme": "us-history",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "EASE###",
+      "PULP###",
+      "IRIS###",
+      "CAPITOL",
+      "###LANE",
+      "###OPEN",
+      "###NEST"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "EASE",
+        "clue": "Calm comfort ('at ___')"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "PULP",
+        "clue": "Juicy bits in fresh-squeezed orange juice"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "IRIS",
+        "clue": "Tall purple garden bloom of late spring"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "CAPITOL",
+        "clue": "Domed Washington landmark where Congress meets"
+      },
+      {
+        "number": 11,
+        "row": 4,
+        "col": 3,
+        "length": 4,
+        "answer": "LANE",
+        "clue": "Quiet tree-lined country road"
+      },
+      {
+        "number": 12,
+        "row": 5,
+        "col": 3,
+        "length": 4,
+        "answer": "OPEN",
+        "clue": "Sign flipped on a morning bakery door"
+      },
+      {
+        "number": 13,
+        "row": 6,
+        "col": 3,
+        "length": 4,
+        "answer": "NEST",
+        "clue": "Cozy woven home for spring robins"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "EPIC",
+        "clue": "Grand, sweeping tale like 'The Odyssey'"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "AURA",
+        "clue": "Warm, glowing atmosphere"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 4,
+        "answer": "SLIP",
+        "clue": "Tiny bookmark tucked between pages"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "EPSILON",
+        "clue": "Fifth letter of the Greek alphabet"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "TAPE",
+        "clue": "Handy roll for wrapping birthday parcels"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 5,
+        "length": 4,
+        "answer": "ONES",
+        "clue": "Dollar bills in a tip jar"
+      },
+      {
+        "number": 10,
+        "row": 3,
+        "col": 6,
+        "length": 4,
+        "answer": "LENT",
+        "clue": "Shared a favorite book with a friend"
+      }
+    ]
+  },
+  {
+    "id": "us-12",
+    "puzzleNumber": 12,
+    "title": "American Ideal",
+    "theme": "us-history",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###SWAP",
+      "###POLO",
+      "###HOSE",
+      "FREEDOM",
+      "LIAR###",
+      "ACRE###",
+      "TENS###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "SWAP",
+        "clue": "Trade turns or cards with a friend"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "POLO",
+        "clue": "Classic lawn sport on horseback"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "HOSE",
+        "clue": "Coiled helper for watering the garden"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "FREEDOM",
+        "clue": "Cherished liberty celebrated on July 4th"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "LIAR",
+        "clue": "Fibber caught out in a whodunit"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "ACRE",
+        "clue": "Traditional measure of farmland"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "TENS",
+        "clue": "Crisp bills in a cash drawer"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "SPHERES",
+        "clue": "Round globes and ornaments"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "WOOD",
+        "clue": "Warm oak or maple of a bookshelf"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "ALSO",
+        "clue": "In addition; too"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "POEM",
+        "clue": "Short rhyming verse by Emily Dickinson"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "FLAT",
+        "clue": "British word for an apartment"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "RICE",
+        "clue": "Fluffy staple grain"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "EARN",
+        "clue": "Deserve through steady effort"
+      }
+    ]
+  },
+  {
+    "id": "lit-01",
+    "puzzleNumber": 13,
+    "title": "Afternoon Pastry",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#MAMA",
+      "#EVIL",
+      "SCONE",
+      "ACID#",
+      "PADS#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "MAMA",
+        "clue": "Affectionate word for Mom"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "EVIL",
+        "clue": "Villainous, in a classic fairy tale"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "SCONE",
+        "clue": "Warm British teatime pastry with jam and cream"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "ACID",
+        "clue": "What gives lemons their tangy bite"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "PADS",
+        "clue": "Notepads for jotting down clues"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "MECCA",
+        "clue": "Famous historic pilgrimage destination"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "AVOID",
+        "clue": "Steer clear of"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "MINDS",
+        "clue": "'Great ___ think alike'"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "ALE",
+        "clue": "Classic pub brew in Britain"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "SAP",
+        "clue": "Sweet spring liquid tapped from maple trees"
+      }
+    ]
+  },
+  {
+    "id": "lit-02",
+    "puzzleNumber": 14,
+    "title": "Country Estate",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "ALPS#",
+      "REAL#",
+      "MANOR",
+      "#VETO",
+      "#ELSE"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "ALPS",
+        "clue": "Snowy European mountain range"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "REAL",
+        "clue": "Genuine and authentic"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "MANOR",
+        "clue": "Stately English country estate"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "VETO",
+        "clue": "Presidential 'no' to a bill"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "ELSE",
+        "clue": "'Something ___!' (extraordinary)"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "ARM",
+        "clue": "Part of a cozy armchair"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "LEAVE",
+        "clue": "Depart from the train station"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "PANEL",
+        "clue": "Wooden wainscot section or comic frame"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "SLOTS",
+        "clue": "Open spaces along a timeline"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "length": 3,
+        "answer": "ROE",
+        "clue": "Delicate coastal fish eggs"
+      }
+    ]
+  },
+  {
+    "id": "lit-03",
+    "puzzleNumber": 15,
+    "title": "Royal Jewels",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "SUN##",
+      "CROWN",
+      "AGREE",
+      "METRO",
+      "##HEN"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "SUN",
+        "clue": "Bright star rising over Cadillac Mountain"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "CROWN",
+        "clue": "Jeweled headpiece in the Tower of London"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "AGREE",
+        "clue": "See eye to eye"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "METRO",
+        "clue": "City subway train"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 2,
+        "length": 3,
+        "answer": "HEN",
+        "clue": "Barnyard egg-layer"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "SCAM",
+        "clue": "Clever ruse foiled by a detective"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "URGE",
+        "clue": "Gentle nudge or sudden whim"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "NORTH",
+        "clue": "Direction a trusty compass needle points"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "WERE",
+        "clue": "'Wish you ___ here!'"
+      },
+      {
+        "number": 6,
+        "row": 1,
+        "col": 4,
+        "length": 4,
+        "answer": "NEON",
+        "clue": "Glowing retro diner sign along Route 66"
+      }
+    ]
+  },
+  {
+    "id": "lit-04",
+    "puzzleNumber": 16,
+    "title": "Page Turner",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "##RAM",
+      "IMAGE",
+      "NOVEL",
+      "CREST",
+      "HEN##"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "RAM",
+        "clue": "Curved-horn bighorn sheep of the Rockies"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "IMAGE",
+        "clue": "Snapshot inside a vintage postcard"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "NOVEL",
+        "clue": "Story by Jane Austen or Louisa May Alcott"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "CREST",
+        "clue": "Top of a hill or family coat of arms"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "HEN",
+        "clue": "Barnyard egg-layer"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "RAVEN",
+        "clue": "Edgar Allan Poe’s famous 'Nevermore' bird"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "AGES",
+        "clue": "A very long time ('It’s been ___!')"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "MELT",
+        "clue": "What butter does on warm toast"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "INCH",
+        "clue": "One-twelfth of a foot"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "MORE",
+        "clue": "'Would you care for ___ tea?'"
+      }
+    ]
+  },
+  {
+    "id": "lit-05",
+    "puzzleNumber": 17,
+    "title": "New England Poet",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#FANS",
+      "#AREA",
+      "FROST",
+      "LEST#",
+      "USES#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "FANS",
+        "clue": "Enthusiastic ballpark crowd"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "AREA",
+        "clue": "Neighborhood or region"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "FROST",
+        "clue": "Poet Robert ___ of 'The Road Not Taken'"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "LEST",
+        "clue": "Old-fashioned word for 'in case'"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "USES",
+        "clue": "Puts a kitchen gadget to work"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "FARES",
+        "clue": "Train ticket prices"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "AROSE",
+        "clue": "Got up with the morning sun"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "NESTS",
+        "clue": "Treetop homes built by songbirds"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "SAT",
+        "clue": "Settled into a comfy porch rocker"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "FLU",
+        "clue": "Winter sniffle season bug"
+      }
+    ]
+  },
+  {
+    "id": "lit-06",
+    "puzzleNumber": 18,
+    "title": "Historic Cloisters",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "STUB#",
+      "EARL#",
+      "ABBEY",
+      "#LANE",
+      "#ENDS"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 4,
+        "answer": "STUB",
+        "clue": "Keepsake half of a theater ticket"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "EARL",
+        "clue": "___ Grey, fragrant bergamot tea"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ABBEY",
+        "clue": "Westminster ___, iconic London church"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "LANE",
+        "clue": "Quiet tree-lined country road"
+      },
+      {
+        "number": 9,
+        "row": 4,
+        "col": 1,
+        "length": 4,
+        "answer": "ENDS",
+        "clue": "Book___ that hold novels upright"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 0,
+        "length": 3,
+        "answer": "SEA",
+        "clue": "'From ___ to shining ___'"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "TABLE",
+        "clue": "Cozy gathering spot for board games"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "URBAN",
+        "clue": "Bustling city life, opposite of rural"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "BLEND",
+        "clue": "Custom mix of fine tea leaves"
+      },
+      {
+        "number": 7,
+        "row": 2,
+        "col": 4,
+        "length": 3,
+        "answer": "YES",
+        "clue": "Enthusiastic 'I’d love another cup!'"
+      }
+    ]
+  },
+  {
+    "id": "lit-07",
+    "puzzleNumber": 19,
+    "title": "Poetic Lines",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "##DIM",
+      "VERSE",
+      "IDOLS",
+      "VINES",
+      "ATE##"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "DIM",
+        "clue": "Soft and candlelit"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "VERSE",
+        "clue": "Stanza of a classic poem"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "IDOLS",
+        "clue": "Beloved classic-era icons"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "VINES",
+        "clue": "Climbing ivy along a stone cottage wall"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "ATE",
+        "clue": "Enjoyed afternoon tea and cakes"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "DRONE",
+        "clue": "Gentle hum of a beehive"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "ISLE",
+        "clue": "Small green island off the coast"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "MESS",
+        "clue": "Flour-dusted kitchen after baking scones"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "VIVA",
+        "clue": "Festive cheer meaning 'long live!'"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "EDIT",
+        "clue": "Polish a manuscript before printing"
+      }
+    ]
+  },
+  {
+    "id": "lit-08",
+    "puzzleNumber": 20,
+    "title": "Moral Tale",
+    "theme": "classic-lit",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "##FIT",
+      "SMASH",
+      "TABLE",
+      "ALLEY",
+      "BEE##"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "FIT",
+        "clue": "Snug as a puzzle piece"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "SMASH",
+        "clue": "Big Broadway hit show"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "TABLE",
+        "clue": "Cozy gathering spot for board games"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "ALLEY",
+        "clue": "Cozy cobblestone side lane"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "BEE",
+        "clue": "Golden pollinator of the garden"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "FABLE",
+        "clue": "Aesop’s short story with a moral"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "ISLE",
+        "clue": "Small green island off the coast"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "THEY",
+        "clue": "Pronoun for a group of travelers"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "STAB",
+        "clue": "Give it a playful try ('take a ___ at it')"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "MALE",
+        "clue": "Gentleman or rooster"
+      }
+    ]
+  },
+  {
+    "id": "lit-09",
+    "puzzleNumber": 21,
+    "title": "Victorian Novelist",
+    "theme": "classic-lit",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###WASP",
+      "###ECHO",
+      "###ARID",
+      "DICKENS",
+      "IDLE###",
+      "SEAS###",
+      "CANT###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "WASP",
+        "clue": "Striped buzzing visitor near summer picnics"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "ECHO",
+        "clue": "Voice bouncing back across a canyon"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "ARID",
+        "clue": "Dry as a desert breeze"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "DICKENS",
+        "clue": "Author of 'A Christmas Carol' and 'Oliver Twist'"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "IDLE",
+        "clue": "Unhurried and leisurely"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "SEAS",
+        "clue": "Sailing waters of classic adventures"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "CANT",
+        "clue": "Slight tilt or slant"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "WEAKEST",
+        "clue": "Opposite of the strongest link"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "ACRE",
+        "clue": "Traditional measure of farmland"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "SHIN",
+        "clue": "Part of the leg below the knee"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "PODS",
+        "clue": "Green jackets holding garden peas"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "DISC",
+        "clue": "Round vinyl record or Frisbee"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "IDEA",
+        "clue": "Bright lightbulb moment"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "CLAN",
+        "clue": "Close-knit Scottish family group"
+      }
+    ]
+  },
+  {
+    "id": "lit-10",
+    "puzzleNumber": 22,
+    "title": "Quiet Stacks",
+    "theme": "classic-lit",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###SAW#",
+      "###CUES",
+      "###ARIA",
+      "LIBRARY",
+      "ORAL###",
+      "WISE###",
+      "#SET###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 3,
+        "answer": "SAW",
+        "clue": "Spotted from the observation car"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "CUES",
+        "clue": "Gentle onstage reminders for actors"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "ARIA",
+        "clue": "Solo showstopper in an opera"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "LIBRARY",
+        "clue": "Quiet sanctuary filled with bookshelves"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "ORAL",
+        "clue": "Spoken aloud, like family history"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "WISE",
+        "clue": "Full of proverb-worthy judgment"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 1,
+        "length": 3,
+        "answer": "SET",
+        "clue": "Matching porcelain tea ___"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "SCARLET",
+        "clue": "Bright crimson shade of autumn maples"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "AURA",
+        "clue": "Warm, glowing atmosphere"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "WEIR",
+        "clue": "Low stone dam across a picturesque English stream"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 6,
+        "length": 3,
+        "answer": "SAY",
+        "clue": "Speak aloud"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 3,
+        "answer": "LOW",
+        "clue": "Gentle, as a crackling hearth fire"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "IRIS",
+        "clue": "Tall purple garden bloom of late spring"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "BASE",
+        "clue": "Home plate or first, in baseball"
+      }
+    ]
+  },
+  {
+    "id": "lit-11",
+    "puzzleNumber": 23,
+    "title": "Thatched Roof",
+    "theme": "classic-lit",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###PALM",
+      "###ARIA",
+      "###RENT",
+      "COTTAGE",
+      "AKIN###",
+      "RARE###",
+      "DYER###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "PALM",
+        "clue": "Swaying tropical tree along a sunny coast"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "ARIA",
+        "clue": "Solo showstopper in an opera"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "RENT",
+        "clue": "Monthly payment for a seaside cottage"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "COTTAGE",
+        "clue": "Thatched-roof English country home"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "AKIN",
+        "clue": "Closely related in spirit"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "RARE",
+        "clue": "Hard-to-find first edition book"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "DYER",
+        "clue": "Craftsperson who colors wool yarn"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "PARTNER",
+        "clue": "Teammate across the card table"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "AREA",
+        "clue": "Neighborhood or region"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "LING",
+        "clue": "Slender codfish of the North Atlantic"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "MATE",
+        "clue": "Friendly British greeting or chess finale"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "CARD",
+        "clue": "Birthday greeting or postcard"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "OKAY",
+        "clue": "Friendly thumbs-up word"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "TIRE",
+        "clue": "Rubber wheel on a family road-trip wagon"
+      }
+    ]
+  },
+  {
+    "id": "lit-12",
+    "puzzleNumber": 24,
+    "title": "Just One More Page",
+    "theme": "classic-lit",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###SURE",
+      "###UNIV",
+      "###PIPE",
+      "CHAPTER",
+      "LOGO###",
+      "USER###",
+      "BEST###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "SURE",
+        "clue": "'Of course!'"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "UNIV",
+        "clue": "Higher-education campus, for short"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "PIPE",
+        "clue": "Sherlock Holmes’s iconic calabash"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "CHAPTER",
+        "clue": "Cozy evening’s worth of reading in a novel"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "LOGO",
+        "clue": "Signature emblem on a vintage sign"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "USER",
+        "clue": "Friendly puzzle player"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "BEST",
+        "clue": "Blue-ribbon worthy"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "SUPPORT",
+        "clue": "Cheer on and lend a hand"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "UNIT",
+        "clue": "Single inch, ounce, or mile"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "RIPE",
+        "clue": "Sweet and ready to pick from the vine"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "EVER",
+        "clue": "'Happily ___ after'"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "CLUB",
+        "clue": "Neighborhood book ___"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "HOSE",
+        "clue": "Coiled helper for watering the garden"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "AGES",
+        "clue": "A very long time ('It’s been ___!')"
+      }
+    ]
+  },
+  {
+    "id": "ev-01",
+    "puzzleNumber": 25,
+    "title": "Golden Nectar",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#SICK",
+      "#TORE",
+      "HONEY",
+      "IRIS#",
+      "SECT#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "SICK",
+        "clue": "In need of chicken soup and rest"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "TORE",
+        "clue": "Opened an exciting letter eagerly"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "HONEY",
+        "clue": "Sweet golden drizzle for tea and toast"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "IRIS",
+        "clue": "Tall purple garden bloom of late spring"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "SECT",
+        "clue": "Small philosophical group"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "STORE",
+        "clue": "Corner general ___ on Main Street"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "IONIC",
+        "clue": "Graceful scrolled Greek column style"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "CREST",
+        "clue": "Top of a hill or family coat of arms"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "KEY",
+        "clue": "Brass opener for a secret garden gate"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "HIS",
+        "clue": "Belonging to Mr. Darcy"
+      }
+    ]
+  },
+  {
+    "id": "ev-02",
+    "puzzleNumber": 26,
+    "title": "Orchard Crunch",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#RUB#",
+      "PAPER",
+      "APPLE",
+      "YIELD",
+      "#DRY#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "RUB",
+        "clue": "Polish a brass teapot until it shines"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "PAPER",
+        "clue": "Sheet folded in a classic storytelling game"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "APPLE",
+        "clue": "Crisp orchard favorite for autumn pies"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "YIELD",
+        "clue": "Polite triangular traffic sign"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "DRY",
+        "clue": "Crisp and witty, like British humor"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "RAPID",
+        "clue": "Brisk and lively, like a mountain stream"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "UPPER",
+        "clue": "___ Peninsula of Michigan"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "BELLY",
+        "clue": "Soft spot for a happy cat rub"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "PAY",
+        "clue": "Settle the tearoom bill"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "RED",
+        "clue": "Classic color of a London double-decker bus"
+      }
+    ]
+  },
+  {
+    "id": "ev-03",
+    "puzzleNumber": 27,
+    "title": "Autumn Syrup",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#PUB#",
+      "MAPLE",
+      "ESSAY",
+      "THEME",
+      "#ATE#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "PUB",
+        "clue": "Cozy British village gathering spot"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "MAPLE",
+        "clue": "Tree that gives us golden pancake syrup"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ESSAY",
+        "clue": "Thoughtful piece by Emerson or Thoreau"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "THEME",
+        "clue": "Shared motif tying a crossword together"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "ATE",
+        "clue": "Enjoyed afternoon tea and cakes"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "PASHA",
+        "clue": "Historic honorary title in Ottoman tales"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "UPSET",
+        "clue": "Surprising underdog win in sports"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "BLAME",
+        "clue": "Point the finger at in a whodunit"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "MET",
+        "clue": "Crossed paths at the tea shop"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "EYE",
+        "clue": "Calm center of a storm"
+      }
+    ]
+  },
+  {
+    "id": "ev-04",
+    "puzzleNumber": 28,
+    "title": "Warm Bread",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#MOLE",
+      "#OVEN",
+      "BREAD",
+      "EARS#",
+      "ELSE#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "MOLE",
+        "clue": "Burrowing character in 'The Wind in the Willows'"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "OVEN",
+        "clue": "Warm hearth where biscuits rise"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "BREAD",
+        "clue": "Warm bakery loaf fresh from the oven"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "EARS",
+        "clue": "What a curious dog perks up"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "ELSE",
+        "clue": "'Something ___!' (extraordinary)"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "MORAL",
+        "clue": "Wise lesson at the end of a fable"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "OVERS",
+        "clue": "Six-ball turns in British cricket"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "LEASE",
+        "clue": "Rental agreement for a cottage"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "END",
+        "clue": "Final page of a cozy story"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "BEE",
+        "clue": "Golden pollinator of the garden"
+      }
+    ]
+  },
+  {
+    "id": "ev-05",
+    "puzzleNumber": 29,
+    "title": "Breakfast Slice",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#CAR#",
+      "SALES",
+      "ARGUE",
+      "TOAST",
+      "#LEE#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "CAR",
+        "clue": "Vintage railway dining ___"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "SALES",
+        "clue": "Weekend bargains at the village market"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ARGUE",
+        "clue": "Have a lively friendly debate"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "TOAST",
+        "clue": "Warm buttered slice or celebratory clink"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "LEE",
+        "clue": "Harper ___, author of 'To Kill a Mockingbird'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "CAROL",
+        "clue": "Festive song sung in December"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ALGAE",
+        "clue": "Green pond-dwelling water plants"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "REUSE",
+        "clue": "Give a vintage jar a second life"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "SAT",
+        "clue": "Settled into a comfy porch rocker"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "SET",
+        "clue": "Matching porcelain tea ___"
+      }
+    ]
+  },
+  {
+    "id": "ev-06",
+    "puzzleNumber": 30,
+    "title": "Citrus Zest",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#DID#",
+      "LEMON",
+      "ALAMO",
+      "WAGED",
+      "#YES#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "DID",
+        "clue": "Accomplished or carried out"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "LEMON",
+        "clue": "Bright citrus slice for iced tea"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "ALAMO",
+        "clue": "Historic San Antonio mission to 'remember'"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "WAGED",
+        "clue": "Carried on, as a spirited campaign"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 1,
+        "length": 3,
+        "answer": "YES",
+        "clue": "Enthusiastic 'I’d love another cup!'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "DELAY",
+        "clue": "Extra time at the airport gate"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "IMAGE",
+        "clue": "Snapshot inside a vintage postcard"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "DOMES",
+        "clue": "Rounded rooftops like the U.S. Capitol’s"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "LAW",
+        "clue": "Bill signed by the President"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 4,
+        "length": 3,
+        "answer": "NOD",
+        "clue": "Polite silent 'yes'"
+      }
+    ]
+  },
+  {
+    "id": "ev-07",
+    "puzzleNumber": 31,
+    "title": "Coastal Breeze",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "##ARC",
+      "CAMEO",
+      "OCEAN",
+      "MINDS",
+      "ADD##"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 3,
+        "answer": "ARC",
+        "clue": "Graceful curve of a rainbow"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 5,
+        "answer": "CAMEO",
+        "clue": "Brief surprise appearance in a film"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "OCEAN",
+        "clue": "Atlantic or Pacific expanse"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 5,
+        "answer": "MINDS",
+        "clue": "'Great ___ think alike'"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 3,
+        "answer": "ADD",
+        "clue": "Toss into the mixing bowl, in a recipe"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "AMEND",
+        "clue": "Improve or revise a bill in Congress"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "READ",
+        "clue": "Curl up with a good mystery"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "CONS",
+        "clue": "Drawbacks listed next to 'pros'"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "COMA",
+        "clue": "Deep, restful slumber (figuratively)"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "ACID",
+        "clue": "What gives lemons their tangy bite"
+      }
+    ]
+  },
+  {
+    "id": "ev-08",
+    "puzzleNumber": 32,
+    "title": "Morning Cream",
+    "theme": "everyday",
+    "size": 5,
+    "sizeLabel": "Quick Cup (5×5)",
+    "grid": [
+      "#HELD",
+      "#AREA",
+      "CREAM",
+      "ARCS#",
+      "BYTE#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "HELD",
+        "clue": "Cradled a warm mug of tea"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 1,
+        "length": 4,
+        "answer": "AREA",
+        "clue": "Neighborhood or region"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 5,
+        "answer": "CREAM",
+        "clue": "Clotted ___ served with warm scones"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "ARCS",
+        "clue": "Graceful curved paths across the sky"
+      },
+      {
+        "number": 8,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "BYTE",
+        "clue": "Tiny unit of digital memory"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 5,
+        "answer": "HARRY",
+        "clue": "President ___ S. Truman"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 5,
+        "answer": "ERECT",
+        "clue": "Build or raise up, like a monument"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 5,
+        "answer": "LEASE",
+        "clue": "Rental agreement for a cottage"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 4,
+        "length": 3,
+        "answer": "DAM",
+        "clue": "Hoover ___, Colorado River engineering marvel"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 0,
+        "length": 3,
+        "answer": "CAB",
+        "clue": "Classic black London taxi"
+      }
+    ]
+  },
+  {
+    "id": "ev-09",
+    "puzzleNumber": 33,
+    "title": "Apple Picking",
+    "theme": "everyday",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###ACT#",
+      "###ROOF",
+      "###CLUE",
+      "ORCHARD",
+      "DALE###",
+      "EMIR###",
+      "#SPY###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 3,
+        "answer": "ACT",
+        "clue": "Major division of a Shakespeare play"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "ROOF",
+        "clue": "Shingled top of a cozy cottage"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "CLUE",
+        "clue": "Helpful hint in a mystery or crossword"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "ORCHARD",
+        "clue": "Sunny grove of apple and peach trees"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "DALE",
+        "clue": "Peaceful green valley in the countryside"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "EMIR",
+        "clue": "Title for a royal ruler in the Middle East"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 1,
+        "length": 3,
+        "answer": "SPY",
+        "clue": "'I ___ with my little eye…'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "ARCHERY",
+        "clue": "Robin Hood’s signature bow-and-arrow sport"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "COLA",
+        "clue": "Fizzy classic soda-fountain drink"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "TOUR",
+        "clue": "Guided stroll through a historic manor"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 6,
+        "length": 3,
+        "answer": "FED",
+        "clue": "Shared breadcrumbs with the park ducks"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 3,
+        "answer": "ODE",
+        "clue": "Lyrical poem of praise, as by Keats"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "RAMS",
+        "clue": "Mountain sheep scaling rocky slopes"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "CLIP",
+        "clue": "Fasten pages together neatly"
+      }
+    ]
+  },
+  {
+    "id": "ev-10",
+    "puzzleNumber": 34,
+    "title": "Porch Glow",
+    "theme": "everyday",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###MOST",
+      "###INTO",
+      "###SCAR",
+      "LANTERN",
+      "ARIA###",
+      "PECK###",
+      "SAKE###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "MOST",
+        "clue": "The lion’s share"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "INTO",
+        "clue": "Stepping ___ a cozy bookshop"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "SCAR",
+        "clue": "Faint mark left from a grand adventure"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "LANTERN",
+        "clue": "Warm glowing light on a porch or trail"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "ARIA",
+        "clue": "Solo showstopper in an opera"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "PECK",
+        "clue": "Quick robin tap on a windowsill"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "SAKE",
+        "clue": "'For goodness’ ___!'"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "MISTAKE",
+        "clue": "Happy little slip easily fixed with an eraser"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "ONCE",
+        "clue": "'___ upon a time…'"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "STAR",
+        "clue": "Lone ___ State (Texas)"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "TORN",
+        "clue": "Undecided between jam or marmalade"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "LAPS",
+        "clue": "Cozy spots for napping cats"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "AREA",
+        "clue": "Neighborhood or region"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "NICK",
+        "clue": "'In the ___ of time'"
+      }
+    ]
+  },
+  {
+    "id": "ev-11",
+    "puzzleNumber": 35,
+    "title": "True North",
+    "theme": "everyday",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "###CITE",
+      "###ODOR",
+      "###MESA",
+      "COMPASS",
+      "OBOE###",
+      "MEAT###",
+      "BYTE###"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 4,
+        "answer": "CITE",
+        "clue": "Quote a trusted source"
+      },
+      {
+        "number": 5,
+        "row": 1,
+        "col": 3,
+        "length": 4,
+        "answer": "ODOR",
+        "clue": "Wafting scent of fresh baking"
+      },
+      {
+        "number": 6,
+        "row": 2,
+        "col": 3,
+        "length": 4,
+        "answer": "MESA",
+        "clue": "Flat-topped desert plateau of the Southwest"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "COMPASS",
+        "clue": "Pocket instrument that always points north"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 0,
+        "length": 4,
+        "answer": "OBOE",
+        "clue": "Woodwind that tunes the whole orchestra"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 0,
+        "length": 4,
+        "answer": "MEAT",
+        "clue": "Hearty part of a Sunday roast"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 0,
+        "length": 4,
+        "answer": "BYTE",
+        "clue": "Tiny unit of digital memory"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "COMPETE",
+        "clue": "Enter the county fair pie contest"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 4,
+        "length": 4,
+        "answer": "IDEA",
+        "clue": "Bright lightbulb moment"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 5,
+        "length": 4,
+        "answer": "TOSS",
+        "clue": "Lightly mix a crisp garden salad"
+      },
+      {
+        "number": 4,
+        "row": 0,
+        "col": 6,
+        "length": 4,
+        "answer": "ERAS",
+        "clue": "Memorable chapters of history"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 0,
+        "length": 4,
+        "answer": "COMB",
+        "clue": "Honeybee’s hexagonal home"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 1,
+        "length": 4,
+        "answer": "OBEY",
+        "clue": "Follow the rules of the road"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 2,
+        "length": 4,
+        "answer": "MOAT",
+        "clue": "Water-filled ring around a stone castle"
+      }
+    ]
+  },
+  {
+    "id": "ev-12",
+    "puzzleNumber": 36,
+    "title": "Morning Sky",
+    "theme": "everyday",
+    "size": 7,
+    "sizeLabel": "Afternoon (7×7)",
+    "grid": [
+      "#SIR###",
+      "HIRE###",
+      "ATOP###",
+      "SUNRISE",
+      "###IDLE",
+      "###SOIL",
+      "###ELM#"
+    ],
+    "across": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 3,
+        "answer": "SIR",
+        "clue": "Title for a British knight"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 4,
+        "answer": "HIRE",
+        "clue": "Welcome onto the staff"
+      },
+      {
+        "number": 5,
+        "row": 2,
+        "col": 0,
+        "length": 4,
+        "answer": "ATOP",
+        "clue": "Resting right on the summit of"
+      },
+      {
+        "number": 6,
+        "row": 3,
+        "col": 0,
+        "length": 7,
+        "answer": "SUNRISE",
+        "clue": "Golden start to a peaceful morning"
+      },
+      {
+        "number": 10,
+        "row": 4,
+        "col": 3,
+        "length": 4,
+        "answer": "IDLE",
+        "clue": "Unhurried and leisurely"
+      },
+      {
+        "number": 11,
+        "row": 5,
+        "col": 3,
+        "length": 4,
+        "answer": "SOIL",
+        "clue": "Rich garden earth for planting bulbs"
+      },
+      {
+        "number": 12,
+        "row": 6,
+        "col": 3,
+        "length": 3,
+        "answer": "ELM",
+        "clue": "Graceful shade tree of classic main streets"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "row": 0,
+        "col": 1,
+        "length": 4,
+        "answer": "SITU",
+        "clue": "In ___ (preserved right in its original spot)"
+      },
+      {
+        "number": 2,
+        "row": 0,
+        "col": 2,
+        "length": 4,
+        "answer": "IRON",
+        "clue": "Cast-___ skillet for cornbread"
+      },
+      {
+        "number": 3,
+        "row": 0,
+        "col": 3,
+        "length": 7,
+        "answer": "REPRISE",
+        "clue": "Encore return of a beloved melody"
+      },
+      {
+        "number": 4,
+        "row": 1,
+        "col": 0,
+        "length": 3,
+        "answer": "HAS",
+        "clue": "Possesses or holds"
+      },
+      {
+        "number": 7,
+        "row": 3,
+        "col": 4,
+        "length": 4,
+        "answer": "IDOL",
+        "clue": "Much-admired star"
+      },
+      {
+        "number": 8,
+        "row": 3,
+        "col": 5,
+        "length": 4,
+        "answer": "SLIM",
+        "clue": "Slender, like a pocket notebook"
+      },
+      {
+        "number": 9,
+        "row": 3,
+        "col": 6,
+        "length": 3,
+        "answer": "EEL",
+        "clue": "Ribbon-like swimmer of the sea"
+      }
+    ]
+  }
+]
