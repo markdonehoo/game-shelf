@@ -55,6 +55,42 @@
   --color-emerald-hover: #17463A;
   --color-emerald-soft: #E0EFEA;
 
+  --color-indigo-ink: #3E4A7B;
+  --color-indigo-ink-hover: #303A63;
+  --color-indigo-ink-soft: #E9ECF7;
+
+  --color-orchid: #7A4B8A;
+  --color-orchid-hover: #623A70;
+  --color-orchid-soft: #F3EBF7;
+
+  --color-meadow: #4F7A42;
+  --color-meadow-hover: #3D6232;
+  --color-meadow-soft: #E8F2E4;
+
+  --color-crimson: #A63D40;
+  --color-crimson-hover: #893033;
+  --color-crimson-soft: #F8E8E8;
+
+  --color-burgundy: #7D3244;
+  --color-burgundy-hover: #622434;
+  --color-burgundy-soft: #F5E9EC;
+
+  --color-bronze: #8E622B;
+  --color-bronze-hover: #724D1F;
+  --color-bronze-soft: #F6EFE2;
+
+  --color-walnut: #6E4932;
+  --color-walnut-hover: #563724;
+  --color-walnut-soft: #F3EBE4;
+
+  --color-sage: #3F7056;
+  --color-sage-hover: #315843;
+  --color-sage-soft: #E4F1EA;
+
+  --color-cobalt: #2B4C7E;
+  --color-cobalt-hover: #203A62;
+  --color-cobalt-soft: #E6EEF8;
+
   --color-rust: #B94A3E;
   --color-rust-soft: #FBE9E7;
 }
@@ -240,6 +276,164 @@ a:focus-visible {
   animation: solitaire-hint-glow 1100ms ease-in-out infinite;
 }
 
+/* Pocket Menagerie idle & trick animations */
+@keyframes pm-breathe-kf {
+  0%, 100% { transform: translateY(0px) scaleY(1); }
+  50% { transform: translateY(-2.5px) scaleY(1.022); }
+}
+
+@keyframes pm-blink-kf {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+
+@keyframes pm-tail-wag-kf {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  75% { transform: rotate(-4deg); }
+}
+
+@keyframes pm-wiggle-kf {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(-7deg) scale(1.05); }
+  45% { transform: rotate(7deg) scale(1.06); }
+  70% { transform: rotate(-4deg) scale(1.03); }
+}
+
+@keyframes pm-egg-wobble-kf {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-10deg) translateY(-4px); }
+  45% { transform: rotate(10deg) translateY(-6px); }
+  70% { transform: rotate(-6deg) translateY(-2px); }
+}
+
+@keyframes pm-float-up-kf {
+  0% { transform: translate(-50%, 0) scale(0.75); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translate(-50%, -64px) scale(1.15); opacity: 0; }
+}
+
+@keyframes pm-zzz-kf {
+  0%, 100% { transform: translate(0, 0); opacity: 0.7; }
+  50% { transform: translate(4px, -7px); opacity: 1; }
+}
+
+@keyframes pm-trick-hop-kf {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  15% { transform: translateY(4px) scale(1.07, 0.92); }
+  35% { transform: translateY(-34px) scale(0.95, 1.07); }
+  55% { transform: translateY(2px) scale(1.05, 0.94); }
+  75% { transform: translateY(-22px) scale(0.97, 1.05); }
+}
+
+@keyframes pm-trick-spin-kf {
+  0% { transform: rotate(0deg) scale(1); }
+  30% { transform: translateY(-16px) rotate(180deg) scale(1.05); }
+  70% { transform: translateY(-8px) rotate(360deg) scale(1.05); }
+  100% { transform: translateY(0) rotate(360deg) scale(1); }
+}
+
+@keyframes pm-trick-wave-kf {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  18% { transform: rotate(-11deg) translateY(-8px); }
+  36% { transform: rotate(11deg) translateY(-10px); }
+  54% { transform: rotate(-10deg) translateY(-8px); }
+  74% { transform: rotate(9deg) translateY(-6px); }
+}
+
+@keyframes pm-trick-roll-kf {
+  0% { transform: translateX(0) rotate(0deg); }
+  25% { transform: translateX(28px) translateY(-6px) rotate(120deg); }
+  55% { transform: translateX(36px) translateY(0) rotate(260deg); }
+  80% { transform: translateX(10px) translateY(-4px) rotate(360deg); }
+  100% { transform: translateX(0) rotate(360deg); }
+}
+
+@keyframes pm-trick-bow-kf {
+  0%, 100% { transform: rotate(0deg) translateY(0) scaleY(1); }
+  35%, 65% { transform: rotate(-12deg) translateY(10px) scaleY(0.92); }
+}
+
+.pm-breathe {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: pm-breathe-kf 3.2s ease-in-out infinite;
+}
+
+.pm-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pm-blink-kf 4.6s ease-in-out infinite;
+}
+
+.pm-tail-wag {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: pm-tail-wag-kf 2.6s ease-in-out infinite;
+}
+
+.pm-wiggle {
+  animation: pm-wiggle-kf 680ms ease-in-out both;
+}
+
+.pm-egg-wobble {
+  animation: pm-egg-wobble-kf 520ms ease-in-out both;
+}
+
+.pm-float-up {
+  animation: pm-float-up-kf 1100ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.pm-zzz {
+  animation: pm-zzz-kf 2.4s ease-in-out infinite;
+}
+
+.pm-trick-hop {
+  animation: pm-trick-hop-kf 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pm-trick-spin {
+  animation: pm-trick-spin-kf 950ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pm-trick-wave {
+  animation: pm-trick-wave-kf 950ms ease-in-out both;
+}
+
+.pm-trick-roll {
+  animation: pm-trick-roll-kf 1000ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pm-trick-bow {
+  animation: pm-trick-bow-kf 1000ms ease-in-out both;
+}
+
+/* The Scenic Express seamless parallax train window */
+@keyframes se-slide-700 {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-700px); }
+}
+
+.se-parallax-slow {
+  animation: se-slide-700 46s linear infinite;
+  will-change: transform;
+}
+
+.se-parallax-med {
+  animation: se-slide-700 22s linear infinite;
+  will-change: transform;
+}
+
+.se-parallax-fast {
+  animation: se-slide-700 11s linear infinite;
+  will-change: transform;
+}
+
+.se-parallax-chug {
+  animation: se-slide-700 2.6s linear infinite;
+  will-change: transform;
+}
+
 /* Subtle warm custom scrollbar for found-words list */
 .cozy-scroll::-webkit-scrollbar {
   width: 8px;
@@ -264,7 +458,23 @@ a:focus-visible {
   .animate-fade-up,
   .wl-bullseye-pulse,
   .cl-card-flip,
-  .fs-unfold-line {
+  .fs-unfold-line,
+  .pm-breathe,
+  .pm-blink,
+  .pm-tail-wag,
+  .pm-wiggle,
+  .pm-egg-wobble,
+  .pm-float-up,
+  .pm-zzz,
+  .pm-trick-hop,
+  .pm-trick-spin,
+  .pm-trick-wave,
+  .pm-trick-roll,
+  .pm-trick-bow,
+  .se-parallax-slow,
+  .se-parallax-med,
+  .se-parallax-fast,
+  .se-parallax-chug {
     animation: none;
   }
   .shelf-card-interactive,

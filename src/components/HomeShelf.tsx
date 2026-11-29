@@ -76,6 +76,60 @@ const ACCENT_STYLES: Record<
     pill: 'bg-emerald-soft/80 text-emerald',
     borderTop: 'bg-emerald',
   },
+  indigo: {
+    badge: 'bg-indigo-ink-soft text-indigo-ink border-indigo-ink/25',
+    button: 'bg-indigo-ink text-white hover:bg-indigo-ink-hover',
+    pill: 'bg-indigo-ink-soft/80 text-indigo-ink',
+    borderTop: 'bg-indigo-ink',
+  },
+  orchid: {
+    badge: 'bg-orchid-soft text-orchid border-orchid/25',
+    button: 'bg-orchid text-white hover:bg-orchid-hover',
+    pill: 'bg-orchid-soft/80 text-orchid',
+    borderTop: 'bg-orchid',
+  },
+  meadow: {
+    badge: 'bg-meadow-soft text-meadow border-meadow/25',
+    button: 'bg-meadow text-white hover:bg-meadow-hover',
+    pill: 'bg-meadow-soft/80 text-meadow',
+    borderTop: 'bg-meadow',
+  },
+  crimson: {
+    badge: 'bg-crimson-soft text-crimson border-crimson/25',
+    button: 'bg-crimson text-white hover:bg-crimson-hover',
+    pill: 'bg-crimson-soft/80 text-crimson',
+    borderTop: 'bg-crimson',
+  },
+  burgundy: {
+    badge: 'bg-burgundy-soft text-burgundy border-burgundy/25',
+    button: 'bg-burgundy text-white hover:bg-burgundy-hover',
+    pill: 'bg-burgundy-soft/80 text-burgundy',
+    borderTop: 'bg-burgundy',
+  },
+  bronze: {
+    badge: 'bg-bronze-soft text-bronze border-bronze/25',
+    button: 'bg-bronze text-white hover:bg-bronze-hover',
+    pill: 'bg-bronze-soft/80 text-bronze',
+    borderTop: 'bg-bronze',
+  },
+  walnut: {
+    badge: 'bg-walnut-soft text-walnut border-walnut/25',
+    button: 'bg-walnut text-white hover:bg-walnut-hover',
+    pill: 'bg-walnut-soft/80 text-walnut',
+    borderTop: 'bg-walnut',
+  },
+  sage: {
+    badge: 'bg-sage-soft text-sage border-sage/25',
+    button: 'bg-sage text-white hover:bg-sage-hover',
+    pill: 'bg-sage-soft/80 text-sage',
+    borderTop: 'bg-sage',
+  },
+  cobalt: {
+    badge: 'bg-cobalt-soft text-cobalt border-cobalt/25',
+    button: 'bg-cobalt text-white hover:bg-cobalt-hover',
+    pill: 'bg-cobalt-soft/80 text-cobalt',
+    borderTop: 'bg-cobalt',
+  },
 };
 
 function getGreeting(): string {
@@ -237,7 +291,25 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
                                       ? 'border-coral/25 bg-coral-soft/65'
                                       : game.accent === 'emerald'
                                         ? 'border-emerald/25 bg-emerald-soft/65'
-                                        : 'border-amber-honey/25 bg-amber-soft/65'
+                                        : game.accent === 'indigo'
+                                          ? 'border-indigo-ink/25 bg-indigo-ink-soft/65'
+                                          : game.accent === 'orchid'
+                                            ? 'border-orchid/25 bg-orchid-soft/65'
+                                            : game.accent === 'meadow'
+                                              ? 'border-meadow/25 bg-meadow-soft/65'
+                                              : game.accent === 'crimson'
+                                                ? 'border-crimson/25 bg-crimson-soft/65'
+                                                : game.accent === 'burgundy'
+                                                  ? 'border-burgundy/25 bg-burgundy-soft/65'
+                                                  : game.accent === 'bronze'
+                                                    ? 'border-bronze/25 bg-bronze-soft/65'
+                                                    : game.accent === 'walnut'
+                                                      ? 'border-walnut/25 bg-walnut-soft/65'
+                                                      : game.accent === 'sage'
+                                                        ? 'border-sage/25 bg-sage-soft/65'
+                                                        : game.accent === 'cobalt'
+                                                          ? 'border-cobalt/25 bg-cobalt-soft/65'
+                                                          : 'border-amber-honey/25 bg-amber-soft/65'
                     }`}
                   >
                     <div className="font-semibold text-ink">{liveMeta.primary}</div>

@@ -1,0 +1,2114 @@
+[
+  {
+    "id": "us-history-01",
+    "pack": "us-history",
+    "number": 1,
+    "title": "Founding Era",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SIGNERS OF THE DECLARATION",
+        "words": [
+          "ADAMS",
+          "FRANKLIN",
+          "HANCOCK",
+          "JEFFERSON"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "ORIGINAL THIRTEEN COLONIES",
+        "words": [
+          "DELAWARE",
+          "GEORGIA",
+          "MARYLAND",
+          "VIRGINIA"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "REVOLUTIONARY WAR BATTLES",
+        "words": [
+          "BUNKER HILL",
+          "LEXINGTON",
+          "SARATOGA",
+          "YORKTOWN"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ BELL",
+        "words": [
+          "COW",
+          "DUMB",
+          "LIBERTY",
+          "TINKER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-02",
+    "pack": "us-history",
+    "number": 2,
+    "title": "Westward Trails",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "ICONIC NATIONAL PARKS",
+        "words": [
+          "ACADIA",
+          "GLACIER",
+          "YELLOWSTONE",
+          "YOSEMITE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "HISTORIC WESTERN TRAILS",
+        "words": [
+          "CHISHOLM",
+          "MORMON",
+          "OREGON",
+          "SANTA FE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "MAJOR AMERICAN RIVERS",
+        "words": [
+          "COLORADO",
+          "HUDSON",
+          "MISSOURI",
+          "POTOMAC"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "GOLD RUSH TERMS",
+        "words": [
+          "CLAIM",
+          "NUGGET",
+          "PAN",
+          "PROSPECT"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-03",
+    "pack": "us-history",
+    "number": 3,
+    "title": "Presidential Homes",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "PRESIDENTIAL ESTATES",
+        "words": [
+          "HERMITAGE",
+          "MONTICELLO",
+          "MONTPELIER",
+          "MOUNT VERNON"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FACES ON U.S. COINS",
+        "words": [
+          "EISENHOWER",
+          "KENNEDY",
+          "LINCOLN",
+          "ROOSEVELT"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "U.S. CAPITOL ROOMS & SPACES",
+        "words": [
+          "CRYPT",
+          "GALLERY",
+          "ROTUNDA",
+          "SENATE"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ HOUSE",
+        "words": [
+          "CARRIAGE",
+          "GREEN",
+          "OPERA",
+          "WHITE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-04",
+    "pack": "us-history",
+    "number": 4,
+    "title": "American Ingenuity",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "FAMOUS AMERICAN INVENTORS",
+        "words": [
+          "CARVER",
+          "EDISON",
+          "FULTON",
+          "WHITNEY"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "APOLLO SPACEFLIGHT TERMS",
+        "words": [
+          "CAPSULE",
+          "EAGLE",
+          "ORBIT",
+          "SPLASHDOWN"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "WRIGHT BROTHERS MILESTONES",
+        "words": [
+          "BIPLANE",
+          "DAYTON",
+          "GLIDER",
+          "KITTY HAWK"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "THINGS WITH A PATENT",
+        "words": [
+          "BULB",
+          "PHONOGRAPH",
+          "TELEGRAPH",
+          "ZIPPER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-05",
+    "pack": "us-history",
+    "number": 5,
+    "title": "Civic & Constitutional",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "BRANCHES & CHAMBERS OF GOVT",
+        "words": [
+          "CONGRESS",
+          "EXECUTIVE",
+          "JUDICIAL",
+          "SUPREME"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "WORDS IN THE PREAMBLE",
+        "words": [
+          "BLESSINGS",
+          "JUSTICE",
+          "POSTERITY",
+          "TRANQUILITY"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "BILL OF RIGHTS FREEDOMS",
+        "words": [
+          "ASSEMBLY",
+          "PETITION",
+          "PRESS",
+          "SPEECH"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ PARTY",
+        "words": [
+          "BLOCK",
+          "DINNER",
+          "SURPRISE",
+          "TEA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-06",
+    "pack": "us-history",
+    "number": 6,
+    "title": "Great Lakes & Landmarks",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "THE GREAT LAKES",
+        "words": [
+          "ERIE",
+          "HURON",
+          "MICHIGAN",
+          "SUPERIOR"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FAMOUS AMERICAN BRIDGES",
+        "words": [
+          "BROOKLYN",
+          "GOLDEN GATE",
+          "MACKINAC",
+          "VERRAZZANO"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "HISTORIC SHIPS",
+        "words": [
+          "CONSTITUTION",
+          "MAYFLOWER",
+          "MONITOR",
+          "NINA"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "STATE CAPITALS NAMED FOR PRESIDENTS",
+        "words": [
+          "JACKSON",
+          "JEFFERSON CITY",
+          "LINCOLN",
+          "MADISON"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-07",
+    "pack": "us-history",
+    "number": 7,
+    "title": "American Songbook",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "PATRIOTIC SONGS",
+        "words": [
+          "AMERICA",
+          "BATTLE HYMN",
+          "DIXIE",
+          "YANKEE DOODLE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "HARLEM RENAISSANCE LEGENDS",
+        "words": [
+          "ARMSTRONG",
+          "ELLINGTON",
+          "HUGHES",
+          "HURSTON"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "CLASSIC U.S. HIGHWAYS",
+        "words": [
+          "BLUE RIDGE",
+          "LINCOLN HWY",
+          "PACIFIC COAST",
+          "ROUTE 66"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "STAR-SPANGLED BANNER WORDS",
+        "words": [
+          "BOMBS",
+          "DAWN",
+          "GLEAMING",
+          "RAMPARTS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-08",
+    "pack": "us-history",
+    "number": 8,
+    "title": "Trailblazers",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SUFFRAGE & CIVIL RIGHTS LEADERS",
+        "words": [
+          "ANTHONY",
+          "DOUGLASS",
+          "PARKS",
+          "TUBMAN"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FAMOUS FIRST LADIES",
+        "words": [
+          "ABIGAIL",
+          "DOLLEY",
+          "ELEANOR",
+          "JACQUELINE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "CIVIL RIGHTS LANDMARKS",
+        "words": [
+          "BIRMINGHAM",
+          "LITTLE ROCK",
+          "MONTGOMERY",
+          "SELMA"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ MARCH",
+        "words": [
+          "FREEDOM",
+          "LONG",
+          "VICTORY",
+          "WEDDING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-09",
+    "pack": "us-history",
+    "number": 9,
+    "title": "State Nicknames",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "STATE NICKNAME WORDS",
+        "words": [
+          "BUCKEYE",
+          "HOOSIER",
+          "LONE STAR",
+          "SUNSHINE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "COLONIAL CRAFTSPEOPLE",
+        "words": [
+          "BLACKSMITH",
+          "COOPER",
+          "MILLINER",
+          "TANNER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "ELLIS ISLAND EXPERIENCE",
+        "words": [
+          "FERRY",
+          "MANIFEST",
+          "PASSAGE",
+          "STEAMER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "STATES WITH \"NEW\" IN THEIR NAME",
+        "words": [
+          "HAMPSHIRE",
+          "JERSEY",
+          "MEXICO",
+          "YORK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-10",
+    "pack": "us-history",
+    "number": 10,
+    "title": "Tall Tales & Folklore",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "AMERICAN FOLKLORE HEROES",
+        "words": [
+          "APPLESEED",
+          "BUNYAN",
+          "CROCKETT",
+          "HENRY"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "1930S NEW DEAL PROGRAMS",
+        "words": [
+          "CCC",
+          "FDIC",
+          "TVA",
+          "WPA"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "HISTORIC BOSTON SITES",
+        "words": [
+          "FANEUIL",
+          "FENWAY",
+          "OLD NORTH",
+          "PAUL REVERE"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ TRAIL",
+        "words": [
+          "APPALACHIAN",
+          "CRUMB",
+          "HAPPY",
+          "PAPER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history-11",
+    "pack": "us-history",
+    "number": 11,
+    "title": "American Classics",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SMITHSONIAN MUSEUMS",
+        "words": [
+          "AIR & SPACE",
+          "AMERICAN ART",
+          "NATURAL HISTORY",
+          "POSTAL"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "BASEBALL HALL OF FAMERS",
+        "words": [
+          "AARON",
+          "DIMAGGIO",
+          "GEHRIG",
+          "ROBINSON"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "ICONIC U.S. REGIONAL FOODS",
+        "words": [
+          "BEIGNET",
+          "CHEESESTEAK",
+          "CHOWDER",
+          "GUMBO"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ DOLLAR",
+        "words": [
+          "BOTTOM",
+          "SAND",
+          "SILVER",
+          "TOP"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-01",
+    "pack": "classic-lit",
+    "number": 1,
+    "title": "Jane Austen Parlor",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "JANE AUSTEN HEROINES",
+        "words": [
+          "ANNE",
+          "ELINOR",
+          "ELIZABETH",
+          "EMMA"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FAMOUS AUSTEN ESTATES",
+        "words": [
+          "HARTFIELD",
+          "LONGBOURN",
+          "MANSFIELD",
+          "PEMBERLEY"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "REGENCY PARLOR PASTIMES",
+        "words": [
+          "EMBROIDERY",
+          "PIANOFORTE",
+          "WATERCOLOR",
+          "WHIST"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ ROOM",
+        "words": [
+          "DRAWING",
+          "ELBOW",
+          "POWDER",
+          "WAITING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-02",
+    "pack": "classic-lit",
+    "number": 2,
+    "title": "Afternoon Tea",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "AFTERNOON TEA TREATS",
+        "words": [
+          "CRUMPET",
+          "MACARON",
+          "SCONE",
+          "SHORTBREAD"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "CLASSIC BLACK TEAS",
+        "words": [
+          "ASSAM",
+          "CEYLON",
+          "DARJEELING",
+          "EARL GREY"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "TEA TABLE HARDWARE",
+        "words": [
+          "COZY",
+          "INFUSER",
+          "SAUCER",
+          "TEAPOT"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ CAKE",
+        "words": [
+          "CARROT",
+          "CUP",
+          "LAYER",
+          "POUND"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-03",
+    "pack": "classic-lit",
+    "number": 3,
+    "title": "Baker Street",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SHERLOCK HOLMES CHARACTERS",
+        "words": [
+          "HOLMES",
+          "HUDSON",
+          "MORIARTY",
+          "WATSON"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "DETECTIVE CLUES",
+        "words": [
+          "ALIBI",
+          "CIPHER",
+          "FOOTPRINT",
+          "MOTIVE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "LONDON LANDMARKS",
+        "words": [
+          "BIG BEN",
+          "PICCADILLY",
+          "TOWER BRIDGE",
+          "WESTMINSTER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "THINGS WITH A MAGNIFYING GLASS",
+        "words": [
+          "DETECTIVE",
+          "JEWELER",
+          "PHILATELIST",
+          "SEARCH BAR"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-04",
+    "pack": "classic-lit",
+    "number": 4,
+    "title": "Shakespeare's Stage",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SHAKESPEAREAN TRAGEDIES",
+        "words": [
+          "HAMLET",
+          "LEAR",
+          "MACBETH",
+          "OTHELLO"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "SHAKESPEAREAN COMEDIES",
+        "words": [
+          "AS YOU LIKE IT",
+          "MUCH ADO",
+          "TEMPEST",
+          "TWELFTH NIGHT"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "PARTS OF A THEATER",
+        "words": [
+          "BALCONY",
+          "CURTAIN",
+          "ORCHESTRA",
+          "WINGS"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ PLAY",
+        "words": [
+          "FAIR",
+          "FOUL",
+          "POWER",
+          "WORD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-05",
+    "pack": "classic-lit",
+    "number": 5,
+    "title": "Dickensian London",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "CHARLES DICKENS CHARACTERS",
+        "words": [
+          "COPPERFIELD",
+          "HAVISHAM",
+          "SCROOGE",
+          "TWIST"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "PARTS OF A HARDCOVER BOOK",
+        "words": [
+          "ENDPAPER",
+          "FOREWORD",
+          "JACKET",
+          "SPINE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "VICTORIAN STREET SIGHTS",
+        "words": [
+          "COBBLESTONE",
+          "GASLAMP",
+          "HANSOM",
+          "TOP HAT"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "WORDS AFTER \"GREAT\"",
+        "words": [
+          "BRITAIN",
+          "DANE",
+          "EXPECTATIONS",
+          "LAKES"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-06",
+    "pack": "classic-lit",
+    "number": 6,
+    "title": "English Countryside",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "ENGLISH GARDEN FLOWERS",
+        "words": [
+          "BLUEBELL",
+          "FOXGLOVE",
+          "LAVENDER",
+          "PRIMROSE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "BRITISH COUNTIES",
+        "words": [
+          "CORNWALL",
+          "DEVON",
+          "KENT",
+          "YORKSHIRE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "BEATRIX POTTER CHARACTERS",
+        "words": [
+          "BENJAMIN",
+          "JEMIMA",
+          "JEREMY",
+          "PETER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ GARDEN",
+        "words": [
+          "BEER",
+          "KITCHEN",
+          "ROCK",
+          "SECRET"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-07",
+    "pack": "classic-lit",
+    "number": 7,
+    "title": "Cozy Mysteries",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "AGATHA CHRISTIE SLEUTHS & STORIES",
+        "words": [
+          "MARPLE",
+          "NILE",
+          "ORIENT",
+          "POIROT"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "CLUE MANSION ROOMS",
+        "words": [
+          "BILLIARD",
+          "CONSERVATORY",
+          "LIBRARY",
+          "STUDY"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "SUSPECT ARCHETYPES",
+        "words": [
+          "BUTLER",
+          "COLONEL",
+          "DOWAGER",
+          "VICAR"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ PLOT",
+        "words": [
+          "GARDEN",
+          "GRAVE",
+          "SCATTER",
+          "TWIST"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-08",
+    "pack": "classic-lit",
+    "number": 8,
+    "title": "British Isles",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "UK CAPITAL CITIES",
+        "words": [
+          "BELFAST",
+          "CARDIFF",
+          "EDINBURGH",
+          "LONDON"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "SCOTTISH TRADITIONS",
+        "words": [
+          "BAGPIPE",
+          "HIGHLANDS",
+          "KILT",
+          "TARTAN"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "BRITISH PUB FARE",
+        "words": [
+          "BANGERS",
+          "FISH & CHIPS",
+          "PASTY",
+          "SHEPHERD'S PIE"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "BRITISH WORDS FOR EVERYDAY THINGS",
+        "words": [
+          "BOOT",
+          "JUMPER",
+          "LIFT",
+          "LORRY"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-09",
+    "pack": "classic-lit",
+    "number": 9,
+    "title": "Storybook Worlds",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "WIZARD OF OZ COMPANIONS",
+        "words": [
+          "DOROTHY",
+          "LION",
+          "SCARECROW",
+          "TIN MAN"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "WONDERLAND CHARACTERS",
+        "words": [
+          "ALICE",
+          "CHESHIRE",
+          "DORMOUSE",
+          "HATTER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "NARNIA TOUCHSTONES",
+        "words": [
+          "ASLAN",
+          "LAMPPOST",
+          "TURKISH DELIGHT",
+          "WARDROBE"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "FAMOUS FICTIONAL BEARS",
+        "words": [
+          "BALOO",
+          "PADDINGTON",
+          "POOH",
+          "YOGI"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-10",
+    "pack": "classic-lit",
+    "number": 10,
+    "title": "Poets & Verse",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "POETIC FORMS",
+        "words": [
+          "BALLAD",
+          "HAIKU",
+          "LIMERICK",
+          "SONNET"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FAMOUS BRITISH POETS",
+        "words": [
+          "BLAKE",
+          "KEATS",
+          "TENNYSON",
+          "WORDSWORTH"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "BRONTË NOVEL TOUCHSTONES",
+        "words": [
+          "EYRE",
+          "HEATHCLIFF",
+          "MOORS",
+          "THORNFIELD"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "OPEN ___",
+        "words": [
+          "BOOK",
+          "HOUSE",
+          "MIND",
+          "SECRET"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "classic-lit-11",
+    "pack": "classic-lit",
+    "number": 11,
+    "title": "American Novelists",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "LITTLE WOMEN SISTERS",
+        "words": [
+          "AMY",
+          "BETH",
+          "JO",
+          "MEG"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "MARK TWAIN CLASSICS",
+        "words": [
+          "FINN",
+          "MISSISSIPPI",
+          "SAWYER",
+          "STEAMBOAT"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "GREAT GATSBY MOTIFS",
+        "words": [
+          "DAISY",
+          "EAST EGG",
+          "GREEN LIGHT",
+          "JAZZ"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ BOOK",
+        "words": [
+          "CHECK",
+          "COMIC",
+          "COOK",
+          "POCKET"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-01",
+    "pack": "wordplay",
+    "number": 1,
+    "title": "Morning Routine",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "BREAKFAST STAPLES",
+        "words": [
+          "BACON",
+          "OATMEAL",
+          "PANCAKE",
+          "WAFFLE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "COFFEE SHOP ORDERS",
+        "words": [
+          "CORTADO",
+          "ESPRESSO",
+          "LATTE",
+          "MOCHA"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "THINGS THAT RING",
+        "words": [
+          "ALARM",
+          "DOORBELL",
+          "PHONE",
+          "TIMER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ TOAST",
+        "words": [
+          "FRENCH",
+          "MELBA",
+          "MILK",
+          "WEDDING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-02",
+    "pack": "wordplay",
+    "number": 2,
+    "title": "Double Meanings",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "CARD GAME TERMS",
+        "words": [
+          "DEAL",
+          "FLUSH",
+          "FOLD",
+          "TRUMP"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "WAYS TO COOK EGGS",
+        "words": [
+          "CODDLE",
+          "POACH",
+          "SCRAMBLE",
+          "SHIRR"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "THINGS YOU CAN PITCH",
+        "words": [
+          "CAMP",
+          "IDEA",
+          "TENT",
+          "VOICE"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "WORDS BEFORE \"BOARD\"",
+        "words": [
+          "CHALK",
+          "DASH",
+          "KEY",
+          "SPRING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-03",
+    "pack": "wordplay",
+    "number": 3,
+    "title": "Hidden Gems",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "PRECIOUS STONES",
+        "words": [
+          "EMERALD",
+          "OPAL",
+          "RUBY",
+          "SAPPHIRE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "SHADES OF GREEN",
+        "words": [
+          "JADE",
+          "OLIVE",
+          "PINE",
+          "SAGE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "SHINY METALS",
+        "words": [
+          "BRASS",
+          "CHROME",
+          "PEWTER",
+          "SILVER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ RING",
+        "words": [
+          "BOXING",
+          "KEY",
+          "MOOD",
+          "ONION"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-04",
+    "pack": "wordplay",
+    "number": 4,
+    "title": "Kitchen Cleverness",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "BAKING MEASUREMENTS",
+        "words": [
+          "CUP",
+          "DASH",
+          "PINCH",
+          "TABLESPOON"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "PASTA SHAPES",
+        "words": [
+          "FARFALLE",
+          "PENNE",
+          "RIGATONI",
+          "ROTINI"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "KITCHEN GADGETS",
+        "words": [
+          "COLANDER",
+          "GRATER",
+          "PEELER",
+          "WHISK"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "WORDS BEFORE \"POT\"",
+        "words": [
+          "CROCK",
+          "FLOWER",
+          "JACK",
+          "MELTING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-05",
+    "pack": "wordplay",
+    "number": 5,
+    "title": "Sound Alikes",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "PALINDROMES",
+        "words": [
+          "CIVIC",
+          "KAYAK",
+          "LEVEL",
+          "RADAR"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "THINGS WITH KEYS",
+        "words": [
+          "FLORIDA",
+          "MAP",
+          "PIANO",
+          "TYPEWRITER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "KINDS OF NUTS",
+        "words": [
+          "ALMOND",
+          "CASHEW",
+          "PECAN",
+          "WALNUT"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "HOMOPHONES OF BODY PARTS",
+        "words": [
+          "HARE",
+          "MUSSEL",
+          "TOW",
+          "WASTE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-06",
+    "pack": "wordplay",
+    "number": 6,
+    "title": "Weather & Sky",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "TYPES OF CLOUDS",
+        "words": [
+          "CIRRUS",
+          "CUMULUS",
+          "NIMBUS",
+          "STRATUS"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "LIGHT RAINFALLS",
+        "words": [
+          "DRIZZLE",
+          "MIST",
+          "SHOWER",
+          "SPRINKLE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "THINGS WITH A TAIL",
+        "words": [
+          "COMET",
+          "KITE",
+          "PEACOCK",
+          "TUXEDO"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ STORM",
+        "words": [
+          "BARN",
+          "BRAIN",
+          "FIRE",
+          "PERFECT"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-07",
+    "pack": "wordplay",
+    "number": 7,
+    "title": "Paper & Ink",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "OFFICE SUPPLIES",
+        "words": [
+          "BINDER",
+          "CLIPBOARD",
+          "HIGHLIGHTER",
+          "STAPLER"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FONT STYLES",
+        "words": [
+          "BOLD",
+          "ITALIC",
+          "SERIF",
+          "SCRIPT"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "WAYS TO FOLD PAPER",
+        "words": [
+          "CREASE",
+          "ORIGAMI",
+          "PLEAT",
+          "TUCK"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ PAPER",
+        "words": [
+          "FLY",
+          "SAND",
+          "TISSUE",
+          "WALL"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-08",
+    "pack": "wordplay",
+    "number": 8,
+    "title": "In the Garden",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "GARDENING TOOLS",
+        "words": [
+          "HOE",
+          "PRUNER",
+          "RAKE",
+          "TROWEL"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "CULINARY HERBS",
+        "words": [
+          "BASIL",
+          "DILL",
+          "ROSEMARY",
+          "THYME"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "SPRING BULBS",
+        "words": [
+          "CROCUS",
+          "DAFFODIL",
+          "HYACINTH",
+          "TULIP"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "WORDS AFTER \"GREEN\"",
+        "words": [
+          "HOUSE",
+          "LIGHT",
+          "ROOM",
+          "THUMB"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-09",
+    "pack": "wordplay",
+    "number": 9,
+    "title": "On the Move",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "WAYS TO WALK",
+        "words": [
+          "AMBLE",
+          "SAUNTER",
+          "STRIDE",
+          "STROLL"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "PARTS OF A BICYCLE",
+        "words": [
+          "CHAIN",
+          "HANDLEBAR",
+          "PEDAL",
+          "SPOKE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "ROAD SIGNS",
+        "words": [
+          "DETOUR",
+          "MERGE",
+          "STOP",
+          "YIELD"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ LINE",
+        "words": [
+          "CLOTHES",
+          "FINISH",
+          "PUNCH",
+          "SKY"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-10",
+    "pack": "wordplay",
+    "number": 10,
+    "title": "Sweet & Savory",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "PIE FILLINGS",
+        "words": [
+          "CHERRY",
+          "PEACH",
+          "PUMPKIN",
+          "RHUBARB"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "ICE CREAM TOPPINGS",
+        "words": [
+          "CARAMEL",
+          "FUDGE",
+          "SPRINKLES",
+          "WHIPPED CREAM"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "CHEESE VARIETIES",
+        "words": [
+          "BRIE",
+          "CHEDDAR",
+          "GOUDA",
+          "SWISS"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ BUTTER",
+        "words": [
+          "APPLE",
+          "COCOA",
+          "PEANUT",
+          "SHEA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wordplay-11",
+    "pack": "wordplay",
+    "number": 11,
+    "title": "Word Builders",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SYNONYMS FOR \"HAPPY\"",
+        "words": [
+          "CHEERY",
+          "GLAD",
+          "JOLLY",
+          "MERRY"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "THINGS WITH HANDS",
+        "words": [
+          "CARD GAME",
+          "CLOCK",
+          "FARM",
+          "SHIP CREW"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "MUSICAL TEMPOS",
+        "words": [
+          "ADAGIO",
+          "ALLEGRO",
+          "ANDANTE",
+          "PRESTO"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "START WITH A DAY ABBREVIATION",
+        "words": [
+          "MONARCH",
+          "SATIN",
+          "SUNDAE",
+          "WEDDING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-01",
+    "pack": "mixed",
+    "number": 1,
+    "title": "Cozy Cabin",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "WARM FABRICS",
+        "words": [
+          "CASHMERE",
+          "FLANNEL",
+          "FLEECE",
+          "WOOL"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FIREPLACE ESSENTIALS",
+        "words": [
+          "BELLOWS",
+          "EMBER",
+          "KINDLING",
+          "POKER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "HOT WINTER DRINKS",
+        "words": [
+          "CIDER",
+          "COCOA",
+          "MULLED WINE",
+          "TODDY"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ BLANKET",
+        "words": [
+          "ELECTRIC",
+          "PICNIC",
+          "SECURITY",
+          "WET"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-02",
+    "pack": "mixed",
+    "number": 2,
+    "title": "Game Night",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "CLASSIC BOARD GAMES",
+        "words": [
+          "CHECKERS",
+          "CLUE",
+          "MONOPOLY",
+          "SCRABBLE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "CHESS PIECES",
+        "words": [
+          "BISHOP",
+          "KNIGHT",
+          "PAWN",
+          "ROOK"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "THINGS YOU ROLL",
+        "words": [
+          "DICE",
+          "DOUGH",
+          "SLEEVES",
+          "THUNDER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ JACK",
+        "words": [
+          "APPLE",
+          "CRACKER",
+          "FLAP",
+          "LUMBER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-03",
+    "pack": "mixed",
+    "number": 3,
+    "title": "World Traveler",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "EUROPEAN CAPITALS",
+        "words": [
+          "LISBON",
+          "PRAGUE",
+          "ROME",
+          "VIENNA"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "AIRPORT STEPS",
+        "words": [
+          "BOARDING",
+          "CUSTOMS",
+          "LAYOVER",
+          "TERMINAL"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "FAMOUS WORLD MONUMENTS",
+        "words": [
+          "ACROPOLIS",
+          "COLOSSEUM",
+          "PETRA",
+          "TAJ MAHAL"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ TICKET",
+        "words": [
+          "GOLDEN",
+          "MEAL",
+          "PARKING",
+          "ROUND-TRIP"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-04",
+    "pack": "mixed",
+    "number": 4,
+    "title": "At the Symphony",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "STRING INSTRUMENTS",
+        "words": [
+          "CELLO",
+          "HARP",
+          "VIOLA",
+          "VIOLIN"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "WOODWIND INSTRUMENTS",
+        "words": [
+          "BASSOON",
+          "CLARINET",
+          "FLUTE",
+          "OBOE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "FAMOUS COMPOSERS",
+        "words": [
+          "BACH",
+          "CHOPIN",
+          "MOZART",
+          "VIVALDI"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ NOTE",
+        "words": [
+          "BANK",
+          "FOOT",
+          "GRACE",
+          "KEY"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-05",
+    "pack": "mixed",
+    "number": 5,
+    "title": "By the Sea",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SEASIDE TREASURES",
+        "words": [
+          "CONCH",
+          "DRIFTWOOD",
+          "SAND DOLLAR",
+          "SEA GLASS"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "SHOREBIRDS",
+        "words": [
+          "GULL",
+          "HERON",
+          "PELICAN",
+          "PLOVER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "BOATING TERMS",
+        "words": [
+          "ANCHOR",
+          "BOW",
+          "STARBOARD",
+          "STERN"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "WORDS AFTER \"SEA\"",
+        "words": [
+          "BREEZE",
+          "HORSE",
+          "LEVEL",
+          "SALT"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-06",
+    "pack": "mixed",
+    "number": 6,
+    "title": "Stargazing",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "ZODIAC CONSTELLATIONS",
+        "words": [
+          "ARIES",
+          "GEMINI",
+          "LEO",
+          "LIBRA"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "PLANETS WITH RINGS",
+        "words": [
+          "JUPITER",
+          "NEPTUNE",
+          "SATURN",
+          "URANUS"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "PHASES OF THE MOON",
+        "words": [
+          "CRESCENT",
+          "FULL",
+          "GIBBOUS",
+          "NEW"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ STAR",
+        "words": [
+          "ALL",
+          "FALLING",
+          "GOLD",
+          "NORTH"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-07",
+    "pack": "mixed",
+    "number": 7,
+    "title": "Craft Basket",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "KNITTING & SEWING TERMS",
+        "words": [
+          "BOBBIN",
+          "PURL",
+          "STITCH",
+          "THIMBLE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "PAINTER'S TOOLS",
+        "words": [
+          "CANVAS",
+          "EASEL",
+          "PALETTE",
+          "TURPENTINE"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "SHADES OF BLUE",
+        "words": [
+          "COBALT",
+          "INDIGO",
+          "NAVY",
+          "TEAL"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ THREAD",
+        "words": [
+          "COMMON",
+          "CONVERSATION",
+          "SCREW",
+          "SILK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-08",
+    "pack": "mixed",
+    "number": 8,
+    "title": "Farmers Market",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "SUMMER STONE FRUITS",
+        "words": [
+          "APRICOT",
+          "CHERRY",
+          "NECTARINE",
+          "PLUM"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "ROOT VEGETABLES",
+        "words": [
+          "BEET",
+          "PARSNIP",
+          "RADISH",
+          "TURNIP"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "ARTISAN BREADS",
+        "words": [
+          "BAGUETTE",
+          "BRIOCHE",
+          "CIABATTA",
+          "SOURDOUGH"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ JAM",
+        "words": [
+          "PAPER",
+          "PEARL",
+          "SPACE",
+          "TRAFFIC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-09",
+    "pack": "mixed",
+    "number": 9,
+    "title": "Silver Screen",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "CLASSIC HOLLYWOOD STARS",
+        "words": [
+          "BOGART",
+          "GRANT",
+          "HEPBURN",
+          "STEWART"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "MOVIE GENRES",
+        "words": [
+          "COMEDY",
+          "MUSICAL",
+          "NOIR",
+          "WESTERN"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "FILM CREW ROLES",
+        "words": [
+          "DIRECTOR",
+          "EDITOR",
+          "GAFFER",
+          "PRODUCER"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ SCREEN",
+        "words": [
+          "SILK",
+          "SILVER",
+          "SPLIT",
+          "SUN"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-10",
+    "pack": "mixed",
+    "number": 10,
+    "title": "Woodland Walk",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "DECIDUOUS TREES",
+        "words": [
+          "BIRCH",
+          "ELM",
+          "MAPLE",
+          "OAK"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "FOREST CRITTERS",
+        "words": [
+          "BADGER",
+          "CHIPMUNK",
+          "FOX",
+          "RACCOON"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "CAMPING GEAR",
+        "words": [
+          "CANTEEN",
+          "COMPASS",
+          "LANTERN",
+          "THERMOS"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "THINGS WITH BARK",
+        "words": [
+          "CINNAMON",
+          "DOG",
+          "PEPPERMINT",
+          "REDWOOD"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixed-11",
+    "pack": "mixed",
+    "number": 11,
+    "title": "Sunday Afternoon",
+    "groups": [
+      {
+        "difficulty": "yellow",
+        "category": "NEWSPAPER SECTIONS",
+        "words": [
+          "CROSSWORD",
+          "EDITORIAL",
+          "METRO",
+          "STYLE"
+        ]
+      },
+      {
+        "difficulty": "green",
+        "category": "COZY CHAIRS",
+        "words": [
+          "ARMCHAIR",
+          "GLIDER",
+          "RECLINER",
+          "ROCKER"
+        ]
+      },
+      {
+        "difficulty": "blue",
+        "category": "CAT BEHAVIORS",
+        "words": [
+          "KNEAD",
+          "NAP",
+          "POUNCE",
+          "PURR"
+        ]
+      },
+      {
+        "difficulty": "purple",
+        "category": "___ TIME",
+        "words": [
+          "BED",
+          "PRIME",
+          "STORY",
+          "TEA"
+        ]
+      }
+    ]
+  }
+]

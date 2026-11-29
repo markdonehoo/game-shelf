@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { TopBar } from './components/TopBar';
 import { HomeShelf } from './components/HomeShelf';
+import { BuyMeACoffeeFooter } from './components/BuyMeACoffeeFooter';
 import { GAME_REGISTRY, getGameById } from './games/gameRegistry';
 import {
   loadAppSettings,
@@ -78,6 +79,8 @@ export function App() {
       ) : (
         <HomeShelf games={[...GAME_REGISTRY]} onSelectGame={handleSelectGame} />
       )}
+
+      <BuyMeACoffeeFooter />
     </div>
   );
 }

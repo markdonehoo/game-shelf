@@ -1,0 +1,134 @@
+[
+  {
+    "id": "lavender",
+    "name": "English Lavender",
+    "latinName": "Lavandula angustifolia",
+    "funFact": "Valued in English cottage gardens for centuries, a single brushed sprig scents a whole parlor.",
+    "variants": [
+      { "id": "lav-royal", "name": "Royal Violet", "petal": "#7E62A8", "petalAccent": "#B7A1D6", "leaf": "#6D8F74", "isRare": false },
+      { "id": "lav-heather", "name": "Heather Mist", "petal": "#9B7AB8", "petalAccent": "#D5C3E8", "leaf": "#7FA085", "isRare": false },
+      { "id": "lav-snow", "name": "Silver Snow Lavender", "petal": "#EDE8F5", "petalAccent": "#C8B8DF", "leaf": "#90B09B", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunburst Sunflower",
+    "latinName": "Helianthus annuus",
+    "funFact": "Young sunflower buds gently turn to follow the sun from east to west each day.",
+    "variants": [
+      { "id": "sun-honey", "name": "Honey Gold", "petal": "#F2B830", "petalAccent": "#6E462A", "leaf": "#528246", "isRare": false },
+      { "id": "sun-autumn", "name": "Autumn Velvet", "petal": "#C95D3A", "petalAccent": "#4F3122", "leaf": "#4C7543", "isRare": false },
+      { "id": "sun-lemon", "name": "Vanilla Cream Pastel", "petal": "#FBE7A1", "petalAccent": "#8F653E", "leaf": "#6E9A5E", "isRare": true }
+    ]
+  },
+  {
+    "id": "ivy",
+    "name": "Trailing Ivy",
+    "latinName": "Hedera helix",
+    "funFact": "A classic symbol of friendship and cozy stone cottages, thriving happily on bright windowsills.",
+    "variants": [
+      { "id": "ivy-emerald", "name": "Woodland Emerald", "petal": "#3E7A50", "petalAccent": "#69A374", "leaf": "#2F6340", "isRare": false },
+      { "id": "ivy-sage", "name": "Cottage Sage", "petal": "#678F72", "petalAccent": "#99BA9F", "leaf": "#4F755A", "isRare": false },
+      { "id": "ivy-variegated", "name": "Cream-Edged Variegated", "petal": "#4B835B", "petalAccent": "#F6EED9", "leaf": "#3D704C", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "Teacup Rose",
+    "latinName": "Rosa chinensis",
+    "funFact": "Miniature teacup roses bloom cheerfully indoors, filling sunny window nooks with gentle fragrance.",
+    "variants": [
+      { "id": "rose-crimson", "name": "Heirloom Crimson", "petal": "#C44D56", "petalAccent": "#EBA4AA", "leaf": "#47784C", "isRare": false },
+      { "id": "rose-apricot", "name": "Apricot Tea", "petal": "#E89B72", "petalAccent": "#FAD6BF", "leaf": "#558257", "isRare": false },
+      { "id": "rose-pearl", "name": "Porcelain Blush Pastel", "petal": "#F4D3DC", "petalAccent": "#FFF7F9", "leaf": "#649168", "isRare": true }
+    ]
+  },
+  {
+    "id": "orchid",
+    "name": "Moonlight Orchid",
+    "latinName": "Phalaenopsis aphrodite",
+    "funFact": "Known as the moth orchid, its graceful arching blooms can stay radiant for months at a time.",
+    "variants": [
+      { "id": "orc-ivory", "name": "Moonlit Ivory", "petal": "#FFFDF7", "petalAccent": "#E9B959", "leaf": "#4A7A58", "isRare": false },
+      { "id": "orc-lilac", "name": "Orchid Lilac", "petal": "#CFA2D4", "petalAccent": "#925799", "leaf": "#4A7A58", "isRare": false },
+      { "id": "orc-star", "name": "Starlight Rose Morph", "petal": "#F8E6F2", "petalAccent": "#D46E94", "leaf": "#5D8E6D", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "strawberry",
+    "name": "Wild Strawberry",
+    "latinName": "Fragaria vesca",
+    "funFact": "Alpine strawberries produce tiny porcelain-white blossoms and sweet ruby berries all summer long.",
+    "variants": [
+      { "id": "str-ruby", "name": "Alpine Ruby", "petal": "#D1494E", "petalAccent": "#FFFDF8", "leaf": "#4B7E47", "isRare": false },
+      { "id": "str-coral", "name": "Blush Berry", "petal": "#E67A7E", "petalAccent": "#FFF8F2", "leaf": "#55884F", "isRare": false },
+      { "id": "str-gold", "name": "Golden Honeyberry", "petal": "#F2C45A", "petalAccent": "#FFFDF5", "leaf": "#5C9154", "isRare": true }
+    ]
+  },
+  {
+    "id": "bluebell",
+    "name": "Bluebell Cluster",
+    "latinName": "Hyacinthoides non-scripta",
+    "funFact": "Nodding bluebells carpet ancient British woodlands every spring like a quiet cobalt mist.",
+    "variants": [
+      { "id": "blu-peri", "name": "Woodland Periwinkle", "petal": "#5A7AC2", "petalAccent": "#9EB6E8", "leaf": "#4A7C52", "isRare": false },
+      { "id": "blu-sky", "name": "Cornflower Sky", "petal": "#6E9ED4", "petalAccent": "#BED8F5", "leaf": "#56895E", "isRare": false },
+      { "id": "blu-opal", "name": "Dewdrop Opal Pastel", "petal": "#CBE1F5", "petalAccent": "#F4F9FD", "leaf": "#689B73", "isRare": true }
+    ]
+  },
+  {
+    "id": "fern",
+    "name": "Golden Fern",
+    "latinName": "Nephrolepis exaltata",
+    "funFact": "Feathered Victorian parlor ferns love gentle misting and add soft movement to any sunlit shelf.",
+    "variants": [
+      { "id": "frn-meadow", "name": "Parlor Meadow", "petal": "#4E8852", "petalAccent": "#85B87B", "leaf": "#3A6E40", "isRare": false },
+      { "id": "frn-chartreuse", "name": "Sunlit Chartreuse", "petal": "#7EA852", "petalAccent": "#B7D485", "leaf": "#5B873C", "isRare": false },
+      { "id": "frn-gilded", "name": "Gilded Tip Variegated", "petal": "#699C62", "petalAccent": "#F3D98B", "leaf": "#4C7D4A", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "camellia",
+    "name": "Camellia",
+    "latinName": "Camellia japonica",
+    "funFact": "Admired for its crisp, symmetrical layers of petals and glossy evergreen leaves even in cool months.",
+    "variants": [
+      { "id": "cam-coral", "name": "Coral Rose", "petal": "#D96A6C", "petalAccent": "#F4B4B5", "leaf": "#2F6248", "isRare": false },
+      { "id": "cam-ruby", "name": "Velvet Ruby", "petal": "#A83B4A", "petalAccent": "#DE8592", "leaf": "#2A5740", "isRare": false },
+      { "id": "cam-swirl", "name": "Porcelain Swirl Pastel", "petal": "#F6DCE1", "petalAccent": "#D96A7C", "leaf": "#3D7357", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "sweet-pea",
+    "name": "Sweet Pea",
+    "latinName": "Lathyrus odoratus",
+    "funFact": "Climbing sweet peas curl delicate tendrils around trellises and perfume summer porches at dusk.",
+    "variants": [
+      { "id": "pea-blush", "name": "Lavender Blush", "petal": "#C589B8", "petalAccent": "#ECCAE4", "leaf": "#588C57", "isRare": false },
+      { "id": "pea-peach", "name": "Peach Blossom", "petal": "#E89B84", "petalAccent": "#FAD4C8", "leaf": "#5E925B", "isRare": false },
+      { "id": "pea-frost", "name": "Frosted Lilac-Cream", "petal": "#E3D6F2", "petalAccent": "#FFF6E6", "leaf": "#6D9E6B", "isRare": true }
+    ]
+  },
+  {
+    "id": "foxglove",
+    "name": "Foxglove",
+    "latinName": "Digitalis purpurea",
+    "funFact": "Bumblebees adore tucked-in foxglove bells, which stack up a tall spire like miniature cottage lanterns.",
+    "variants": [
+      { "id": "fox-plum", "name": "Cottage Plum", "petal": "#A35887", "petalAccent": "#F2D5E6", "leaf": "#4C7A4F", "isRare": false },
+      { "id": "fox-apricot", "name": "Warm Apricot", "petal": "#DF9570", "petalAccent": "#FCE6D7", "leaf": "#548257", "isRare": false },
+      { "id": "fox-ivory", "name": "Speckled Ivory Gold", "petal": "#F9F1DF", "petalAccent": "#E5B454", "leaf": "#5D8C60", "isRare": true, "variegated": true }
+    ]
+  },
+  {
+    "id": "monstera",
+    "name": "Monstera",
+    "latinName": "Monstera deliciosa",
+    "funFact": "Its famous scalloped leaf splits allow dappled tropical sunlight to reach lower leaves effortlessly.",
+    "variants": [
+      { "id": "mon-jade", "name": "Jungle Jade", "petal": "#2E6E52", "petalAccent": "#539474", "leaf": "#235740", "isRare": false },
+      { "id": "mon-moss", "name": "Moss Velvet", "petal": "#487E57", "petalAccent": "#74A87F", "leaf": "#366343", "isRare": false },
+      { "id": "mon-albo", "name": "Albo Cream Variegated", "petal": "#357558", "petalAccent": "#FAF5E6", "leaf": "#2A5E46", "isRare": true, "variegated": true }
+    ]
+  }
+]

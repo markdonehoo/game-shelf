@@ -11,7 +11,16 @@ export type GameAccent =
   | 'sepia'
   | 'slate'
   | 'coral'
-  | 'emerald';
+  | 'emerald'
+  | 'indigo'
+  | 'orchid'
+  | 'meadow'
+  | 'crimson'
+  | 'burgundy'
+  | 'bronze'
+  | 'walnut'
+  | 'sage'
+  | 'cobalt';
 
 export interface GameViewProps {
   onBackToShelf: () => void;

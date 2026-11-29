@@ -1,0 +1,2889 @@
+[
+  {
+    "id": "garden-01",
+    "theme": "garden",
+    "number": 1,
+    "title": "Tulip Bud",
+    "caption": "A bright spring tulip stitched in warm crimson and meadow green.",
+    "size": 5,
+    "palette": {
+      "r": "#C85046",
+      "g": "#4F7A42",
+      "y": "#E5AE3C"
+    },
+    "colorGrid": [
+      "r.r.r",
+      "rrrrr",
+      ".ryr.",
+      "..g..",
+      ".ggg."
+    ],
+    "rowClues": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-02",
+    "theme": "garden",
+    "number": 2,
+    "title": "Clover Leaf",
+    "caption": "A lucky four-petal clover square from a sunny porch quilt.",
+    "size": 5,
+    "palette": {
+      "g": "#4F7A42",
+      "l": "#82AD6C",
+      "s": "#2E5936"
+    },
+    "colorGrid": [
+      ".g.g.",
+      "gglgg",
+      ".lsl.",
+      "gg.gg",
+      "..s.."
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        1,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-03",
+    "theme": "garden",
+    "number": 3,
+    "title": "Honeybee",
+    "caption": "A busy little bee humming over the lavender border.",
+    "size": 5,
+    "palette": {
+      "w": "#A8D1E6",
+      "y": "#EAB949",
+      "k": "#3A322A"
+    },
+    "colorGrid": [
+      ".w.w.",
+      ".www.",
+      "kykyk",
+      "kykyk",
+      ".kkk."
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-04",
+    "theme": "garden",
+    "number": 4,
+    "title": "Sunlit Daisy",
+    "caption": "Crisp white petals radiating around a golden honey center.",
+    "size": 8,
+    "palette": {
+      "w": "#FFFDF8",
+      "y": "#E8B23A",
+      "g": "#4F7A42",
+      "b": "#87B5C9"
+    },
+    "colorGrid": [
+      "...ww...",
+      ".w.ww.w.",
+      "wwyyyyww",
+      ".wyyyyw.",
+      ".w.ww.w.",
+      "...gg...",
+      ".g.gg.g.",
+      "..gggg.."
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        4
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-05",
+    "theme": "garden",
+    "number": 5,
+    "title": "Watering Can",
+    "caption": "A vintage tin watering can ready for the morning roses.",
+    "size": 8,
+    "palette": {
+      "t": "#3D7E7A",
+      "l": "#7DB5B0",
+      "s": "#D98A1C",
+      "w": "#8CC4DE"
+    },
+    "colorGrid": [
+      "...ttt..",
+      "..t...t.",
+      "w.ttttt.",
+      "wwtlllt.",
+      ".wtlllt.",
+      "..ttttt.",
+      "..ttttt.",
+      "..sssss."
+    ],
+    "rowClues": [
+      [
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        7
+      ],
+      [
+        6
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        7
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        7
+      ],
+      [
+        0
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-06",
+    "theme": "garden",
+    "number": 6,
+    "title": "Garden Butterfly",
+    "caption": "A fluttering monarch motif bordered in warm cream.",
+    "size": 8,
+    "palette": {
+      "o": "#D97B38",
+      "y": "#F2C14E",
+      "k": "#3A322A",
+      "p": "#B56357"
+    },
+    "colorGrid": [
+      ".k....k.",
+      "oo.kk.oo",
+      "oyokkyyo",
+      "oookkooo",
+      ".ppkkpp.",
+      ".p.kk.p.",
+      "pp.kk.pp",
+      "...kk..."
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        3,
+        1
+      ],
+      [
+        7
+      ],
+      [
+        3
+      ],
+      [
+        7
+      ],
+      [
+        7
+      ],
+      [
+        3
+      ],
+      [
+        7
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-07",
+    "theme": "garden",
+    "number": 7,
+    "title": "Blooming Rose",
+    "caption": "A classic heirloom rose square stitched in berry and sage.",
+    "size": 10,
+    "palette": {
+      "r": "#BA4E5A",
+      "p": "#E397A0",
+      "g": "#4F7A42",
+      "d": "#355B2D"
+    },
+    "colorGrid": [
+      "...rrrr...",
+      "..rppppr..",
+      ".rprrrprr.",
+      ".rprpprpr.",
+      "..rrpprr..",
+      "...rrrr...",
+      ".gg.dd.gg.",
+      "ggggddgggg",
+      ".gg.dd.gg.",
+      "....dd...."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        10
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-08",
+    "theme": "garden",
+    "number": 8,
+    "title": "Potted Sunflower",
+    "caption": "Golden sunflower petals cheering up a terracotta windowsill pot.",
+    "size": 10,
+    "palette": {
+      "y": "#EAB93E",
+      "c": "#6B442A",
+      "g": "#4F7A42",
+      "t": "#B65A3A"
+    },
+    "colorGrid": [
+      "...yyyy...",
+      "..yyccyy..",
+      ".yyccccyy.",
+      ".yyccccyy.",
+      "..yyccyy..",
+      "...yyyy...",
+      ".gg.gg.gg.",
+      "..tttttt..",
+      "..tttttt..",
+      "...tttt..."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "colClues": [
+      [
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "garden-09",
+    "theme": "garden",
+    "number": 9,
+    "title": "Meadow Birdhouse",
+    "caption": "A painted wooden birdhouse tucked beneath the apple tree.",
+    "size": 10,
+    "palette": {
+      "r": "#B65A3A",
+      "w": "#EAD7B7",
+      "t": "#4E7D78",
+      "k": "#3A322A",
+      "g": "#4F7A42"
+    },
+    "colorGrid": [
+      "....rr....",
+      "...rrrr...",
+      "..rrrrrr..",
+      ".rrrrrrrr.",
+      "..wwkkww..",
+      "..wwkkww..",
+      "..wwwwww..",
+      "..tttttt..",
+      "....gg....",
+      "..gggggg.."
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        2
+      ],
+      [
+        6
+      ]
+    ],
+    "colClues": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-01",
+    "theme": "kitchen",
+    "number": 1,
+    "title": "Teacup",
+    "caption": "A steaming cup of afternoon Earl Grey on a warm saucer.",
+    "size": 5,
+    "palette": {
+      "b": "#3B6E8C",
+      "s": "#C9D9E2",
+      "c": "#D98A1C"
+    },
+    "colorGrid": [
+      ".s.s.",
+      "bbbb.",
+      "bbbbb",
+      "bbbb.",
+      "ccccc"
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "colClues": [
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-02",
+    "theme": "kitchen",
+    "number": 2,
+    "title": "Strawberry",
+    "caption": "A sweet summer berry picked fresh for jam.",
+    "size": 5,
+    "palette": {
+      "g": "#4F7A42",
+      "r": "#C85046",
+      "y": "#F4CE6A"
+    },
+    "colorGrid": [
+      ".ggg.",
+      "rrrrr",
+      "ryryr",
+      ".rrr.",
+      "..r.."
+    ],
+    "rowClues": [
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-03",
+    "theme": "kitchen",
+    "number": 3,
+    "title": "Slice of Pie",
+    "caption": "A golden-crust slice of cherry pie fresh from the oven.",
+    "size": 5,
+    "palette": {
+      "c": "#D69F52",
+      "r": "#B94A3E",
+      "w": "#FFF5E1"
+    },
+    "colorGrid": [
+      "...c.",
+      "..ccc",
+      ".wrrr",
+      "crrrr",
+      "ccccc"
+    ],
+    "rowClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-04",
+    "theme": "kitchen",
+    "number": 4,
+    "title": "Cozy Teapot",
+    "caption": "A plump blue-and-cream teapot wearing its finest sheen.",
+    "size": 8,
+    "palette": {
+      "b": "#3B6E8C",
+      "l": "#8AB4CC",
+      "g": "#D98A1C"
+    },
+    "colorGrid": [
+      "...gg...",
+      "..bbbb..",
+      "b.bllb.b",
+      "bbblbbbb",
+      ".bbbbbb.",
+      "..bbbb..",
+      "..bbbb..",
+      ".gggggg."
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        7
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-05",
+    "theme": "kitchen",
+    "number": 5,
+    "title": "Warm Muffin",
+    "caption": "A freshly baked blueberry muffin with a domed cinnamon top.",
+    "size": 8,
+    "palette": {
+      "c": "#C6854B",
+      "b": "#435888",
+      "p": "#D9A773",
+      "w": "#F5E4C8"
+    },
+    "colorGrid": [
+      "..cccc..",
+      ".ccbbcc.",
+      "cccbcccc",
+      "cccccccc",
+      ".pwpwpw.",
+      ".pwpwpw.",
+      "..pppp..",
+      "..pppp.."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        5
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        5
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-06",
+    "theme": "kitchen",
+    "number": 6,
+    "title": "Orchard Apple",
+    "caption": "A crisp autumn apple with a glossy highlight and green leaf.",
+    "size": 8,
+    "palette": {
+      "g": "#4F7A42",
+      "s": "#7A5033",
+      "r": "#C44B41",
+      "w": "#F5CFC7"
+    },
+    "colorGrid": [
+      "....sgg.",
+      "...ss...",
+      ".rrrrrr.",
+      "rrwrrrrr",
+      "rrwrrrrr",
+      "rrrrrrrr",
+      ".rrrrrr.",
+      "..rrrr.."
+    ],
+    "rowClues": [
+      [
+        3
+      ],
+      [
+        2
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "colClues": [
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-07",
+    "theme": "kitchen",
+    "number": 7,
+    "title": "Whistling Kettle",
+    "caption": "A copper stovetop kettle singing softly for tea time.",
+    "size": 10,
+    "palette": {
+      "k": "#3A322A",
+      "c": "#C46D3B",
+      "l": "#E5A370",
+      "s": "#B8CBD6"
+    },
+    "colorGrid": [
+      "...kkkk...",
+      "..k....k..",
+      ".k.ssss.k.",
+      "..cccccc..",
+      "c.ccllcc.c",
+      "ccccllcccc",
+      ".cccccccc.",
+      ".cccccccc.",
+      "..cccccc..",
+      ".kkkkkkkk."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-08",
+    "theme": "kitchen",
+    "number": 8,
+    "title": "Layer Cake",
+    "caption": "A celebratory tiered berry sponge cake with a glowing candle.",
+    "size": 10,
+    "palette": {
+      "y": "#F4BE52",
+      "r": "#C85046",
+      "w": "#FFF8EB",
+      "p": "#E6A4A8",
+      "b": "#8C5A32"
+    },
+    "colorGrid": [
+      "....yy....",
+      "....rr....",
+      "..wwwwww..",
+      "..wppppw..",
+      ".wwwwwwww.",
+      ".wrrrrrrw.",
+      ".wwwwwwww.",
+      ".wppppppw.",
+      ".wwwwwwww.",
+      "bbbbbbbbbb"
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "kitchen-09",
+    "theme": "kitchen",
+    "number": 9,
+    "title": "Coffee Carafe",
+    "caption": "A morning glass coffee pot keeping a fresh brew warm.",
+    "size": 10,
+    "palette": {
+      "k": "#3A322A",
+      "g": "#98B8C8",
+      "c": "#6B4226",
+      "a": "#D98A1C"
+    },
+    "colorGrid": [
+      "...kkkk...",
+      "..kkkkkk..",
+      "..gggggg..",
+      ".g.gggg.k.",
+      ".g.cccc.k.",
+      ".gcccccck.",
+      "..cccccc..",
+      "..cccccc..",
+      "..aaaaaa..",
+      ".kkkkkkkk."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ]
+    ],
+    "colClues": [
+      [
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-01",
+    "theme": "quilts",
+    "number": 1,
+    "title": "Pinwheel",
+    "caption": "A classic spinning pinwheel patch in indigo and buttercup.",
+    "size": 5,
+    "palette": {
+      "b": "#3B5B8A",
+      "y": "#E8B647",
+      "r": "#C45348"
+    },
+    "colorGrid": [
+      "bb.y.",
+      "bbyy.",
+      "..r..",
+      ".yybb",
+      ".y.bb"
+    ],
+    "rowClues": [
+      [
+        2,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        1
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-02",
+    "theme": "quilts",
+    "number": 2,
+    "title": "Heart Patch",
+    "caption": "A hand-appliquéd crimson heart square for the center row.",
+    "size": 5,
+    "palette": {
+      "r": "#C85046",
+      "p": "#E89B94"
+    },
+    "colorGrid": [
+      ".r.r.",
+      "rrprr",
+      "rrrrr",
+      ".rrr.",
+      "..r.."
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-03",
+    "theme": "quilts",
+    "number": 3,
+    "title": "Diamond Star",
+    "caption": "A crisp four-point star diamond stitched in teal and gold.",
+    "size": 5,
+    "palette": {
+      "t": "#1E6B69",
+      "y": "#EAB949",
+      "c": "#C85046"
+    },
+    "colorGrid": [
+      "..t..",
+      ".tyt.",
+      "tycyt",
+      ".tyt.",
+      "..t.."
+    ],
+    "rowClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-04",
+    "theme": "quilts",
+    "number": 4,
+    "title": "Log Cabin",
+    "caption": "Traditional hearth-centered log cabin strips in warm calico.",
+    "size": 8,
+    "palette": {
+      "r": "#C44D42",
+      "b": "#3B5B8A",
+      "y": "#E4B14C",
+      "g": "#4F7A42"
+    },
+    "colorGrid": [
+      "bbbbbbbb",
+      "b......y",
+      "b.gggg.y",
+      "b.grrg.y",
+      "b.grrg.y",
+      "b.gggg.y",
+      "b......y",
+      "yyyyyyyy"
+    ],
+    "rowClues": [
+      [
+        8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        8
+      ]
+    ],
+    "colClues": [
+      [
+        8
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        8
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-05",
+    "theme": "quilts",
+    "number": 5,
+    "title": "Bowtie Block",
+    "caption": "A charming heirloom bowtie square in plum and warm gold.",
+    "size": 8,
+    "palette": {
+      "p": "#6D3B56",
+      "y": "#E8B647",
+      "t": "#3D7E7A"
+    },
+    "colorGrid": [
+      "pp....tt",
+      "ppp..ttt",
+      "pppyyttt",
+      "..pyyt..",
+      "..tyyp..",
+      "tttyyppp",
+      "ttt..ppp",
+      "tt....pp"
+    ],
+    "rowClues": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        8
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-06",
+    "theme": "quilts",
+    "number": 6,
+    "title": "Evening Star",
+    "caption": "An eight-point prairie star stitched in navy and honey.",
+    "size": 8,
+    "palette": {
+      "n": "#243B55",
+      "y": "#EAB949",
+      "r": "#C85046"
+    },
+    "colorGrid": [
+      "...nn...",
+      ".y.nn.y.",
+      "..ynny..",
+      "nnnrnnnn",
+      "nnnnrnnn",
+      "..ynny..",
+      ".y.nn.y.",
+      "...nn..."
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-07",
+    "theme": "quilts",
+    "number": 7,
+    "title": "Ohio Star",
+    "caption": "A treasured Midwestern quilt block in indigo, crimson, and cream.",
+    "size": 10,
+    "palette": {
+      "n": "#2C4975",
+      "r": "#C44D42",
+      "y": "#EAB949",
+      "t": "#2E6B53"
+    },
+    "colorGrid": [
+      "....nn....",
+      "...nnnn...",
+      ".rrnnnnrr.",
+      ".rryyyyrr.",
+      "nnnyttynnn",
+      "nnnyttynnn",
+      ".rryyyyrr.",
+      ".rrnnnnrr.",
+      "...nnnn...",
+      "....nn...."
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        8
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-08",
+    "theme": "quilts",
+    "number": 8,
+    "title": "Heirloom Heart",
+    "caption": "A framed folk-art heart block surrounded by corner stitches.",
+    "size": 10,
+    "palette": {
+      "r": "#C44D42",
+      "p": "#E69B95",
+      "g": "#2E6B53",
+      "y": "#EAB949"
+    },
+    "colorGrid": [
+      "gg......gg",
+      "g..rr.rr..",
+      "..rrprprr.",
+      ".rrrppprrr",
+      ".rrrrrrrrr",
+      "..rrrrrrr.",
+      "...rrrrr..",
+      "....rrr...",
+      "g....r...g",
+      "gg..yyy.gg"
+    ],
+    "rowClues": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        7
+      ],
+      [
+        9
+      ],
+      [
+        9
+      ],
+      [
+        7
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "quilts-09",
+    "theme": "quilts",
+    "number": 9,
+    "title": "Cathedral Window",
+    "caption": "Layered jewel-tone arches inspired by classic cathedral quilts.",
+    "size": 10,
+    "palette": {
+      "t": "#1E6B69",
+      "p": "#6D3B56",
+      "y": "#EAB949",
+      "r": "#C85046"
+    },
+    "colorGrid": [
+      "...tttt...",
+      "..t.yy.t..",
+      ".t.yyyy.t.",
+      "t.yyppyy.t",
+      "t.yprrpy.t",
+      "t.yprrpy.t",
+      "t.yyppyy.t",
+      ".t.yyyy.t.",
+      "..t.yy.t..",
+      "...tttt..."
+    ],
+    "rowClues": [
+      [
+        4
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        4
+      ]
+    ],
+    "colClues": [
+      [
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-01",
+    "theme": "americana",
+    "number": 1,
+    "title": "Pine Tree",
+    "caption": "A tall evergreen from Maine and the Pacific Northwest.",
+    "size": 5,
+    "palette": {
+      "g": "#2E6B53",
+      "l": "#699B6B",
+      "b": "#7C543A"
+    },
+    "colorGrid": [
+      "..g..",
+      ".glg.",
+      "gglgg",
+      "ggggg",
+      "..b.."
+    ],
+    "rowClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-02",
+    "theme": "americana",
+    "number": 2,
+    "title": "Old Glory",
+    "caption": "A miniature folk-art flag waving on a bright summer day.",
+    "size": 5,
+    "palette": {
+      "n": "#243B55",
+      "r": "#C85046",
+      "w": "#F5EFE2",
+      "k": "#7C543A"
+    },
+    "colorGrid": [
+      "knrrr",
+      "knwww",
+      "krrrr",
+      "k....",
+      "k...."
+    ],
+    "rowClues": [
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "colClues": [
+      [
+        5
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-03",
+    "theme": "americana",
+    "number": 3,
+    "title": "Campfire",
+    "caption": "A warm National Park campfire crackling under the pines.",
+    "size": 5,
+    "palette": {
+      "y": "#F4BE52",
+      "o": "#D97236",
+      "r": "#B94A3E",
+      "b": "#6E492F"
+    },
+    "colorGrid": [
+      "..y..",
+      ".yoy.",
+      ".oro.",
+      "b.r.b",
+      "bbbbb"
+    ],
+    "rowClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        5
+      ]
+    ],
+    "colClues": [
+      [
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        5
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-04",
+    "theme": "americana",
+    "number": 4,
+    "title": "Liberty Bell",
+    "caption": "Philadelphia's storied bronze bell hanging from its timber yoke.",
+    "size": 8,
+    "palette": {
+      "w": "#7C543A",
+      "b": "#B68443",
+      "l": "#DFB26A",
+      "k": "#3A322A"
+    },
+    "colorGrid": [
+      ".wwwwww.",
+      "...bb...",
+      "..bbbb..",
+      "..bbkb..",
+      ".bbbkb..",
+      ".bbllbb.",
+      "bbbbbbbb",
+      "...kk..."
+    ],
+    "rowClues": [
+      [
+        6
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        2
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-05",
+    "theme": "americana",
+    "number": 5,
+    "title": "Cape Lighthouse",
+    "caption": "A striped New England beacon guiding ships safely home.",
+    "size": 8,
+    "palette": {
+      "y": "#F4BE52",
+      "r": "#C85046",
+      "w": "#F7F3EB",
+      "b": "#3B6E8C"
+    },
+    "colorGrid": [
+      "...yy...",
+      "..yyyy..",
+      "...rr...",
+      "..wwww..",
+      "..rrrr..",
+      ".wwwwww.",
+      ".rrrrrr.",
+      "bbbbbbbb"
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ]
+    ],
+    "colClues": [
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-06",
+    "theme": "americana",
+    "number": 6,
+    "title": "Red Barn",
+    "caption": "A classic countryside red barn with white trim and hayloft.",
+    "size": 8,
+    "palette": {
+      "r": "#B94A3E",
+      "w": "#FFFDF8",
+      "k": "#5A3A28",
+      "g": "#4F7A42"
+    },
+    "colorGrid": [
+      "...rr...",
+      "..rrrr..",
+      ".rrrrrr.",
+      "rrwwwwwr",
+      "rrwkkwwr",
+      "rrwkkwwr",
+      "rrrrrrrr",
+      "gggggggg"
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ]
+    ],
+    "colClues": [
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        7
+      ],
+      [
+        6
+      ],
+      [
+        5
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-07",
+    "theme": "americana",
+    "number": 7,
+    "title": "Washington Monument",
+    "caption": "The marble obelisk rising proudly above the Reflecting Pool.",
+    "size": 10,
+    "palette": {
+      "s": "#D9D3C7",
+      "w": "#FFFDF8",
+      "g": "#4F7A42",
+      "b": "#4C82A8"
+    },
+    "colorGrid": [
+      "....ww....",
+      "...wwww...",
+      "...wssw...",
+      "...wssw...",
+      "...wssw...",
+      "...wssw...",
+      "..wwssww..",
+      "ggwwsswwgg",
+      ".bbbbbbbb.",
+      "bbbbbbbbbb"
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        10
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ]
+    ],
+    "colClues": [
+      [
+        1,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        9
+      ],
+      [
+        4
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-08",
+    "theme": "americana",
+    "number": 8,
+    "title": "Golden Gate",
+    "caption": "San Francisco's international-orange towers spanning the bay.",
+    "size": 10,
+    "palette": {
+      "r": "#C85046",
+      "o": "#DE7458",
+      "b": "#3B6E8C",
+      "s": "#7DB5CC"
+    },
+    "colorGrid": [
+      "..r....r..",
+      "..r....r..",
+      ".rrr..rrr.",
+      "..r....r..",
+      "r.rr..rr.r",
+      "rrrrrrrrrr",
+      "..r....r..",
+      "..r....r..",
+      "bbbsbbsbbb",
+      "bbbbbbbbbb"
+    ],
+    "rowClues": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ]
+    ],
+    "colClues": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        10
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        10
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "lineSolvable": true
+  },
+  {
+    "id": "americana-09",
+    "theme": "americana",
+    "number": 9,
+    "title": "Capitol Dome",
+    "caption": "The neoclassical dome overlooking Washington's National Mall.",
+    "size": 10,
+    "palette": {
+      "s": "#D6CFC2",
+      "w": "#FFFDF8",
+      "n": "#3B5B8A",
+      "g": "#4F7A42"
+    },
+    "colorGrid": [
+      "....ss....",
+      "...wwww...",
+      "..wwssww..",
+      "..wwwwww..",
+      ".wwnnnnww.",
+      ".wwwwwwww.",
+      "wwwwwwwwww",
+      "w.w.ww.w.w",
+      "wwwwwwwwww",
+      "gggggggggg"
+    ],
+    "rowClues": [
+      [
+        2
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        8
+      ],
+      [
+        10
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ]
+    ],
+    "colClues": [
+      [
+        4
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        8
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        10
+      ],
+      [
+        10
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        8
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4
+      ]
+    ],
+    "lineSolvable": true
+  }
+]
