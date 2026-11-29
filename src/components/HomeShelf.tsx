@@ -80,11 +80,17 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
             <strong className="font-semibold text-ink">
               {games.filter((g) => g.status === 'playable').length}
             </strong>{' '}
-            ready to play ·{' '}
-            <strong className="font-semibold text-ink">
-              {games.filter((g) => g.status === 'coming-soon').length}
-            </strong>{' '}
-            coming soon
+            {games.every((g) => g.status === 'playable') ? (
+              <>boxes ready to play offline</>
+            ) : (
+              <>
+                ready to play ·{' '}
+                <strong className="font-semibold text-ink">
+                  {games.filter((g) => g.status === 'coming-soon').length}
+                </strong>{' '}
+                coming soon
+              </>
+            )}
           </span>
         </div>
       </section>

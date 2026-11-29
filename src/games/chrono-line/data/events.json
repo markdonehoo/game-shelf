@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "us-001",
+    "title": "Jamestown Founded in Virginia",
+    "year": 1607,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Established by the Virginia Company along the James River, Jamestown became the first permanent English settlement in North America. Its survival eventually hinged on tobacco cultivation and trade with the Powhatan Confederacy."
+  },
+  {
+    "id": "us-002",
+    "title": "Santa Fe Established as a Colonial Capital",
+    "year": 1610,
+    "era": "colonial-founding",
+    "category": "Landmark",
+    "funFact": "Founded by Spanish colonists in New Mexico, Santa Fe is the oldest state capital city in the United States. Its Palace of the Governors remains the oldest continuously occupied public building in the country."
+  },
+  {
+    "id": "us-003",
+    "title": "Mayflower Arrives at Plymouth",
+    "year": 1620,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Before stepping ashore in Massachusetts, passengers aboard the Mayflower signed the Mayflower Compact, an early framework for self-governance. The Wampanoag people later helped the settlers survive their first year."
+  },
+  {
+    "id": "us-004",
+    "title": "Dutch Settlers Establish New Amsterdam",
+    "year": 1624,
+    "era": "colonial-founding",
+    "category": "Landmark",
+    "funFact": "Originally a bustling Dutch fur-trading outpost at the southern tip of Manhattan Island, New Amsterdam became New York four decades later. Street names like Wall Street and Broadway still trace back to its Dutch layout."
+  },
+  {
+    "id": "us-005",
+    "title": "Boston Common Created as America’s First Public Park",
+    "year": 1634,
+    "era": "colonial-founding",
+    "category": "Everyday Life",
+    "funFact": "Puritan colonists pooled funds to purchase the 50-acre parcel for shared cattle grazing and militia drills. Nearly four centuries later, it remains the oldest public park in the United States."
+  },
+  {
+    "id": "us-006",
+    "title": "Harvard College Founded",
+    "year": 1636,
+    "era": "colonial-founding",
+    "category": "Everyday Life",
+    "funFact": "Established in Cambridge, Massachusetts, Harvard is the oldest institution of higher learning in the United States. It was named after minister John Harvard, who bequeathed half his estate and 400 books to the fledgling school."
+  },
+  {
+    "id": "us-007",
+    "title": "First Printing Press in the Colonies Prints the Bay Psalm Book",
+    "year": 1640,
+    "era": "colonial-founding",
+    "category": "Literature",
+    "funFact": "Printed in Cambridge, Massachusetts, the Bay Psalm Book was the first full book published in British North America. Only eleven original copies are known to survive today."
+  },
+  {
+    "id": "us-008",
+    "title": "Anne Bradstreet’s Poetry Collection Published",
+    "year": 1650,
+    "era": "colonial-founding",
+    "category": "Literature",
+    "funFact": "Published in London without her prior knowledge by her brother-in-law, 'The Tenth Muse Lately Sprung Up in America' made Bradstreet the first published poet from the American colonies."
+  },
+  {
+    "id": "us-009",
+    "title": "William Penn Founds Philadelphia",
+    "year": 1682,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Penn envisioned a 'City of Brotherly Love' laid out in a clean grid with five leafy public squares and religious tolerance for all. Its design influenced American urban planning for generations."
+  },
+  {
+    "id": "us-010",
+    "title": "Salem Witch Trials Begin",
+    "year": 1692,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Sparked by fear and rumor in colonial Massachusetts, the trials led to over 200 accusations before Governor William Phips dissolved the special court. The tragedy later reshaped colonial views on courtroom evidence."
+  },
+  {
+    "id": "us-011",
+    "title": "Boston Light Becomes America’s First Lighthouse",
+    "year": 1716,
+    "era": "colonial-founding",
+    "category": "Landmark",
+    "funFact": "Built on Little Brewster Island in Boston Harbor, its original tallow-candle lantern guided ships safely into port. It remains the only continuously staffed lighthouse in the United States."
+  },
+  {
+    "id": "us-012",
+    "title": "Benjamin Franklin Launches the Library Company of Philadelphia",
+    "year": 1731,
+    "era": "colonial-founding",
+    "category": "Literature",
+    "funFact": "Frustrated by how rare and costly books were in the colonies, Franklin and his friends pooled money to buy shared volumes—creating America’s first subscription lending library."
+  },
+  {
+    "id": "us-013",
+    "title": "First Edition of Poor Richard’s Almanack Printed",
+    "year": 1732,
+    "era": "colonial-founding",
+    "category": "Literature",
+    "funFact": "Written under Franklin’s witty pseudonym Richard Saunders, the annual almanac blended weather forecasts, recipes, and timeless proverbs like 'Early to bed and early to rise.'"
+  },
+  {
+    "id": "us-014",
+    "title": "Benjamin Franklin’s Kite Experiment Tests Lightning",
+    "year": 1752,
+    "era": "colonial-founding",
+    "category": "Invention",
+    "funFact": "Franklin demonstrated that lightning is electrical in nature, paving the way for his invention of the lightning rod—a device that saved countless wooden colonial homes from fire."
+  },
+  {
+    "id": "us-015",
+    "title": "Liberty Bell Cast and Delivered to Philadelphia",
+    "year": 1753,
+    "era": "colonial-founding",
+    "category": "Landmark",
+    "funFact": "Originally ordered for the Pennsylvania State House steeple, the bell cracked on its very first test ring and had to be melted down and recast twice by local foundrymen John Pass and John Stow."
+  },
+  {
+    "id": "us-016",
+    "title": "Phillis Wheatley Publishes Her Book of Poems",
+    "year": 1773,
+    "era": "colonial-founding",
+    "category": "Literature",
+    "funFact": "With 'Poems on Various Subjects, Religious and Moral,' Wheatley became the first African American author to publish a book of poetry. Even George Washington wrote to praise her literary talent."
+  },
+  {
+    "id": "us-017",
+    "title": "Boston Tea Party Takes Place in Boston Harbor",
+    "year": 1773,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Protesting 'taxation without representation,' the Sons of Liberty dumped 342 chests of East India Company tea into the harbor—worth roughly a million dollars in today’s money."
+  },
+  {
+    "id": "us-018",
+    "title": "Paul Revere’s Midnight Ride & Battles of Lexington and Concord",
+    "year": 1775,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Revere was actually one of several midnight riders, including William Dawes and Samuel Prescott, alerting militias before the 'shot heard ’round the world' opened the Revolutionary War."
+  },
+  {
+    "id": "us-019",
+    "title": "Declaration of Independence Adopted",
+    "year": 1776,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "The Continental Congress voted for independence on July 2 and formally adopted Thomas Jefferson’s final wording on July 4. Most delegates did not actually sign the parchment copy until August."
+  },
+  {
+    "id": "us-020",
+    "title": "Stars and Stripes Adopted as the U.S. Flag",
+    "year": 1777,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "The Flag Resolution specified thirteen alternating red and white stripes and thirteen white stars in a blue field—but left the exact arrangement of the stars up to individual flagmakers."
+  },
+  {
+    "id": "us-021",
+    "title": "Treaty of Paris Ends the Revolutionary War",
+    "year": 1783,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Negotiated by John Adams, Benjamin Franklin, and John Jay, the treaty formally recognized American independence and set the young nation’s western border at the Mississippi River."
+  },
+  {
+    "id": "us-022",
+    "title": "Benjamin Franklin Invents Bifocal Glasses",
+    "year": 1784,
+    "era": "colonial-founding",
+    "category": "Invention",
+    "funFact": "Tired of swapping between two pairs of spectacles while dining and sightseeing in France, Franklin had an optician cut both lenses in half and fit them into a single frame."
+  },
+  {
+    "id": "us-023",
+    "title": "U.S. Constitution Signed in Philadelphia",
+    "year": 1787,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Written over one sweltering summer behind closed windows to keep debates confidential, the Constitution remains the world’s oldest surviving written national constitution still in force."
+  },
+  {
+    "id": "us-024",
+    "title": "George Washington Inaugurated as First President",
+    "year": 1789,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "Washington took the oath of office on the balcony of Federal Hall in New York City—the nation’s capital at the time—wearing a suit made entirely of American-woven brown broadcloth."
+  },
+  {
+    "id": "us-025",
+    "title": "First U.S. Census Conducted",
+    "year": 1790,
+    "era": "colonial-founding",
+    "category": "Everyday Life",
+    "funFact": "U.S. Marshals rode on horseback across the original states and counted 3.9 million residents. Virginia was the most populous state, while New York City was the largest city with about 33,000 people."
+  },
+  {
+    "id": "us-026",
+    "title": "Bill of Rights Ratified",
+    "year": 1791,
+    "era": "colonial-founding",
+    "category": "Politics",
+    "funFact": "James Madison originally proposed twelve amendments, ten of which were ratified to safeguard freedoms of speech, press, and assembly. One of the remaining two finally became the 27th Amendment two centuries later!"
+  },
+  {
+    "id": "us-027",
+    "title": "Eli Whitney Patents the Cotton Gin",
+    "year": 1794,
+    "era": "colonial-founding",
+    "category": "Invention",
+    "funFact": "Whitney’s hand-cranked wire-tooth machine separated seeds from cotton fiber fifty times faster than hand labor, transforming the American economy and reshaping agriculture across the South."
+  },
+  {
+    "id": "us-028",
+    "title": "First American Cookbook Published by Amelia Simmons",
+    "year": 1796,
+    "era": "colonial-founding",
+    "category": "Everyday Life",
+    "funFact": "'American Cookery' was the first cookbook written by an American for American kitchens, featuring indigenous ingredients like cornmeal, pumpkin, squash, and turkey alongside early pearlash leavening."
+  },
+
+  {
+    "id": "us-029",
+    "title": "Library of Congress Established",
+    "year": 1800,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "Founded with $5,000 to buy reference books for lawmakers, the library was rebuilt after the War of 1812 using Thomas Jefferson’s personal 6,487-volume collection. Today it is the largest library in the world."
+  },
+  {
+    "id": "us-030",
+    "title": "Louisiana Purchase Doubles the Size of the United States",
+    "year": 1803,
+    "era": "westward-industrial",
+    "category": "Politics",
+    "funFact": "The United States bought 828,000 square miles of territory from France for $15 million—roughly three cents an acre—stretching from the Mississippi River all the way to the Rocky Mountains."
+  },
+  {
+    "id": "us-031",
+    "title": "Lewis and Clark Expedition Sets Off Westward",
+    "year": 1804,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "Guided crucially by Shoshone interpreter Sacagawea, the Corps of Discovery traveled 8,000 miles to the Pacific Ocean and back, documenting nearly 300 plant and animal species new to Eastern science."
+  },
+  {
+    "id": "us-032",
+    "title": "Robert Fulton’s Steamboat Clermont Sails Up the Hudson",
+    "year": 1807,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "Nicknamed 'Fulton’s Folly' by skeptics, the paddle-wheel steamboat made the 150-mile trip from New York City to Albany in just 32 hours, launching the golden age of American river travel."
+  },
+  {
+    "id": "us-033",
+    "title": "Francis Scott Key Writes 'The Star-Spangled Banner'",
+    "year": 1814,
+    "era": "westward-industrial",
+    "category": "Pop Culture",
+    "funFact": "Watching Fort McHenry withstand a 25-hour British bombardment in Baltimore Harbor, Key jotted his poem on the back of a letter at dawn. It was set to a popular British social-club melody."
+  },
+  {
+    "id": "us-034",
+    "title": "Washington Irving Publishes 'Rip Van Winkle'",
+    "year": 1819,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Set in New York’s misty Catskill Mountains, Irving’s charming tale of a villager who naps right through the American Revolution helped establish a distinctly American literary voice."
+  },
+  {
+    "id": "us-035",
+    "title": "Erie Canal Officially Opens",
+    "year": 1825,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "Stretching 363 miles from Albany to Lake Erie with 83 locks, the canal slashed shipping costs by 90 percent and propelled New York City into America’s busiest commercial port."
+  },
+  {
+    "id": "us-036",
+    "title": "Noah Webster Publishes His First American Dictionary",
+    "year": 1828,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Spending over twenty years compiling 70,000 words by hand, Webster introduced distinctively American spellings like 'color,' 'flavor,' and 'center' to reflect how Americans actually spoke."
+  },
+  {
+    "id": "us-037",
+    "title": "Hot Springs Reservation Protected in Arkansas",
+    "year": 1832,
+    "era": "westward-industrial",
+    "category": "National Parks",
+    "funFact": "Four decades before Yellowstone, Congress set aside Arkansas’s thermal springs for public recreation—making it the oldest federally protected area in what would become the National Park System."
+  },
+  {
+    "id": "us-038",
+    "title": "Cyrus McCormick Patents the Mechanical Reaper",
+    "year": 1834,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "Pulled by horses, McCormick’s mechanical reaper let a single farmer harvest as much wheat in a day as five workers with hand scythes, transforming the Midwest into a global breadbasket."
+  },
+  {
+    "id": "us-039",
+    "title": "Samuel Morse Sends the First Public Telegraph Message",
+    "year": 1844,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "Tapped out in dots and dashes from the U.S. Capitol to Baltimore, the message read 'What hath God wrought'—chosen by Annie Ellsworth, daughter of the U.S. Patent Commissioner."
+  },
+  {
+    "id": "us-040",
+    "title": "Edgar Allan Poe Publishes 'The Raven'",
+    "year": 1845,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "The haunting poem became an instant nationwide sensation—children even followed Poe down the street flapping their arms and calling 'Nevermore!'—though Poe was paid only about $9 for it."
+  },
+  {
+    "id": "us-041",
+    "title": "Smithsonian Institution Founded in Washington, D.C.",
+    "year": 1846,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "British scientist James Smithson left his entire fortune to the United States—a country he had never even visited—for 'the increase and diffusion of knowledge.' Today its museums remain free to all."
+  },
+  {
+    "id": "us-042",
+    "title": "First Official U.S. Postage Stamps Issued",
+    "year": 1847,
+    "era": "westward-industrial",
+    "category": "Everyday Life",
+    "funFact": "Before adhesive stamps, recipients usually paid cash when a letter arrived. The first two official U.S. stamps featured a 5-cent Benjamin Franklin and a 10-cent George Washington."
+  },
+  {
+    "id": "us-043",
+    "title": "Seneca Falls Convention Launches Women’s Suffrage Movement",
+    "year": 1848,
+    "era": "westward-industrial",
+    "category": "Politics",
+    "funFact": "Organized in upstate New York by Elizabeth Cady Stanton and Lucretia Mott, roughly 300 attendees debated and signed the Declaration of Sentiments calling for equal civic rights for women."
+  },
+  {
+    "id": "us-044",
+    "title": "California Gold Rush Begins at Sutter’s Mill",
+    "year": 1848,
+    "era": "westward-industrial",
+    "category": "Everyday Life",
+    "funFact": "Carpenter James Marshall spotted shiny flakes in the American River while building a sawmill. Word spread worldwide, bringing 300,000 hopeful 'Forty-Niners' to California within a few years."
+  },
+  {
+    "id": "us-045",
+    "title": "Herman Melville Publishes 'Moby-Dick'",
+    "year": 1851,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Melville’s epic whaling novel sold poorly during his lifetime and went nearly forgotten for decades, before a literary revival in the 1920s crowned it one of America’s greatest novels."
+  },
+  {
+    "id": "us-046",
+    "title": "Harriet Beecher Stowe Publishes 'Uncle Tom’s Cabin'",
+    "year": 1852,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Selling 300,000 copies in its first year alone, Stowe’s anti-slavery novel became the best-selling American book of the 19th century and galvanized public opposition to slavery."
+  },
+  {
+    "id": "us-047",
+    "title": "Henry David Thoreau Publishes 'Walden'",
+    "year": 1854,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Reflecting on two years living in a tiny 10-by-15-foot cabin he built near Walden Pond in Concord, Massachusetts, Thoreau celebrated simple living, close observation of nature, and quiet independence."
+  },
+  {
+    "id": "us-048",
+    "title": "Central Park Opens to the Public in New York City",
+    "year": 1858,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "Designed by Frederick Law Olmsted and Calvert Vaux, the 843-acre park was sculpted from rocky farmland using millions of cartloads of soil and sunken roads so carriages wouldn’t disturb strollers."
+  },
+  {
+    "id": "us-049",
+    "title": "Pony Express Launches Mail Runs to California",
+    "year": 1860,
+    "era": "westward-industrial",
+    "category": "Everyday Life",
+    "funFact": "Relay riders galloping across 1,900 miles cut coast-to-coast mail delivery down to ten days. Though legendary in American folklore, it operated for only 18 months before the transcontinental telegraph replaced it."
+  },
+  {
+    "id": "us-050",
+    "title": "Abraham Lincoln Issues the Emancipation Proclamation",
+    "year": 1863,
+    "era": "westward-industrial",
+    "category": "Politics",
+    "funFact": "Signed on New Year’s Day during the Civil War, the proclamation declared enslaved people in Confederate states free and opened the door for nearly 200,000 Black soldiers and sailors to serve in the Union forces."
+  },
+  {
+    "id": "us-051",
+    "title": "Lincoln Delivers the Gettysburg Address",
+    "year": 1863,
+    "era": "westward-industrial",
+    "category": "Politics",
+    "funFact": "Following a two-hour speech by the featured orator Edward Everett, Lincoln spoke for barely two minutes in just 272 words—so briefly that photographers barely finished setting up their cameras in time."
+  },
+  {
+    "id": "us-052",
+    "title": "Yosemite Valley Protected by Federal Grant",
+    "year": 1864,
+    "era": "westward-industrial",
+    "category": "National Parks",
+    "funFact": "President Lincoln signed the Yosemite Grant Act setting aside Yosemite Valley and the Mariposa Grove of giant sequoias 'for public use, resort, and recreation,' laying the blueprint for national parks."
+  },
+  {
+    "id": "us-053",
+    "title": "Louisa May Alcott Publishes 'Little Women'",
+    "year": 1868,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Alcott dashed off the first half of the novel in just ten weeks, drawing warmly on her own childhood growing up with her three sisters in Concord, Massachusetts. It has never gone out of print."
+  },
+  {
+    "id": "us-054",
+    "title": "Transcontinental Railroad Completed at Promontory Summit",
+    "year": 1869,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "When the Golden Spike linked the Union Pacific and Central Pacific tracks in Utah, cross-country travel shrank from a perilous six-month wagon journey to a comfortable week-long train ride."
+  },
+  {
+    "id": "us-055",
+    "title": "Yellowstone Becomes the World’s First National Park",
+    "year": 1872,
+    "era": "westward-industrial",
+    "category": "National Parks",
+    "funFact": "Stunning paintings by Thomas Moran and photographs by William Henry Jackson convinced Congress that Yellowstone’s geysers and canyons were real, prompting President Grant to protect over two million acres."
+  },
+  {
+    "id": "us-056",
+    "title": "Levi Strauss & Jacob Davis Patent Blue Jeans",
+    "year": 1873,
+    "era": "westward-industrial",
+    "category": "Everyday Life",
+    "funFact": "Tailor Jacob Davis invented the idea of reinforcing stress points on rugged denim work pants with tiny copper rivets, then partnered with San Francisco dry-goods merchant Levi Strauss to patent them."
+  },
+  {
+    "id": "us-057",
+    "title": "Alexander Graham Bell Patents the Telephone",
+    "year": 1876,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "Three days after receiving his patent, Bell spoke the first clear sentence over wire to his assistant in the next room: 'Mr. Watson—come here—I want to see you.'"
+  },
+  {
+    "id": "us-058",
+    "title": "Thomas Edison Demonstrates the Phonograph",
+    "year": 1877,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "The very first human voice ever recorded and played back was Edison reciting 'Mary Had a Little Lamb' onto a tinfoil cylinder. Even Edison admitted he was 'never so taken aback in my life.'"
+  },
+  {
+    "id": "us-059",
+    "title": "Clara Barton Founds the American Red Cross",
+    "year": 1881,
+    "era": "westward-industrial",
+    "category": "Politics",
+    "funFact": "Known as the 'Angel of the Battlefield' during the Civil War, Barton broadened the Red Cross mission beyond wartime aid to also help families recovering from floods, fires, and natural disasters."
+  },
+  {
+    "id": "us-060",
+    "title": "Brooklyn Bridge Opens Across the East River",
+    "year": 1883,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "After engineer Washington Roebling fell ill from decompression sickness, his wife Emily Warren Roebling mastered advanced mathematics and supervised construction for eleven years—becoming the first person to cross it."
+  },
+  {
+    "id": "us-061",
+    "title": "Mark Twain Publishes 'Adventures of Huckleberry Finn' in the U.S.",
+    "year": 1885,
+    "era": "westward-industrial",
+    "category": "Literature",
+    "funFact": "Written in vivid everyday regional dialects along the Mississippi River, Twain’s novel transformed American storytelling. Ernest Hemingway famously remarked that all modern American literature began with it."
+  },
+  {
+    "id": "us-062",
+    "title": "Statue of Liberty Dedicated in New York Harbor",
+    "year": 1886,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "A friendship gift from France, Lady Liberty arrived packed in 214 wooden crates. Because her copper skin had not yet oxidized, she shone a warm reddish-brown penny color for her first twenty years."
+  },
+  {
+    "id": "us-063",
+    "title": "George Eastman Introduces the First Kodak Camera",
+    "year": 1888,
+    "era": "westward-industrial",
+    "category": "Invention",
+    "funFact": "With the slogan 'You press the button, we do the rest,' the handheld box camera came preloaded with a 100-exposure roll of film, bringing everyday family snapshots to ordinary households."
+  },
+  {
+    "id": "us-064",
+    "title": "James Naismith Invents Basketball in Massachusetts",
+    "year": 1891,
+    "era": "westward-industrial",
+    "category": "Pop Culture",
+    "funFact": "Asked to create an active indoor winter game at a Springfield YMCA, Naismith nailed two peach baskets to a 10-foot-high gymnasium balcony—and someone had to climb a ladder after every single basket!"
+  },
+  {
+    "id": "us-065",
+    "title": "Ellis Island Opens as a Federal Immigration Station",
+    "year": 1892,
+    "era": "westward-industrial",
+    "category": "Landmark",
+    "funFact": "Over the next six decades, more than 12 million newcomers passed through Ellis Island’s Great Hall. The very first person processed was Annie Moore, a teenager arriving from Ireland with her two younger brothers."
+  },
+  {
+    "id": "us-066",
+    "title": "World’s Columbian Exposition Debuts the Ferris Wheel in Chicago",
+    "year": 1893,
+    "era": "westward-industrial",
+    "category": "Pop Culture",
+    "funFact": "Engineered by George Washington Gale Ferris Jr. to rival the Eiffel Tower, the original wheel towered 264 feet tall and carried 36 wooden passenger cars—each spacious enough to hold 60 riders."
+  },
+
+  {
+    "id": "us-067",
+    "title": "L. Frank Baum Publishes 'The Wonderful Wizard of Oz'",
+    "year": 1900,
+    "era": "early-modern",
+    "category": "Literature",
+    "funFact": "Baum wanted to write a joyful, distinctly American fairy tale without scary European tropes. In his original book, Dorothy’s magical slippers were actually silver—they were changed to ruby decades later for Technicolor film!"
+  },
+  {
+    "id": "us-068",
+    "title": "First Modern Baseball World Series Played",
+    "year": 1903,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "The Boston Americans defeated the Pittsburgh Pirates in a best-of-nine showdown anchored by legendary pitcher Cy Young, launching America’s beloved autumn sports tradition."
+  },
+  {
+    "id": "us-069",
+    "title": "Wright Brothers Make the First Powered Flight at Kitty Hawk",
+    "year": 1903,
+    "era": "early-modern",
+    "category": "Invention",
+    "funFact": "Orville Wright stayed aloft for 12 seconds and 120 feet—shorter than the wingspan of a modern jumbo jet—on a brisk, windy December morning in North Carolina."
+  },
+  {
+    "id": "us-070",
+    "title": "First Teddy Bear Craze Sweeps America",
+    "year": 1903,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "Inspired by a political cartoon showing President Theodore Roosevelt refusing to shoot a captured bear cub, Brooklyn candy shop owners Morris and Rose Michtom sewed a plush bear and asked Roosevelt’s permission to call it 'Teddy’s Bear.'"
+  },
+  {
+    "id": "us-071",
+    "title": "New York City Subway Opens Its First Line",
+    "year": 1904,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "A nickel bought a ride on the gleaming new 9-mile line from City Hall to Harlem. Over 150,000 curious New Yorkers packed the tiled stations on opening day alone."
+  },
+  {
+    "id": "us-072",
+    "title": "Pure Food and Drug Act Signed Into Law",
+    "year": 1906,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "Spurred by investigative journalists and Upton Sinclair’s 'The Jungle,' this landmark consumer protection law required honest ingredient labels and paved the way for the modern FDA."
+  },
+  {
+    "id": "us-073",
+    "title": "Henry Ford Introduces the Model T",
+    "year": 1908,
+    "era": "early-modern",
+    "category": "Invention",
+    "funFact": "Affectionately nicknamed the 'Tin Lizzie,' the durable car became affordable to everyday working families once Ford perfected the moving assembly line, cutting build time from twelve hours to ninety minutes."
+  },
+  {
+    "id": "us-074",
+    "title": "Oreo Cookies Debut in New York City",
+    "year": 1912,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "First baked at the National Biscuit Company’s Manhattan factory—now Chelsea Market—Oreos were originally sold by the pound out of bulk tins with glass tops for 25 cents a pound."
+  },
+  {
+    "id": "us-075",
+    "title": "Panama Canal Opens to Ocean Shipping",
+    "year": 1914,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "A decade-long engineering marvel overseen by the United States, the 50-mile lock canal spared ships an 8,000-mile detour around the stormy southern tip of South America."
+  },
+  {
+    "id": "us-076",
+    "title": "National Park Service Established",
+    "year": 1916,
+    "era": "early-modern",
+    "category": "National Parks",
+    "funFact": "Signed by President Woodrow Wilson, the Organic Act unified 35 existing parks and monuments under one agency dedicated to conserving scenery and wildlife 'unimpaired for the enjoyment of future generations.'"
+  },
+  {
+    "id": "us-077",
+    "title": "Grand Canyon Designated a National Park",
+    "year": 1919,
+    "era": "early-modern",
+    "category": "National Parks",
+    "funFact": "Theodore Roosevelt had famously urged Americans to 'leave it as it is—you cannot improve on it.' Eleven years after he protected it as a monument, Congress elevated the mile-deep gorge to full National Park status."
+  },
+  {
+    "id": "us-078",
+    "title": "19th Amendment Guarantees Women’s Right to Vote",
+    "year": 1920,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "Ratification came down to one dramatic tie-breaking vote in Tennessee, where 24-year-old lawmaker Harry Burn changed his vote to 'aye' after reading a telegram from his mother urging him to 'be a good boy' and support suffrage."
+  },
+  {
+    "id": "us-079",
+    "title": "First Commercial U.S. Radio Broadcast Airs on KDKA",
+    "year": 1920,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "Broadcasting from a tiny shack atop a Pittsburgh factory, station KDKA announced live presidential election returns to a few hundred amazed listeners huddled around homemade crystal sets."
+  },
+  {
+    "id": "us-080",
+    "title": "Lincoln Memorial Dedicated in Washington, D.C.",
+    "year": 1922,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "The 19-foot-tall seated marble statue of Abraham Lincoln was carved from 28 interlocking blocks of Georgia marble so seamlessly fitted that it looks sculpted from one single stone."
+  },
+  {
+    "id": "us-081",
+    "title": "F. Scott Fitzgerald Publishes 'The Great Gatsby'",
+    "year": 1925,
+    "era": "early-modern",
+    "category": "Literature",
+    "funFact": "Capturing the sparkle and longing of the Jazz Age, the novel sold modestly at first until over 150,000 paperback copies were distributed free to U.S. troops overseas during World War II, making it an American classic."
+  },
+  {
+    "id": "us-082",
+    "title": "Route 66 Officially Designated",
+    "year": 1926,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "Winding 2,448 miles from Chicago to Santa Monica, the 'Mother Road' linked hundreds of rural main streets across eight states and became an enduring symbol of American road-trip freedom."
+  },
+  {
+    "id": "us-083",
+    "title": "Charles Lindbergh Completes First Solo Transatlantic Flight",
+    "year": 1927,
+    "era": "early-modern",
+    "category": "Science & Space",
+    "funFact": "Flying the custom-built 'Spirit of St. Louis' nonstop from Long Island to Paris in 33.5 hours, Lindbergh packed five sandwiches and omitted a radio and parachute to save weight for extra fuel."
+  },
+  {
+    "id": "us-084",
+    "title": "'The Jazz Singer' Introduces Talking Motion Pictures",
+    "year": 1927,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "Mostly a silent film with synchronized musical numbers, audiences gasped when star Al Jolson ad-libbed the spoken line, 'Wait a minute, wait a minute—you ain’t heard nothin’ yet!'"
+  },
+  {
+    "id": "us-085",
+    "title": "Mickey Mouse Debuts in 'Steamboat Willie'",
+    "year": 1928,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "Premiering at Manhattan’s Colony Theatre, the seven-minute cartoon dazzled crowds with tightly synchronized whistles, clangs, and music—and Walt Disney himself provided Mickey’s cheerful voice."
+  },
+  {
+    "id": "us-086",
+    "title": "Pre-Sliced Bread Sold Commercially for the First Time",
+    "year": 1928,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "Inventor Otto Rohwedder’s bread-slicing machine debuted at a bakery in Chillicothe, Missouri, advertised as 'the greatest forward step in the baking industry since bread was wrapped.'"
+  },
+  {
+    "id": "us-087",
+    "title": "First Academy Awards Ceremony Held in Hollywood",
+    "year": 1929,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "Hosted at a private dinner for 270 guests at the Hollywood Roosevelt Hotel, the entire ceremony lasted just fifteen minutes because all the winners had already been announced three months earlier."
+  },
+  {
+    "id": "us-088",
+    "title": "Wall Street Crash Triggers the Great Depression",
+    "year": 1929,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "On 'Black Tuesday' in late October, a record 16 million shares traded in a single frantic day, ushering in a decade of hardship that reshaped American banking, labor, and social programs."
+  },
+  {
+    "id": "us-089",
+    "title": "Empire State Building Opens in New York City",
+    "year": 1931,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "Built in a breathtaking 410 days—faster than any skyscraper of its scale before or since—the 102-story Art Deco landmark reigned as the world’s tallest building for nearly forty years."
+  },
+  {
+    "id": "us-090",
+    "title": "Amelia Earhart Flies Solo Across the Atlantic",
+    "year": 1932,
+    "era": "early-modern",
+    "category": "Science & Space",
+    "funFact": "Battling icy wings and stormy skies in her bright red Lockheed Vega, Earhart landed in a Northern Ireland cow pasture after nearly fifteen hours—becoming the first woman to fly solo across the Atlantic."
+  },
+  {
+    "id": "us-091",
+    "title": "Great Smoky Mountains National Park Established",
+    "year": 1934,
+    "era": "early-modern",
+    "category": "National Parks",
+    "funFact": "Unlike Western parks carved from public lands, the Smokies were funded by schoolchild penny drives, state grants, and Rockefeller philanthropy. Today it is America’s most-visited national park."
+  },
+  {
+    "id": "us-092",
+    "title": "Social Security Act Signed by President Franklin D. Roosevelt",
+    "year": 1935,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "Championed by Labor Secretary Frances Perkins—the first woman to serve in a U.S. Cabinet—the law created a nationwide retirement safety net for older Americans."
+  },
+  {
+    "id": "us-093",
+    "title": "Monopoly Board Game Launched by Parker Brothers",
+    "year": 1935,
+    "era": "early-modern",
+    "category": "Pop Culture",
+    "funFact": "Rooted in Elizabeth Magie’s earlier 'The Landlord’s Game,' Monopoly used street names from Atlantic City, New Jersey, and gave Depression-era families a playful escape into real-estate dreaming."
+  },
+  {
+    "id": "us-094",
+    "title": "Hoover Dam Completed on the Colorado River",
+    "year": 1936,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "Poured with enough concrete to pave a two-lane highway from San Francisco to New York, the Art Deco giant finished two years ahead of schedule and created Lake Mead."
+  },
+  {
+    "id": "us-095",
+    "title": "Golden Gate Bridge Opens in San Francisco",
+    "year": 1937,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "Architect Irving Morrow chose its signature 'International Orange' color because the warm shade complemented the Marin hills and stood out clearly against San Francisco’s famous fog."
+  },
+  {
+    "id": "us-096",
+    "title": "Ruth Wakefield Invents the Chocolate Chip Cookie",
+    "year": 1938,
+    "era": "early-modern",
+    "category": "Everyday Life",
+    "funFact": "Running the cozy Toll House Inn in Whitman, Massachusetts, Wakefield chopped a Nestlé semi-sweet chocolate bar into butter-drop dough expecting it to melt evenly—instead creating the beloved chocolate chip cookie."
+  },
+  {
+    "id": "us-097",
+    "title": "John Steinbeck Publishes 'The Grapes of Wrath'",
+    "year": 1939,
+    "era": "early-modern",
+    "category": "Literature",
+    "funFact": "Following the Joad family’s journey from Dust Bowl Oklahoma to California, Steinbeck’s deeply empathetic novel won the Pulitzer Prize and sparked national dialogue on farmworkers’ dignity."
+  },
+  {
+    "id": "us-098",
+    "title": "Mount Rushmore Sculpture Completed",
+    "year": 1941,
+    "era": "early-modern",
+    "category": "Landmark",
+    "funFact": "Sculptor Gutzon Borglum and 400 workers carved the 60-foot faces of Washington, Jefferson, Roosevelt, and Lincoln into South Dakota’s Black Hills granite over fourteen years—with remarkably zero fatalities."
+  },
+  {
+    "id": "us-099",
+    "title": "United States Enters World War II After Pearl Harbor",
+    "year": 1941,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "Following the December 7 attack in Hawaii, millions of Americans mobilized across the military and home front—from Victory Gardens and scrap drives to factories staffed by 'Rosie the Riveter' workers."
+  },
+  {
+    "id": "us-100",
+    "title": "G.I. Bill Signed Into Law for Returning Veterans",
+    "year": 1944,
+    "era": "early-modern",
+    "category": "Politics",
+    "funFact": "Offering tuition assistance and low-interest home loans to World War II veterans, the G.I. Bill helped millions of Americans attend college for the first time and sparked a postwar housing boom."
+  },
+
+  {
+    "id": "us-101",
+    "title": "ENIAC Electronic Computer Unveiled in Philadelphia",
+    "year": 1946,
+    "era": "postwar-space",
+    "category": "Invention",
+    "funFact": "Filling an entire 1,800-square-foot room and weighing 30 tons, ENIAC could perform 5,000 additions per second. Its first six pioneering programmers were all women mathematicians."
+  },
+  {
+    "id": "us-102",
+    "title": "Jackie Robinson Breaks Major League Baseball’s Color Barrier",
+    "year": 1947,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Stepping onto Ebbets Field for the Brooklyn Dodgers in jersey #42, Robinson’s grace and electric play won Rookie of the Year. His number is now retired across every single MLB team."
+  },
+  {
+    "id": "us-103",
+    "title": "Transistor Invented at Bell Labs in New Jersey",
+    "year": 1947,
+    "era": "postwar-space",
+    "category": "Invention",
+    "funFact": "Replacing bulky glass vacuum tubes with tiny semiconductor switches, the transistor earned a Nobel Prize and became the microscopic building block of every radio, laptop, and tablet we use today."
+  },
+  {
+    "id": "us-104",
+    "title": "Everglades National Park Dedicated in Florida",
+    "year": 1947,
+    "era": "postwar-space",
+    "category": "National Parks",
+    "funFact": "Championed by conservationist Marjory Stoneman Douglas—who famously called it a 'River of Grass'—Everglades was the first national park created specifically to protect a fragile living ecosystem rather than mountain scenery."
+  },
+  {
+    "id": "us-105",
+    "title": "Polaroid Instant Camera Goes on Sale",
+    "year": 1948,
+    "era": "postwar-space",
+    "category": "Invention",
+    "funFact": "Edwin Land dreamed up instant photography after his three-year-old daughter asked why she couldn’t see the vacation picture he had just taken. The first batch of 57 cameras in Boston sold out in minutes."
+  },
+  {
+    "id": "us-106",
+    "title": "Peanuts Comic Strip Debuts in Newspapers",
+    "year": 1950,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Charles M. Schulz drew every single one of the 17,897 Peanuts strips himself for nearly fifty years, turning Charlie Brown, Snoopy, and Linus into quiet philosophers of everyday childhood."
+  },
+  {
+    "id": "us-107",
+    "title": "'I Love Lucy' Premieres on Television",
+    "year": 1951,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Lucille Ball and Desi Arnaz pioneered filming sitcoms on 35mm film in front of a live studio audience with three cameras—inadvertently inventing the television rerun and modern sitcom production."
+  },
+  {
+    "id": "us-108",
+    "title": "E.B. White Publishes 'Charlotte’s Web'",
+    "year": 1952,
+    "era": "postwar-space",
+    "category": "Literature",
+    "funFact": "Inspired by watching a real barn spider weave her egg sac at his Maine farm, White spent years quietly perfecting the gentle story of friendship between Wilbur the pig and Charlotte."
+  },
+  {
+    "id": "us-109",
+    "title": "Brown v. Board of Education Rules School Segregation Unconstitutional",
+    "year": 1954,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Argued by Thurgood Marshall—who would later become the first Black U.S. Supreme Court Justice—the unanimous 9–0 decision declared that 'separate educational facilities are inherently unequal.'"
+  },
+  {
+    "id": "us-110",
+    "title": "Jonas Salk’s Polio Vaccine Declared Safe and Effective",
+    "year": 1955,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "When asked on television who owned the patent to his life-saving vaccine, Salk famously replied, 'There is no patent. Could you patent the sun?' Church bells rang across America when the trial succeeded."
+  },
+  {
+    "id": "us-111",
+    "title": "Disneyland Opens in Anaheim, California",
+    "year": 1955,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Built in just 365 days over former orange groves, the park’s live televised opening reached 70 million viewers—nearly half the population of the United States at the time."
+  },
+  {
+    "id": "us-112",
+    "title": "Rosa Parks Sparks the Montgomery Bus Boycott",
+    "year": 1955,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Parks’s quiet refusal to give up her bus seat launched a 381-day community carpool and walking movement that ended bus segregation in Montgomery and propelled the Civil Rights Movement forward."
+  },
+  {
+    "id": "us-113",
+    "title": "Federal-Aid Highway Act Launches the Interstate System",
+    "year": 1956,
+    "era": "postwar-space",
+    "category": "Everyday Life",
+    "funFact": "Inspired in part by a grueling 62-day cross-country Army convoy he joined as a young officer, President Eisenhower championed the 41,000-mile Interstate network that reshaped American travel."
+  },
+  {
+    "id": "us-114",
+    "title": "Dr. Seuss Publishes 'The Cat in the Hat'",
+    "year": 1957,
+    "era": "postwar-space",
+    "category": "Literature",
+    "funFact": "Challenged by a publisher to write a lively beginner’s book using a strict list of simple vocabulary words, Theodor Geisel crafted the entire whimsical tale using just 236 distinct words."
+  },
+  {
+    "id": "us-115",
+    "title": "NASA Established to Lead U.S. Space Exploration",
+    "year": 1958,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "Building upon the earlier aeronautics agency NACA, NASA united civilian scientists and engineers with a peaceful mission to explore the skies—reaching the Moon just eleven years later."
+  },
+  {
+    "id": "us-116",
+    "title": "Alaska and Hawaii Join as the 49th and 50th States",
+    "year": 1959,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Anticipating the two new stars, 17-year-old Ohio high schooler Bob Heft stitched a 50-star flag for a class project, originally got a B-minus, and later got upgraded to an A when President Eisenhower chose his design!"
+  },
+  {
+    "id": "us-117",
+    "title": "Harper Lee Publishes 'To Kill a Mockingbird'",
+    "year": 1960,
+    "era": "postwar-space",
+    "category": "Literature",
+    "funFact": "Lee’s close friends gave her a Christmas gift of a full year’s wages with a note saying 'You have one year off from your job to write whatever you please'—and this Pulitzer-winning masterpiece was the result."
+  },
+  {
+    "id": "us-118",
+    "title": "Rachel Carson Publishes 'Silent Spring'",
+    "year": 1962,
+    "era": "postwar-space",
+    "category": "Literature",
+    "funFact": "Blending graceful nature writing with careful biology, Carson’s book revealed how indiscriminate pesticide use harmed songbirds and ecosystems, sparking the modern American environmental movement."
+  },
+  {
+    "id": "us-119",
+    "title": "John Glenn Becomes First American to Orbit Earth",
+    "year": 1962,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "Before boarding Friendship 7, Glenn famously insisted that NASA mathematician Katherine Johnson double-check the new electronic computer’s orbital numbers by hand—saying 'If she says they’re good, then I’m ready to go.'"
+  },
+  {
+    "id": "us-120",
+    "title": "U.S. Postal Service Introduces ZIP Codes",
+    "year": 1963,
+    "era": "postwar-space",
+    "category": "Everyday Life",
+    "funFact": "Standing for 'Zone Improvement Plan,' the five-digit codes were promoted by a cheerful cartoon mascot named Mr. ZIP and made automated mail sorting dramatically faster across the country."
+  },
+  {
+    "id": "us-121",
+    "title": "March on Washington & 'I Have a Dream' Speech",
+    "year": 1963,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Roughly 250,000 people gathered peacefully along the Reflecting Pool. Partway through his prepared text, gospel singer Mahalia Jackson called out 'Tell them about the dream, Martin!'—inspiring his immortal improvised conclusion."
+  },
+  {
+    "id": "us-122",
+    "title": "Civil Rights Act Signed Into Law",
+    "year": 1964,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Outlawing discrimination in public accommodations and employment based on race, color, religion, sex, or national origin, President Lyndon B. Johnson used over 75 ceremonial pens to sign the historic bill."
+  },
+  {
+    "id": "us-123",
+    "title": "Gateway Arch Completed in St. Louis",
+    "year": 1965,
+    "era": "postwar-space",
+    "category": "Landmark",
+    "funFact": "Standing 630 feet tall and 630 feet wide in gleaming stainless steel, Eero Saarinen’s graceful monument honors St. Louis’s role as the Gateway to the West and remains the tallest monument in the Western Hemisphere."
+  },
+  {
+    "id": "us-124",
+    "title": "First Super Bowl Played in Los Angeles",
+    "year": 1967,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Originally billed simply as the 'AFL-NFL World Championship Game,' tickets started at just $6 and the stadium didn’t even sell out—a far cry from today’s biggest annual television event."
+  },
+  {
+    "id": "us-125",
+    "title": "Apollo 11 Lands the First Humans on the Moon",
+    "year": 1969,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "An estimated 650 million people around the globe watched live on television as Neil Armstrong and Buzz Aldrin stepped onto the Sea of Tranquility while Michael Collins orbited overhead."
+  },
+  {
+    "id": "us-126",
+    "title": "'Sesame Street' Premieres on Public Television",
+    "year": 1969,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Combining child-development research with Jim Henson’s joyful Muppets, the show set out to test whether television could playfully teach preschoolers letters, numbers, and kindness."
+  },
+  {
+    "id": "us-127",
+    "title": "First Earth Day Celebrated Nationwide",
+    "year": 1970,
+    "era": "postwar-space",
+    "category": "Everyday Life",
+    "funFact": "Proposed by Wisconsin Senator Gaylord Nelson, an astonishing 20 million Americans—one in ten residents—took part in cleanups and teach-ins, leading directly to the Clean Air Act and the EPA."
+  },
+  {
+    "id": "us-128",
+    "title": "Title IX Signed to Guarantee Equal Opportunity in Education",
+    "year": 1972,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "In just 37 words banning sex-based discrimination in federally funded schools, Title IX transformed American classrooms and sparked a tenfold surge in girls’ and women’s sports participation."
+  },
+  {
+    "id": "us-129",
+    "title": "First UPC Barcode Scanned at an Ohio Supermarket",
+    "year": 1974,
+    "era": "postwar-space",
+    "category": "Everyday Life",
+    "funFact": "At 8:01 a.m. in Troy, Ohio, a cashier scanned a 10-pack of Wrigley’s Juicy Fruit gum for 67 cents, ushering in the familiar checkout beep heard billions of times a day worldwide."
+  },
+  {
+    "id": "us-130",
+    "title": "United States Celebrates Its Bicentennial",
+    "year": 1976,
+    "era": "postwar-space",
+    "category": "Pop Culture",
+    "funFact": "Marking 200 years since the Declaration of Independence, Americans celebrated with tall-ship parades in New York Harbor, special quarters, a cross-country Freedom Train, and coast-to-coast fireworks."
+  },
+  {
+    "id": "us-131",
+    "title": "Apple II Personal Computer Goes on Sale",
+    "year": 1977,
+    "era": "postwar-space",
+    "category": "Invention",
+    "funFact": "Designed primarily by Steve Wozniak, the friendly beige machine was among the first mass-market home computers to feature color graphics and ready-to-run software out of the box."
+  },
+  {
+    "id": "us-132",
+    "title": "Voyager 1 and 2 Spacecraft Launched to the Outer Planets",
+    "year": 1977,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "Taking advantage of a rare planetary alignment that happens once every 176 years, both probes carried a Golden Record of Earth’s music and greetings—and are still whispering signals from interstellar space today!"
+  },
+  {
+    "id": "us-133",
+    "title": "Space Shuttle Columbia Makes Its Maiden Flight",
+    "year": 1981,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "Launching like a rocket and gliding home to a runway landing like an airplane, Columbia inaugurated three decades of reusable Space Shuttle missions that built the International Space Station."
+  },
+  {
+    "id": "us-134",
+    "title": "Sandra Day O’Connor Confirmed as First Woman on the Supreme Court",
+    "year": 1981,
+    "era": "postwar-space",
+    "category": "Politics",
+    "funFact": "Growing up on a remote Arizona cattle ranch without running water or electricity, O’Connor went on to earn unanimous 99–0 Senate confirmation and served on the Court for 24 influential years."
+  },
+  {
+    "id": "us-135",
+    "title": "Vietnam Veterans Memorial Dedicated in Washington, D.C.",
+    "year": 1982,
+    "era": "postwar-space",
+    "category": "Landmark",
+    "funFact": "Chosen blindly from over 1,400 entries, the serene reflective black granite wall was designed by 21-year-old Yale architecture student Maya Lin so visitors see their own reflection alongside the engraved names."
+  },
+  {
+    "id": "us-136",
+    "title": "Sally Ride Becomes First American Woman in Space",
+    "year": 1983,
+    "era": "postwar-space",
+    "category": "Science & Space",
+    "funFact": "A physicist and talented tennis player, Ride operated Challenger’s robotic arm to deploy and retrieve a satellite—and later dedicated her life to inspiring young students in science and engineering."
+  },
+
+  {
+    "id": "us-137",
+    "title": "Hubble Space Telescope Launched Into Orbit",
+    "year": 1990,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "After astronauts bravely repaired a microscopic flaw in its main mirror during a 1993 spacewalk, Hubble transformed astronomy with breathtaking images of distant galaxies and helped pinpoint the universe’s age."
+  },
+  {
+    "id": "us-138",
+    "title": "Americans with Disabilities Act Signed Into Law",
+    "year": 1990,
+    "era": "modern-era",
+    "category": "Politics",
+    "funFact": "The landmark bipartisan civil rights law expanded accessibility across workplaces, transit, parks, and public spaces—introducing everyday features like curb cuts and captions that benefit everyone."
+  },
+  {
+    "id": "us-139",
+    "title": "Toni Morrison Wins the Nobel Prize in Literature",
+    "year": 1993,
+    "era": "modern-era",
+    "category": "Literature",
+    "funFact": "Author of 'Beloved' and 'Song of Solomon,' Morrison became the first Black woman ever awarded the Nobel Prize in Literature, celebrated for her lyrical storytelling and deep portraits of American life."
+  },
+  {
+    "id": "us-140",
+    "title": "GPS Satellite Network Reaches Full Operational Capability",
+    "year": 1995,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Developed by the U.S. government with 24 orbiting satellites and opened for free civilian use, GPS quietly replaced folding paper road atlases with turn-by-turn navigation around the globe."
+  },
+  {
+    "id": "us-141",
+    "title": "Pixar’s 'Toy Story' Becomes First Full-Length Computer-Animated Film",
+    "year": 1995,
+    "era": "modern-era",
+    "category": "Pop Culture",
+    "funFact": "Each single frame of the movie took anywhere from 45 minutes to 30 hours to render on a farm of workstations, launching a brand-new golden era of animated storytelling."
+  },
+  {
+    "id": "us-142",
+    "title": "NASA’s Sojourner Rover Rolls Onto Mars",
+    "year": 1997,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "About the size of a microwave oven, Sojourner bounced safely onto Mars inside giant airbags and outlasted its planned 7-day mission by nearly twelve times. It was named after abolitionist Sojourner Truth."
+  },
+  {
+    "id": "us-143",
+    "title": "Google Founded in a Menlo Park Garage",
+    "year": 1998,
+    "era": "modern-era",
+    "category": "Invention",
+    "funFact": "Stanford PhD students Larry Page and Sergey Brin originally named their search engine 'BackRub' before switching to a playful misspelling of 'googol'—the number 1 followed by a hundred zeros."
+  },
+  {
+    "id": "us-144",
+    "title": "U.S. Women’s Soccer Team Wins World Cup at the Rose Bowl",
+    "year": 1999,
+    "era": "modern-era",
+    "category": "Pop Culture",
+    "funFact": "In front of a record crowd of over 90,000 fans in Pasadena, Brandi Chastain’s decisive penalty kick sealed a thrilling shootout victory and inspired a generation of young athletes."
+  },
+  {
+    "id": "us-145",
+    "title": "Cuyahoga Valley Designated a National Park in Ohio",
+    "year": 2000,
+    "era": "modern-era",
+    "category": "National Parks",
+    "funFact": "Tucked between Cleveland and Akron, the lush river valley stands as one of America’s great environmental comeback stories—restoring forests, waterfalls, and bald eagles along a once-polluted waterway."
+  },
+  {
+    "id": "us-146",
+    "title": "Apple Introduces the First iPod",
+    "year": 2001,
+    "era": "modern-era",
+    "category": "Invention",
+    "funFact": "Promising '1,000 songs in your pocket,' its iconic thumb scroll wheel made carrying an entire CD shelf effortless on long walks and flights."
+  },
+  {
+    "id": "us-147",
+    "title": "Human Genome Project Completed",
+    "year": 2003,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Co-led by the U.S. National Institutes of Health alongside international scientists, the 13-year effort finished ahead of schedule and mapped the roughly 3 billion DNA base pairs of the human blueprint."
+  },
+  {
+    "id": "us-148",
+    "title": "YouTube Uploads Its Very First Video",
+    "year": 2005,
+    "era": "modern-era",
+    "category": "Pop Culture",
+    "funFact": "Co-founder Jawed Karim’s 19-second clip titled 'Me at the zoo'—filmed casually in front of the elephants at the San Diego Zoo—launched a global home for tutorials, music, and everyday creativity."
+  },
+  {
+    "id": "us-149",
+    "title": "First iPhone Released in the United States",
+    "year": 2007,
+    "era": "modern-era",
+    "category": "Invention",
+    "funFact": "Combining a wide multi-touch screen, web browser, music player, and phone into one pocket slab, it didn’t even have an App Store during its first year—that arrived a year later."
+  },
+  {
+    "id": "us-150",
+    "title": "Barack Obama Elected First African American President",
+    "year": 2008,
+    "era": "modern-era",
+    "category": "Politics",
+    "funFact": "More than 131 million Americans cast ballots in the historic election, and an estimated 1.8 million people bundled up in winter coats to fill the National Mall for his inauguration the following January."
+  },
+  {
+    "id": "us-151",
+    "title": "First Microsoft Surface Tablet Released",
+    "year": 2012,
+    "era": "modern-era",
+    "category": "Invention",
+    "funFact": "Introduced with its signature built-in kickstand and snap-on Touch Cover keyboard, the Surface helped pioneer the modern 2-in-1 tablet-laptop category."
+  },
+  {
+    "id": "us-152",
+    "title": "Curiosity Rover Lands in Gale Crater on Mars",
+    "year": 2012,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Lowered gently onto the Martian surface by a hovering rocket-powered 'sky crane,' the car-sized rover discovered clear evidence that ancient Mars once held freshwater lakes capable of supporting life."
+  },
+  {
+    "id": "us-153",
+    "title": "Lin-Manuel Miranda’s 'Hamilton' Opens on Broadway",
+    "year": 2015,
+    "era": "modern-era",
+    "category": "Pop Culture",
+    "funFact": "Sparked when Miranda picked up Ron Chernow’s Alexander Hamilton biography as vacation reading, the hip-hop musical went on to win 11 Tony Awards and the Pulitzer Prize for Drama."
+  },
+  {
+    "id": "us-154",
+    "title": "National Museum of African American History and Culture Opens",
+    "year": 2016,
+    "era": "modern-era",
+    "category": "Landmark",
+    "funFact": "Opened on the National Mall after a century-long effort by veterans and advocates, its striking three-tiered bronze-toned lattice exterior was inspired by traditional West African artistry and New Orleans ironwork."
+  },
+  {
+    "id": "us-155",
+    "title": "Great American Total Solar Eclipse Crosses Coast to Coast",
+    "year": 2017,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "For the first time in 99 years, a total solar eclipse swept continuously from Oregon to South Carolina, turning midday into twilight as over 200 million people looked skyward through cardboard eclipse glasses."
+  },
+  {
+    "id": "us-156",
+    "title": "New River Gorge Designated as America’s 63rd National Park",
+    "year": 2020,
+    "era": "modern-era",
+    "category": "National Parks",
+    "funFact": "Despite its name, West Virginia’s New River is actually one of the oldest rivers on the continent. Its dramatic canyon and soaring steel arch bridge became the newest U.S. National Park."
+  },
+  {
+    "id": "us-157",
+    "title": "Ingenuity Helicopter Completes First Powered Flight on Mars",
+    "year": 2021,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Carrying a tiny postage-stamp-sized swatch of fabric from the Wright brothers’ original 1903 plane tucked beneath its solar panel, the 4-pound drone went on to complete an astonishing 72 flights on Mars."
+  },
+  {
+    "id": "us-158",
+    "title": "Juneteenth Established as a Federal Holiday",
+    "year": 2021,
+    "era": "modern-era",
+    "category": "Politics",
+    "funFact": "Honoring June 19, 1865—when news of emancipation finally reached enslaved people in Galveston, Texas—Juneteenth became the first new federal holiday created since Martin Luther King Jr. Day."
+  },
+  {
+    "id": "us-159",
+    "title": "James Webb Space Telescope Releases Its First Deep-Field Image",
+    "year": 2022,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Positioned a million miles from Earth behind a tennis-court-sized sunshield, JWST’s golden honeycomb mirror captured thousands of ancient galaxies within a patch of sky no wider than a grain of sand held at arm’s length."
+  },
+  {
+    "id": "us-160",
+    "title": "North American Total Solar Eclipse Crosses 15 U.S. States",
+    "year": 2024,
+    "era": "modern-era",
+    "category": "Science & Space",
+    "funFact": "Stretching from Texas up to Maine with more than four minutes of totality in places, communities along the path threw block parties, weddings, and quiet stargazing picnics under a sudden spring dusk."
+  }
+]
