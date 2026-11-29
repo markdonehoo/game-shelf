@@ -27,6 +27,14 @@
   --color-navy-deep: #243B55;
   --color-navy-soft: #E6EDF4;
 
+  --color-plum-deep: #6D3B56;
+  --color-plum-hover: #582E45;
+  --color-plum-soft: #F3E8EF;
+
+  --color-terracotta: #B65A3A;
+  --color-terracotta-hover: #9B492D;
+  --color-terracotta-soft: #F8EAE3;
+
   --color-rust: #B94A3E;
   --color-rust-soft: #FBE9E7;
 }

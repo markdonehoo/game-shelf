@@ -1,0 +1,532 @@
+[
+  {
+    "id": "ah-01",
+    "pack": "american-history",
+    "quote": "Learning is not attained by chance; it must be sought for with ardor and attended to with diligence.",
+    "author": "Abigail Adams",
+    "yearOrSource": "Letter to John Quincy Adams, 1780",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-02",
+    "pack": "american-history",
+    "quote": "Folks are usually about as happy as they make their minds up to be.",
+    "author": "Abraham Lincoln",
+    "yearOrSource": "Attributed Remark, c. 1860s",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ah-03",
+    "pack": "american-history",
+    "quote": "If there is no struggle, there is no progress.",
+    "author": "Frederick Douglass",
+    "yearOrSource": "West India Emancipation Speech, 1857",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ah-04",
+    "pack": "american-history",
+    "quote": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "yearOrSource": "My Day Column & Speeches, 1930s",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ah-05",
+    "pack": "american-history",
+    "quote": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "yearOrSource": "Classic American Maxim",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ah-06",
+    "pack": "american-history",
+    "quote": "Well done is better than well said.",
+    "author": "Benjamin Franklin",
+    "yearOrSource": "Poor Richard’s Almanack, 1737",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ah-07",
+    "pack": "american-history",
+    "quote": "Every great dream begins with a dreamer. Always remember you have within you the strength to reach for the stars.",
+    "author": "Harriet Tubman",
+    "yearOrSource": "Inspired Tribute & Tradition",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ah-08",
+    "pack": "american-history",
+    "quote": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "yearOrSource": "An Autobiography, 1913",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-09",
+    "pack": "american-history",
+    "quote": "Keep your face always toward the sunshine, and shadows will fall behind you.",
+    "author": "Walt Whitman",
+    "yearOrSource": "Leaves of Grass Tradition",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ah-10",
+    "pack": "american-history",
+    "quote": "Alone we can do so little; together we can do so much.",
+    "author": "Helen Keller",
+    "yearOrSource": "Optimism & Public Addresses, 1920s",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-11",
+    "pack": "american-history",
+    "quote": "The most difficult thing is the decision to act; the rest is merely tenacity.",
+    "author": "Amelia Earhart",
+    "yearOrSource": "Aviation Essays, 1930s",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ah-12",
+    "pack": "american-history",
+    "quote": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.",
+    "author": "Rachel Carson",
+    "yearOrSource": "The Sense of Wonder, 1965",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ah-13",
+    "pack": "american-history",
+    "quote": "Try to be a rainbow in someone else’s cloud.",
+    "author": "Maya Angelou",
+    "yearOrSource": "Letter to My Daughter, 2008",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-14",
+    "pack": "american-history",
+    "quote": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe",
+    "yearOrSource": "Memoirs & Interviews, 1970s",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ah-15",
+    "pack": "american-history",
+    "quote": "In matters of style, swim with the current; in matters of principle, stand like a rock.",
+    "author": "Thomas Jefferson",
+    "yearOrSource": "American Proverbial Tradition",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ah-16",
+    "pack": "american-history",
+    "quote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+    "author": "Ralph Waldo Emerson",
+    "yearOrSource": "Transcendentalist Essays",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ah-17",
+    "pack": "american-history",
+    "quote": "Go confidently in the direction of your dreams. Live the life you have imagined.",
+    "author": "Henry David Thoreau",
+    "yearOrSource": "Walden, 1854",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-18",
+    "pack": "american-history",
+    "quote": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr.",
+    "yearOrSource": "Oberlin College Commencement, 1964",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ah-19",
+    "pack": "american-history",
+    "quote": "Education is the key to unlock the golden door of freedom.",
+    "author": "George Washington Carver",
+    "yearOrSource": "Tuskegee Institute Addresses",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ah-20",
+    "pack": "american-history",
+    "quote": "You may never know what results come of your action, but if you do nothing there will be no result.",
+    "author": "Clara Barton",
+    "yearOrSource": "American Red Cross Notes",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ah-21",
+    "pack": "american-history",
+    "quote": "Never doubt that a small group of thoughtful, committed citizens can change the world.",
+    "author": "Margaret Mead",
+    "yearOrSource": "Anthropological Lectures",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ah-22",
+    "pack": "american-history",
+    "quote": "A rising tide lifts all boats.",
+    "author": "John F. Kennedy",
+    "yearOrSource": "Pueblo, Colorado Remarks, 1962",
+    "postcardTheme": "maritime"
+  },
+
+  {
+    "id": "cl-01",
+    "pack": "classic-literature",
+    "quote": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "yearOrSource": "Emma, 1815",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-02",
+    "pack": "classic-literature",
+    "quote": "I am not afraid of storms, for I am learning how to sail my ship.",
+    "author": "Louisa May Alcott",
+    "yearOrSource": "Little Women, 1868",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "cl-03",
+    "pack": "classic-literature",
+    "quote": "Have a heart that never hardens, and a temper that never tires, and a touch that never hurts.",
+    "author": "Charles Dickens",
+    "yearOrSource": "Our Mutual Friend, 1865",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "cl-04",
+    "pack": "classic-literature",
+    "quote": "Hope is the thing with feathers that perches in the soul and sings the tune without the words.",
+    "author": "Emily Dickinson",
+    "yearOrSource": "Poems, c. 1861",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "cl-05",
+    "pack": "classic-literature",
+    "quote": "Isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?",
+    "author": "L. M. Montgomery",
+    "yearOrSource": "Anne of Green Gables, 1908",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-06",
+    "pack": "classic-literature",
+    "quote": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde",
+    "yearOrSource": "Wildean Wit Collection",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "cl-07",
+    "pack": "classic-literature",
+    "quote": "Why, sometimes I’ve believed as many as six impossible things before breakfast.",
+    "author": "Lewis Carroll",
+    "yearOrSource": "Through the Looking-Glass, 1871",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-08",
+    "pack": "classic-literature",
+    "quote": "I am no bird; and no net ensnares me: I am a free human being with an independent will.",
+    "author": "Charlotte Brontë",
+    "yearOrSource": "Jane Eyre, 1847",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "cl-09",
+    "pack": "classic-literature",
+    "quote": "In three words I can sum up everything I’ve learned about life: it goes on.",
+    "author": "Robert Frost",
+    "yearOrSource": "Collected Interviews, 1950s",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "cl-10",
+    "pack": "classic-literature",
+    "quote": "If you look the right way, you can see that the whole world is a garden.",
+    "author": "Frances Hodgson Burnett",
+    "yearOrSource": "The Secret Garden, 1911",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-11",
+    "pack": "classic-literature",
+    "quote": "You are braver than you believe, stronger than you seem, and smarter than you think.",
+    "author": "A. A. Milne",
+    "yearOrSource": "Winnie-the-Pooh Tradition",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "cl-12",
+    "pack": "classic-literature",
+    "quote": "There is nothing half so much worth doing as simply messing about in boats.",
+    "author": "Kenneth Grahame",
+    "yearOrSource": "The Wind in the Willows, 1908",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "cl-13",
+    "pack": "classic-literature",
+    "quote": "I declare after all there is no enjoyment like reading! How much sooner one tires of any thing than of a book!",
+    "author": "Jane Austen",
+    "yearOrSource": "Pride and Prejudice, 1813",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "cl-14",
+    "pack": "classic-literature",
+    "quote": "It is not down in any map; true places never are.",
+    "author": "Herman Melville",
+    "yearOrSource": "Moby-Dick, 1851",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "cl-15",
+    "pack": "classic-literature",
+    "quote": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+    "author": "Robert Louis Stevenson",
+    "yearOrSource": "Virginibus Puerisque, 1881",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "cl-16",
+    "pack": "classic-literature",
+    "quote": "There is something delicious about writing the first words of a story.",
+    "author": "Beatrix Potter",
+    "yearOrSource": "Journals & Letters",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-17",
+    "pack": "classic-literature",
+    "quote": "There are two ways of spreading light: to be the candle or the mirror that reflects it.",
+    "author": "Edith Wharton",
+    "yearOrSource": "Vesalius in Zante, 1902",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "cl-18",
+    "pack": "classic-literature",
+    "quote": "The world is full of magic things, patiently waiting for our senses to grow sharper.",
+    "author": "W. B. Yeats",
+    "yearOrSource": "Poetic Tradition",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-19",
+    "pack": "classic-literature",
+    "quote": "Even the darkest night will end and the sun will rise.",
+    "author": "Victor Hugo",
+    "yearOrSource": "Les Misérables, 1862",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "cl-20",
+    "pack": "classic-literature",
+    "quote": "Science, my lad, is made up of mistakes, but they are mistakes which it is useful to make.",
+    "author": "Jules Verne",
+    "yearOrSource": "Journey to the Center of the Earth, 1864",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "cl-21",
+    "pack": "classic-literature",
+    "quote": "Nothing is so beautiful as spring, when weeds in wheels shoot long and lovely and lush.",
+    "author": "Gerard Manley Hopkins",
+    "yearOrSource": "Spring, 1877",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "cl-22",
+    "pack": "classic-literature",
+    "quote": "All the world’s a stage, and all the men and women merely players.",
+    "author": "William Shakespeare",
+    "yearOrSource": "As You Like It, 1599",
+    "postcardTheme": "autumn"
+  },
+
+  {
+    "id": "ww-01",
+    "pack": "wit-wisdom",
+    "quote": "A smooth sea never made a skilled sailor.",
+    "author": "English Proverb",
+    "yearOrSource": "Maritime Saying",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ww-02",
+    "pack": "wit-wisdom",
+    "quote": "The best time to plant a tree was twenty years ago. The second best time is now.",
+    "author": "Traditional Proverb",
+    "yearOrSource": "Timeless Wisdom",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ww-03",
+    "pack": "wit-wisdom",
+    "quote": "Where there is tea, there is hope.",
+    "author": "Arthur Wing Pinero",
+    "yearOrSource": "Classic Victorian Wit",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-04",
+    "pack": "wit-wisdom",
+    "quote": "A room without books is like a body without a soul.",
+    "author": "Marcus Tullius Cicero",
+    "yearOrSource": "Classical Maxim",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-05",
+    "pack": "wit-wisdom",
+    "quote": "Kind words can be short and easy to speak, but their echoes are truly endless.",
+    "author": "Timeless Maxim",
+    "yearOrSource": "Everyday Wisdom",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ww-06",
+    "pack": "wit-wisdom",
+    "quote": "A journey of a thousand miles begins with a single step.",
+    "author": "Laozi",
+    "yearOrSource": "Tao Te Ching",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-07",
+    "pack": "wit-wisdom",
+    "quote": "Good company in a journey makes the way seem shorter.",
+    "author": "Izaak Walton",
+    "yearOrSource": "The Compleat Angler, 1653",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ww-08",
+    "pack": "wit-wisdom",
+    "quote": "Laughter is the shortest distance between two people.",
+    "author": "Victor Borge",
+    "yearOrSource": "Concert Humor, 1950s",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-09",
+    "pack": "wit-wisdom",
+    "quote": "Do not hurry; do not rest. A calm mind catches what a rushed eye misses.",
+    "author": "Traveler’s Notebook",
+    "yearOrSource": "Cozy Proverb",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-10",
+    "pack": "wit-wisdom",
+    "quote": "To plant a garden is to believe in tomorrow.",
+    "author": "Audrey Hepburn",
+    "yearOrSource": "Gardens of the World",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ww-11",
+    "pack": "wit-wisdom",
+    "quote": "A warm cup of tea and a good puzzle can mend almost any rainy afternoon.",
+    "author": "Parlour Proverb",
+    "yearOrSource": "Cozy Wisdom",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-12",
+    "pack": "wit-wisdom",
+    "quote": "We cannot direct the wind, but we can adjust the sails.",
+    "author": "Nautical Proverb",
+    "yearOrSource": "Classic Saying",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ww-13",
+    "pack": "wit-wisdom",
+    "quote": "Curiosity is the wick in the candle of learning.",
+    "author": "William Arthur Ward",
+    "yearOrSource": "Collected Aphorisms",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-14",
+    "pack": "wit-wisdom",
+    "quote": "A postcard is a tiny window sent across the miles to say you were on my mind.",
+    "author": "Postal Almanac",
+    "yearOrSource": "Traveler’s Saying",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-15",
+    "pack": "wit-wisdom",
+    "quote": "Autumn shows us how beautiful it is to let things go.",
+    "author": "Seasonal Proverb",
+    "yearOrSource": "Traditional Saying",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-16",
+    "pack": "wit-wisdom",
+    "quote": "Little by little, a little becomes a lot.",
+    "author": "Tanzanian Proverb",
+    "yearOrSource": "World Wisdom",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ww-17",
+    "pack": "wit-wisdom",
+    "quote": "Never lose an opportunity of seeing anything beautiful, for beauty is nature’s handwriting.",
+    "author": "Ralph Waldo Emerson",
+    "yearOrSource": "Journals & Notes",
+    "postcardTheme": "botanical"
+  },
+  {
+    "id": "ww-18",
+    "pack": "wit-wisdom",
+    "quote": "Happiness is a good book, a comfy chair, and nowhere you need to rush.",
+    "author": "Quiet Afternoon Proverb",
+    "yearOrSource": "Everyday Wit",
+    "postcardTheme": "autumn"
+  },
+  {
+    "id": "ww-19",
+    "pack": "wit-wisdom",
+    "quote": "The sea, once it casts its spell, holds one in its net of wonder forever.",
+    "author": "Jacques Cousteau",
+    "yearOrSource": "Ocean Notes",
+    "postcardTheme": "maritime"
+  },
+  {
+    "id": "ww-20",
+    "pack": "wit-wisdom",
+    "quote": "A friend is someone who knows the song in your heart and can sing it back when you forget the words.",
+    "author": "Classic Saying",
+    "yearOrSource": "Friendship Proverb",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-21",
+    "pack": "wit-wisdom",
+    "quote": "Time you enjoy wasting is not wasted time.",
+    "author": "Marthe Troly-Curtin",
+    "yearOrSource": "Phrynette Married, 1912",
+    "postcardTheme": "airmail"
+  },
+  {
+    "id": "ww-22",
+    "pack": "wit-wisdom",
+    "quote": "The brightest stars are best seen when you slow down and look up.",
+    "author": "Stargazer’s Maxim",
+    "yearOrSource": "Evening Wisdom",
+    "postcardTheme": "maritime"
+  }
+]

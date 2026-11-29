@@ -1,0 +1,4138 @@
+[
+  {
+    "id": "wt-01",
+    "caseNumber": 1,
+    "title": "The Vanished Victoria Sponge",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Rain patters gently against the windows of Bramblewood Manor as the afternoon tea trolley rolls in—minus its prized Victoria sponge! Three guests lingered near the kitchen just before the bell rang.",
+    "mischiefClue": "A telltale dusting of powdered sugar clings to the Telescope—whoever carried it is our cake connoisseur!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s1",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      },
+      {
+        "id": "s2",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      },
+      {
+        "id": "l1",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l2",
+        "name": "Gallery",
+        "icon": "🖼️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Telescope",
+        "icon": "🔭"
+      },
+      {
+        "id": "o1",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o2",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      }
+    ],
+    "clues": [
+      "Vicar Thornton was in either the Drawing Room or the Gallery.",
+      "Clara Vance was in the Drawing Room.",
+      "The guest in the Tea Terrace carried either the Tin of Shortbread or the Telescope.",
+      "The Tin of Shortbread was found in the Drawing Room."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Miss Rosalind sheepishly emerged from the Tea Terrace holding the Telescope—and half a slice of Victoria sponge tucked on a saucer. Everyone forgave the culprit once a second cake was brought from the pantry!"
+  },
+  {
+    "id": "wt-02",
+    "caseNumber": 2,
+    "title": "The Switched Earl Grey",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Aboard the vintage Brighton Belle Express, someone replaced the conductor’s prized Earl Grey blend with peppermint tea. The steam whistle blows as three passengers exchange knowing glances.",
+    "mischiefClue": "A stray bergamot tea leaf was spotted in the Observation Deck—whoever was there made the switch!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s1",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Observation Deck",
+        "icon": "🚂"
+      },
+      {
+        "id": "l1",
+        "name": "First-Class Cabin",
+        "icon": "🛎️"
+      },
+      {
+        "id": "l2",
+        "name": "Tea Car",
+        "icon": "🫖"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Music Box",
+        "icon": "🎵"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o2",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      }
+    ],
+    "clues": [
+      "Lady Beatrice was in the First-Class Cabin.",
+      "The guest in the Observation Deck carried either the Brass Key or the Silver Teapot.",
+      "Duchess Clara carried either the Brass Key or the Music Box.",
+      "The Brass Key was found in the Tea Car."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Dr. Pemberton confessed from the Observation Deck while polishing the Silver Teapot, explaining that peppermint calms travel nerves far better. The conductor took one sip and admitted it was actually quite lovely."
+  },
+  {
+    "id": "wt-03",
+    "caseNumber": 3,
+    "title": "The Missing Silver Sugar Tongs",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Tea is poured at Wisteria Cottage, yet the heirloom sugar tongs have vanished right off the silver tray. Only three guests stepped away while the kettle was whistling.",
+    "mischiefClue": "A tiny cube of demerara sugar sat right beside the Catnip Mouse—whoever held it took the tongs!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      },
+      {
+        "id": "s1",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s2",
+        "name": "Miss Penelope",
+        "icon": "🎨",
+        "bio": "A watercolor painter who notices every shadow and smudge in the room."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l1",
+        "name": "Pantry",
+        "icon": "🍯"
+      },
+      {
+        "id": "l2",
+        "name": "Rose Garden",
+        "icon": "🌹"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Telescope",
+        "icon": "🔭"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o2",
+        "name": "Catnip Mouse",
+        "icon": "🐭"
+      }
+    ],
+    "clues": [
+      "The guest in the Rose Garden carried either the Telescope or the Brass Lorgnette.",
+      "Miss Penelope was in the Greenhouse.",
+      "The Telescope was found in the Pantry.",
+      "Inspector Pippin carried either the Catnip Mouse or the Brass Lorgnette."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Miss Penelope had tucked the tongs away in the Greenhouse next to the Catnip Mouse to keep the manor’s puppy from knocking them off the table. Tea resumed promptly with extra lumps all around."
+  },
+  {
+    "id": "wt-04",
+    "caseNumber": 4,
+    "title": "Barnaby’s Stolen Velvet Cushion",
+    "difficulty": "warm-tea",
+    "settingBlurb": "The manor’s pampered cat refuses to nap because his favorite tasseled velvet cushion has gone missing! Three tea guests were seen admiring its embroidery earlier.",
+    "mischiefClue": "A trail of ginger cat fur leads directly to the Rose Garden—whoever was there moved the cushion!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      },
+      {
+        "id": "s1",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s2",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Conservatory",
+        "icon": "🌿"
+      },
+      {
+        "id": "l1",
+        "name": "Rose Garden",
+        "icon": "🌹"
+      },
+      {
+        "id": "l2",
+        "name": "Gallery",
+        "icon": "🖼️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o1",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      }
+    ],
+    "clues": [
+      "Clara Vance carried either the Honey Jar or the Brass Lorgnette.",
+      "Vicar Thornton carried the Brass Lorgnette.",
+      "The guest in the Rose Garden carried either the Brass Key or the Honey Jar.",
+      "The Brass Key was found in the Gallery."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Clara Vance had borrowed the cushion in the Rose Garden while tending to the Honey Jar, completely unaware of the feline protest brewing. Barnaby promptly reclaimed his throne with a victorious purr."
+  },
+  {
+    "id": "wt-05",
+    "caseNumber": 5,
+    "title": "The Croquet Mallet Mix-Up",
+    "difficulty": "warm-tea",
+    "settingBlurb": "At Meadowbrook’s sunny lawn party, the champion’s lucky striped croquet mallet was swapped for a garden broom! Three smiling competitors claim complete innocence.",
+    "mischiefClue": "Fresh grass clippings were tucked beneath the Pocket Watch—whoever carried it pulled the prank!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Mrs. Marigold",
+        "icon": "🧶",
+        "bio": "Beloved village knitter who somehow hears every whisper in the parish."
+      },
+      {
+        "id": "s1",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s2",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l1",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l2",
+        "name": "Bookshop",
+        "icon": "📖"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      },
+      {
+        "id": "o1",
+        "name": "Pocket Watch",
+        "icon": "⌚"
+      },
+      {
+        "id": "o2",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      }
+    ],
+    "clues": [
+      "Duchess Clara was in the Bakehouse.",
+      "The guest in the Bakehouse carried either the Porcelain Teacup or the Pocket Watch.",
+      "The Porcelain Teacup was found in the Vicarage Garden.",
+      "Mrs. Marigold was in either the Vicarage Garden or the Bakehouse."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Duchess Clara burst out laughing near the Bakehouse with the Pocket Watch in hand, admitting the broom swap was meant to level the playing field. The match went ahead anyway—and the broom scored a hoop!"
+  },
+  {
+    "id": "wt-06",
+    "caseNumber": 6,
+    "title": "The Purloined Scone Recipe",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Just before the Thistlewick Village Fete, Grandma’s handwritten buttermilk scone card vanished from the tin! Three eager bakers were spotted hovering near the judges’ table.",
+    "mischiefClue": "A smudge of flour marks the doorway of the Bakehouse—whoever was there borrowed the card!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s1",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s2",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l1",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      },
+      {
+        "id": "l2",
+        "name": "Boathouse",
+        "icon": "🚣"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o1",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o2",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      }
+    ],
+    "clues": [
+      "Professor Aldridge was in either the Croquet Lawn or the Boathouse.",
+      "The Sugar Tongs was found in the Boathouse.",
+      "The guest in the Croquet Lawn carried either the Sugar Tongs or the Fountain Pen.",
+      "Miss Rosalind carried the Fountain Pen."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Inspector Pippin returned the card from the Bakehouse alongside the Tin of Shortbread, having only copied down the secret pinch of nutmeg. By dusk, the whole village agreed the extra batch was worth the fuss."
+  },
+  {
+    "id": "wt-07",
+    "caseNumber": 7,
+    "title": "The Phantom Bookmark",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Someone slipped a mysterious riddle card into the manor’s prized leather-bound mystery novel—and moved the silk bookmark back three chapters! Three readers visited the shelves today.",
+    "mischiefClue": "A ribbon thread matching the bookmark caught on the Croquet Mallet—whoever had it left the riddle!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s1",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s2",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Orchard",
+        "icon": "🍎"
+      },
+      {
+        "id": "l1",
+        "name": "Gallery",
+        "icon": "🖼️"
+      },
+      {
+        "id": "l2",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Music Box",
+        "icon": "🎵"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o2",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      }
+    ],
+    "clues": [
+      "The Music Box was found in the Gallery.",
+      "Vicar Thornton carried the Brass Key.",
+      "Duchess Clara was in either the Drawing Room or the Gallery.",
+      "The guest in the Drawing Room carried either the Music Box or the Brass Key."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Professor Aldridge grinned from the Orchard while clutching the Croquet Mallet, confessing they couldn’t resist turning an afternoon read into a real-life whodunit. Everyone demanded a sequel next Sunday."
+  },
+  {
+    "id": "wt-08",
+    "caseNumber": 8,
+    "title": "The Disappearing Lemon Curd",
+    "difficulty": "warm-tea",
+    "settingBlurb": "At the Pemberley Orchard picnic, the prized jar of homemade lemon curd vanished right from the wicker hamper! Three picnickers were seen strolling nearby.",
+    "mischiefClue": "A bright lemon peel was discovered at the Croquet Lawn—whoever visited there took the jar!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      },
+      {
+        "id": "s1",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s2",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      },
+      {
+        "id": "l1",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l2",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      }
+    ],
+    "clues": [
+      "The Honey Jar was found in the Croquet Lawn.",
+      "Clara Vance was in either the Vicarage Garden or the Bakehouse.",
+      "Duchess Clara was in the Bakehouse.",
+      "The guest in the Bakehouse carried either the Silk Ribbon or the Honey Jar."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Inspector Pippin had spirited the curd to the Croquet Lawn along with the Honey Jar to chill it in the shade before serving. Generous spoonfuls on warm scones quickly settled the case."
+  },
+  {
+    "id": "wt-09",
+    "caseNumber": 9,
+    "title": "The Runaway Pocket Watch",
+    "difficulty": "warm-tea",
+    "settingBlurb": "As the Cotswold Steam Special chugs past rolling hills, the stationmaster’s chiming pocket watch goes missing from the tea tray! Three travelers are still aboard this carriage.",
+    "mischiefClue": "A faint musical chime echoed right beside the Brass Key—whoever held it found the watch!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s1",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s2",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Tea Car",
+        "icon": "🫖"
+      },
+      {
+        "id": "l1",
+        "name": "Parlour Coach",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l2",
+        "name": "Observation Deck",
+        "icon": "🚂"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o1",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      },
+      {
+        "id": "o2",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      }
+    ],
+    "clues": [
+      "The guest in the Tea Car carried either the Porcelain Teacup or the Velvet Bookmark.",
+      "Chef Barnaby carried either the Porcelain Teacup or the Velvet Bookmark.",
+      "The Velvet Bookmark was found in the Observation Deck.",
+      "Sir Reginald carried the Velvet Bookmark."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l1",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Clara Vance discovered the watch had slipped beneath the Brass Key in the Parlour Coach when the train rounded a bend. It was returned right on the dot of four o’clock tea."
+  },
+  {
+    "id": "wt-10",
+    "caseNumber": 10,
+    "title": "The Misplaced Monocle",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Afternoon birdwatching at the Rosewater Orangery came to a humorous halt when the host’s golden monocle vanished mid-sentence! Three helpful guests joined the search.",
+    "mischiefClue": "A glint of polished glass flashed inside the Bookshop—whoever was there pocketed it by mistake!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s1",
+        "name": "Miss Penelope",
+        "icon": "🎨",
+        "bio": "A watercolor painter who notices every shadow and smudge in the room."
+      },
+      {
+        "id": "s2",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l1",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l2",
+        "name": "Orangery",
+        "icon": "🍊"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Pocket Watch",
+        "icon": "⌚"
+      },
+      {
+        "id": "o1",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      }
+    ],
+    "clues": [
+      "The guest in the Bookshop carried either the Tin of Shortbread or the Honey Jar.",
+      "The Tin of Shortbread was found in the Vicarage Garden.",
+      "Colonel Finch carried either the Pocket Watch or the Tin of Shortbread.",
+      "Miss Penelope carried the Tin of Shortbread."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l1",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Lord Sterling reached into a pocket in the Bookshop right beside the Honey Jar and pulled out the gleaming monocle with a blush. Turns out it had been mistaken for a magnifying glass!"
+  },
+  {
+    "id": "wt-11",
+    "caseNumber": 11,
+    "title": "The Secret Marmalade Swap",
+    "difficulty": "warm-tea",
+    "settingBlurb": "At Cloverfield Vicarage, someone swapped the sharp Seville orange marmalade for sweet strawberry jam right before breakfast! Three morning risers look suspiciously cheerful.",
+    "mischiefClue": "A tiny drop of strawberry jam stuck to the Pearl Hatpin—whoever carried it made the swap!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s1",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      },
+      {
+        "id": "s2",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l1",
+        "name": "Clocktower",
+        "icon": "🕰️"
+      },
+      {
+        "id": "l2",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      },
+      {
+        "id": "o1",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      },
+      {
+        "id": "o2",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      }
+    ],
+    "clues": [
+      "The guest in the Croquet Lawn carried either the Pearl Hatpin or the Porcelain Teacup.",
+      "Aunt Evelyn carried either the Lace Handkerchief or the Pearl Hatpin.",
+      "The Porcelain Teacup was found in the Vicarage Garden.",
+      "Mr. Crumpet was in the Croquet Lawn."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l2",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Mr. Crumpet owned up in the Croquet Lawn next to the Pearl Hatpin, insisting toast deserves berries on a sunny morning. Both jars ended up on the table, and nobody complained."
+  },
+  {
+    "id": "wt-12",
+    "caseNumber": 12,
+    "title": "The Nibbled Shortbread Tin",
+    "difficulty": "warm-tea",
+    "settingBlurb": "Down by Willow Creek Boathouse, the tartan tin of Scottish shortbread was found half-empty before the rowboats even launched! Three guests lingered on the dock.",
+    "mischiefClue": "Buttery crumbs form a neat trail into the Croquet Lawn—whoever was there sampled the tin!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      },
+      {
+        "id": "s1",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s2",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l1",
+        "name": "Tea Pavilion",
+        "icon": "⛺"
+      },
+      {
+        "id": "l2",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o1",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o2",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      }
+    ],
+    "clues": [
+      "The Sugar Tongs was found in the Vicarage Garden.",
+      "The guest in the Croquet Lawn carried either the Sugar Tongs or the Honey Jar.",
+      "Aunt Evelyn was in either the Vicarage Garden or the Tea Pavilion.",
+      "Mr. Crumpet carried the Sugar Tongs."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l2",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Sir Reginald sat happily in the Croquet Lawn with the Honey Jar, admitting the fresh river breeze made resisting buttery shortbread impossible. A fresh tin was swiftly unpacked for the voyage."
+  },
+  {
+    "id": "am-01",
+    "caseNumber": 13,
+    "title": "The Great Jam-First Scandal",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "A playful Devon-versus-Cornwall debate erupted at Ashford Manor—and someone flipped every single scone on the tiered stand upside down! Four guests wandered the estate before tea.",
+    "mischiefClue": "A swirl of clotted cream smudged the Violin Bow—whoever carried it flipped the scones!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s1",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      },
+      {
+        "id": "s2",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s3",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Conservatory",
+        "icon": "🌿"
+      },
+      {
+        "id": "l1",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l2",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l3",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o2",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      },
+      {
+        "id": "o3",
+        "name": "Violin Bow",
+        "icon": "🎻"
+      }
+    ],
+    "clues": [
+      "Vicar Thornton visited neither the Conservatory nor the Drawing Room.",
+      "Dr. Pemberton and Vicar Thornton carried the Brass Key and the Silk Ribbon, in some order.",
+      "The Silk Ribbon and the Lace Handkerchief were found in the Sunroom and the Drawing Room, in some order.",
+      "Inspector Pippin was in the Sunroom."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l3",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l2",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Professor Aldridge confessed in the Conservatory while holding the Violin Bow, declaring that jam-first is the only civilized way to dress a scone. A diplomatic compromise was reached: one of each on every plate."
+  },
+  {
+    "id": "am-02",
+    "caseNumber": 14,
+    "title": "The Vanishing Porcelain Teapot",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "The Highland Tea Express is gliding past misty lochs, yet its hand-painted blue-and-white teapot has vanished from the trolley! Four distinguished passengers are on the manifest.",
+    "mischiefClue": "A warm ring of steam still lingers on a table in the Observation Deck—whoever was there hid the pot!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s1",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s2",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      },
+      {
+        "id": "s3",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Observation Deck",
+        "icon": "🚂"
+      },
+      {
+        "id": "l1",
+        "name": "Dining Car",
+        "icon": "🍽️"
+      },
+      {
+        "id": "l2",
+        "name": "Parlour Coach",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l3",
+        "name": "Tea Car",
+        "icon": "🫖"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      },
+      {
+        "id": "o1",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o3",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      }
+    ],
+    "clues": [
+      "Vicar Thornton carried the Porcelain Teacup.",
+      "Clara Vance carried neither the Velvet Bookmark nor the Tin of Shortbread.",
+      "The Velvet Bookmark and the Tin of Shortbread were found in the Observation Deck and the Parlour Coach, in some order.",
+      "Colonel Finch carried neither the Tin of Shortbread nor the Croquet Mallet.",
+      "The Tin of Shortbread and the Croquet Mallet were found in the Parlour Coach and the Tea Car, in some order."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o3"
+        }
+      ]
+    },
+    "denouement": "Colonel Finch had whisked the pot into the Observation Deck beside the Velvet Bookmark so it wouldn’t rattle off the tray during the mountain climb. Hot Darjeeling was poured to cheers from the whole carriage."
+  },
+  {
+    "id": "am-03",
+    "caseNumber": 15,
+    "title": "The Rose Show Ribbon Switch",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Moments before judging at Larkspur Conservatory, the first-prize satin ribbon mysteriously moved onto the tiniest potted daisy! Four garden enthusiasts were strolling the paths.",
+    "mischiefClue": "A stray rose petal rested right beside the Music Box—whoever carried it moved the ribbon!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      },
+      {
+        "id": "s1",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s3",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Pantry",
+        "icon": "🍯"
+      },
+      {
+        "id": "l1",
+        "name": "Gallery",
+        "icon": "🖼️"
+      },
+      {
+        "id": "l2",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l3",
+        "name": "Sunroom",
+        "icon": "☀️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o1",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      },
+      {
+        "id": "o2",
+        "name": "Music Box",
+        "icon": "🎵"
+      },
+      {
+        "id": "o3",
+        "name": "Telescope",
+        "icon": "🔭"
+      }
+    ],
+    "clues": [
+      "Dr. Pemberton carried neither the Fountain Pen nor the Telescope.",
+      "The Music Box and the Telescope were found in the Drawing Room and the Pantry, in some order.",
+      "Aunt Evelyn and Dr. Pemberton were in the Pantry and the Gallery, in some order.",
+      "Inspector Pippin carried the Tin of Shortbread."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l3",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Dr. Pemberton smiled from the Pantry holding the Music Box, admitting the humble daisy deserved its moment in the spotlight. The judges laughed and awarded it a special 'Best Spirit' rosette."
+  },
+  {
+    "id": "am-04",
+    "caseNumber": 16,
+    "title": "The Whispering Clocktower Key",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Bramwell Abbey’s old chime clock stopped at ten to four—right before teatime—because its brass winding key disappeared! Four visitors explored the grounds this afternoon.",
+    "mischiefClue": "A faint smudge of clock oil appeared in the Bakehouse—whoever was there borrowed the key!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s1",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s2",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s3",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l1",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l2",
+        "name": "Boathouse",
+        "icon": "🚣"
+      },
+      {
+        "id": "l3",
+        "name": "Tea Pavilion",
+        "icon": "⛺"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o3",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      }
+    ],
+    "clues": [
+      "The Brass Lorgnette and the Porcelain Teacup were found in the Bakehouse and the Tea Pavilion, in some order.",
+      "Duchess Clara visited neither the Bookshop nor the Tea Pavilion.",
+      "The Silk Ribbon and the Brass Lorgnette were found in the Tea Pavilion and the Boathouse, in some order.",
+      "Colonel Finch carried the Brass Lorgnette.",
+      "Inspector Pippin carried neither the Tin of Shortbread nor the Porcelain Teacup."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l3",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l2",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Duchess Clara produced the winding key in the Bakehouse alongside the Porcelain Teacup, hoping to stretch out a peaceful afternoon by just ten more minutes. The chimes rang out merrily once more."
+  },
+  {
+    "id": "am-05",
+    "caseNumber": 17,
+    "title": "The Midnight Pantry Raid",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Morning light at Honeysuckle Grange revealed an empty trifle bowl and four suspiciously well-rested houseguests. Everyone insists they slept soundly all night!",
+    "mischiefClue": "A tiny dab of raspberry jelly glistens on the Fountain Pen—whoever had it raided the trifle!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s1",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s2",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s3",
+        "name": "Mrs. Marigold",
+        "icon": "🧶",
+        "bio": "Beloved village knitter who somehow hears every whisper in the parish."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      },
+      {
+        "id": "l1",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l2",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l3",
+        "name": "Conservatory",
+        "icon": "🌿"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o1",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      },
+      {
+        "id": "o2",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o3",
+        "name": "Violin Bow",
+        "icon": "🎻"
+      }
+    ],
+    "clues": [
+      "Miss Rosalind visited neither the Sunroom nor the Tea Terrace.",
+      "The Croquet Mallet and the Violin Bow were found in the Sunroom and the Tea Terrace, in some order.",
+      "Sir Reginald carried neither the Fountain Pen nor the Violin Bow.",
+      "The Fountain Pen and the Violin Bow were found in the Drawing Room and the Tea Terrace, in some order.",
+      "Chef Barnaby carried the Croquet Mallet."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l3",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o3"
+        }
+      ]
+    },
+    "denouement": "Miss Rosalind blushed in the Drawing Room with the Fountain Pen, confessing that a midnight stroll somehow detoured straight through the pantry. Even the cook was flattered the trifle vanished so thoroughly."
+  },
+  {
+    "id": "am-06",
+    "caseNumber": 18,
+    "title": "The Stolen Crossword Clue",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Someone neatly clipped out 14-Across from the Sunday newspaper aboard the Devon Coastal Flyer before the host could finish it! Four clever travelers are enjoying the coastal view.",
+    "mischiefClue": "A tiny paper snippet fluttered onto the floor of the Luggage Van—whoever was there snipped it!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s1",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s2",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s3",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Luggage Van",
+        "icon": "🧳"
+      },
+      {
+        "id": "l1",
+        "name": "First-Class Cabin",
+        "icon": "🛎️"
+      },
+      {
+        "id": "l2",
+        "name": "Tea Car",
+        "icon": "🫖"
+      },
+      {
+        "id": "l3",
+        "name": "Dining Car",
+        "icon": "🍽️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      },
+      {
+        "id": "o1",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o3",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      }
+    ],
+    "clues": [
+      "Lady Beatrice carried the Fountain Pen.",
+      "The Fountain Pen and the Brass Key were found in the Tea Car and the Dining Car, in some order.",
+      "Chef Barnaby carried neither the Silk Ribbon nor the Brass Key.",
+      "Chef Barnaby and Dr. Pemberton were in the Tea Car and the Luggage Van, in some order."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Chef Barnaby unfolded the missing clue in the Luggage Van next to the Silver Teapot, explaining it was a rare pun too brilliant not to save for a scrapbook. Together, the carriage solved the final square."
+  },
+  {
+    "id": "am-07",
+    "caseNumber": 19,
+    "title": "The Missing Brass Telescope",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Twilight stargazing at Starling Hill hit a snag when the antique tabletop telescope went missing from its velvet stand! Four curious guests roamed the manor before sunset.",
+    "mischiefClue": "A smudged star chart was folded right beside the Velvet Bookmark—whoever carried it moved the scope!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s1",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s2",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s3",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l1",
+        "name": "Pantry",
+        "icon": "🍯"
+      },
+      {
+        "id": "l2",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l3",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o3",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      }
+    ],
+    "clues": [
+      "Chef Barnaby and Lord Sterling carried the Tin of Shortbread and the Brass Lorgnette, in some order.",
+      "Chef Barnaby was in the Tea Terrace.",
+      "Aunt Evelyn visited neither the Pantry nor the Sunroom.",
+      "The Porcelain Teacup and the Brass Lorgnette were found in the Drawing Room and the Sunroom, in some order."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l1",
+      "objectId": "o3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l3",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Clara Vance had set the telescope up in the Pantry beside the Velvet Bookmark to catch a rare glimpse of a barn owl nesting in the oak tree. Everyone queued up for a look before the stars came out."
+  },
+  {
+    "id": "am-08",
+    "caseNumber": 20,
+    "title": "The Catnip Caper at Tea",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Someone tucked a pinch of dried catnip under the parlour doily, turning all three manor cats into joyful acrobats! Four guests were seen chuckling softly beforehand.",
+    "mischiefClue": "A fragrant sprig of catnip fell in the Gallery—whoever was there sparked the feline fiesta!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s1",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s2",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s3",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l1",
+        "name": "Gallery",
+        "icon": "🖼️"
+      },
+      {
+        "id": "l2",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l3",
+        "name": "Orchard",
+        "icon": "🍎"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o1",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o3",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      }
+    ],
+    "clues": [
+      "The Silk Ribbon and the Tin of Shortbread were found in the Greenhouse and the Gallery, in some order.",
+      "Duchess Clara carried neither the Silk Ribbon nor the Lace Handkerchief.",
+      "Lady Beatrice was in the Orchard.",
+      "The Silk Ribbon and the Pearl Hatpin were found in the Greenhouse and the Orchard, in some order.",
+      "Dr. Pemberton visited neither the Greenhouse nor the Gallery."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l1",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l3",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l2",
+          "objectId": "o1"
+        }
+      ]
+    },
+    "denouement": "Duchess Clara giggled from the Gallery holding the Tin of Shortbread, insisting the cats looked far too solemn during afternoon tea. The tea party ended with three purring kittens curled in laps."
+  },
+  {
+    "id": "am-09",
+    "caseNumber": 21,
+    "title": "The Sabotaged Treacle Tart",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "At the Copper Kettle Inn, someone swapped the golden syrup glaze for spicy ginger marmalade on the contest tart! Four lively guests were wandering near the hearth.",
+    "mischiefClue": "A sticky glint of ginger glaze caught on the Telescope—whoever carried it spiced up the tart!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s1",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s2",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      },
+      {
+        "id": "s3",
+        "name": "Mrs. Marigold",
+        "icon": "🧶",
+        "bio": "Beloved village knitter who somehow hears every whisper in the parish."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Boathouse",
+        "icon": "🚣"
+      },
+      {
+        "id": "l1",
+        "name": "Orangery",
+        "icon": "🍊"
+      },
+      {
+        "id": "l2",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l3",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Telescope",
+        "icon": "🔭"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o2",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o3",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      }
+    ],
+    "clues": [
+      "The Brass Key and the Pearl Hatpin were found in the Bakehouse and the Boathouse, in some order.",
+      "Mr. Crumpet carried neither the Tin of Shortbread nor the Telescope.",
+      "Miss Rosalind was in the Bakehouse.",
+      "The Tin of Shortbread and the Pearl Hatpin were found in the Croquet Lawn and the Boathouse, in some order.",
+      "Mrs. Marigold visited neither the Croquet Lawn nor the Boathouse."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l1",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l3",
+          "objectId": "o2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l1",
+          "objectId": "o0"
+        }
+      ]
+    },
+    "denouement": "Mrs. Marigold confessed in the Orangery with the Telescope, swearing ginger and treacle is a culinary triumph. After one taste, the innkeeper immediately added it to the autumn menu!"
+  },
+  {
+    "id": "am-10",
+    "caseNumber": 22,
+    "title": "The Borrowed First Edition",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "A beloved illustrated copy of Jane Austen’s Pride and Prejudice went missing from Alderney Bookshop’s reading nook! Four bookworms browsed the aisles before tea.",
+    "mischiefClue": "A pressed forget-me-not fell from the book’s pages in the Tea Pavilion—whoever was there borrowed it!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s1",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s3",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Tea Pavilion",
+        "icon": "⛺"
+      },
+      {
+        "id": "l1",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      },
+      {
+        "id": "l2",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l3",
+        "name": "Orangery",
+        "icon": "🍊"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Catnip Mouse",
+        "icon": "🐭"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o3",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      }
+    ],
+    "clues": [
+      "Mr. Crumpet visited neither the Croquet Lawn nor the Bookshop.",
+      "The Catnip Mouse and the Brass Lorgnette were found in the Orangery and the Tea Pavilion, in some order.",
+      "Dr. Pemberton carried neither the Silk Ribbon nor the Brass Lorgnette.",
+      "Lady Beatrice carried the Pearl Hatpin.",
+      "The Brass Lorgnette and the Pearl Hatpin were found in the Bookshop and the Tea Pavilion, in some order."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l3",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Mr. Crumpet returned the volume from the Tea Pavilion beside the Brass Lorgnette, having gotten so swept up in Mr. Darcy’s letter that teatime slipped right by. A cozy reading club was born on the spot."
+  },
+  {
+    "id": "am-11",
+    "caseNumber": 23,
+    "title": "The Vanished Violet Brooch",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "During afternoon tea at Fernwood Glasshouse, Aunt Clara’s favorite enamel violet brooch vanished from her shawl! Four observant guests offered to help retrace her steps.",
+    "mischiefClue": "A tiny silver clasp pin rested beside the Lace Handkerchief—whoever held it found the brooch!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      },
+      {
+        "id": "s1",
+        "name": "Miss Penelope",
+        "icon": "🎨",
+        "bio": "A watercolor painter who notices every shadow and smudge in the room."
+      },
+      {
+        "id": "s2",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s3",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l1",
+        "name": "Library",
+        "icon": "📚"
+      },
+      {
+        "id": "l2",
+        "name": "Gallery",
+        "icon": "🖼️"
+      },
+      {
+        "id": "l3",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Violin Bow",
+        "icon": "🎻"
+      },
+      {
+        "id": "o1",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o2",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      },
+      {
+        "id": "o3",
+        "name": "Catnip Mouse",
+        "icon": "🐭"
+      }
+    ],
+    "clues": [
+      "Vicar Thornton carried the Catnip Mouse.",
+      "Professor Aldridge visited neither the Gallery nor the Library.",
+      "The Catnip Mouse and the Tin of Shortbread were found in the Drawing Room and the Gallery, in some order.",
+      "The Violin Bow and the Catnip Mouse were found in the Drawing Room and the Library, in some order.",
+      "Miss Penelope carried neither the Catnip Mouse nor the Violin Bow."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l0",
+      "objectId": "o2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l3",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Professor Aldridge spotted the brooch caught right beside the Lace Handkerchief in the Sunroom where the shawl had brushed past. Relieved laughter filled the glasshouse as fresh scones arrived."
+  },
+  {
+    "id": "am-12",
+    "caseNumber": 24,
+    "title": "The Upside-Down Ancestor Portrait",
+    "difficulty": "afternoon-mystery",
+    "settingBlurb": "Someone quietly hung the stern painting of Great-Uncle Algernon completely upside down at Foxglove Hall! Four spirited guests wandered the estate just before noon.",
+    "mischiefClue": "A dusty picture hook sat on a shelf in the Tea Terrace—whoever was there turned the portrait!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Mrs. Marigold",
+        "icon": "🧶",
+        "bio": "Beloved village knitter who somehow hears every whisper in the parish."
+      },
+      {
+        "id": "s1",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s2",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s3",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l1",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      },
+      {
+        "id": "l2",
+        "name": "Conservatory",
+        "icon": "🌿"
+      },
+      {
+        "id": "l3",
+        "name": "Gallery",
+        "icon": "🖼️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o2",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o3",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      }
+    ],
+    "clues": [
+      "Aunt Evelyn carried neither the Brass Lorgnette nor the Croquet Mallet.",
+      "Mrs. Marigold carried the Brass Lorgnette.",
+      "The Croquet Mallet and the Silk Ribbon were found in the Tea Terrace and the Gallery, in some order.",
+      "Colonel Finch carried neither the Silk Ribbon nor the Croquet Mallet.",
+      "The Fountain Pen and the Croquet Mallet were found in the Conservatory and the Gallery, in some order."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o2"
+        }
+      ]
+    },
+    "denouement": "Aunt Evelyn admitted in the Tea Terrace while holding the Silk Ribbon that Great-Uncle Algernon looked much friendlier smiling upside down. Even the butler couldn’t hide a chuckle before righting the frame."
+  },
+  {
+    "id": "gm-01",
+    "caseNumber": 25,
+    "title": "The Duchess’s Missing Pearl Teacup",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At grand Ravensbrook Castle, the heirloom mother-of-pearl teacup vanished minutes before the royal toast! Four distinguished guests each had an intriguing reason to linger.",
+    "mischiefClue": "A faint pearl-white shimmer rubbed onto the Brass Lorgnette—whoever carried it hid the teacup!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s1",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      },
+      {
+        "id": "s2",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s3",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l1",
+        "name": "Pantry",
+        "icon": "🍯"
+      },
+      {
+        "id": "l2",
+        "name": "Conservatory",
+        "icon": "🌿"
+      },
+      {
+        "id": "l3",
+        "name": "Sunroom",
+        "icon": "☀️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o1",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o2",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o3",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m1",
+        "name": "Friendly Wager",
+        "icon": "🎲"
+      },
+      {
+        "id": "m2",
+        "name": "Second Helping",
+        "icon": "🍰"
+      },
+      {
+        "id": "m3",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      }
+    ],
+    "clues": [
+      "Aunt Evelyn and Duchess Clara carried the Tin of Shortbread and the Brass Lorgnette, in some order.",
+      "Aunt Evelyn and Lord Sterling carried the Brass Lorgnette and the Honey Jar, in some order.",
+      "The guest with the Tin of Shortbread had neither “Secret Recipe” nor “Friendly Wager” as a motive.",
+      "The Tin of Shortbread and the Brass Lorgnette were found in the Sunroom and the Conservatory, in some order.",
+      "The guest in the Sunroom had neither “Second Helping” nor “Friendly Wager” as a motive.",
+      "The guest with the Croquet Mallet made a Friendly Wager, while the guest in the Greenhouse covered up Cat’s Mischief."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l3",
+      "objectId": "o0",
+      "motiveId": "m3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l3",
+          "objectId": "o0",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o3",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l1",
+          "objectId": "o2",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Aunt Evelyn revealed the teacup safely wrapped in the Sunroom alongside the Brass Lorgnette, admitting it was all for a secret recipe. The Duchess raised her cup in good humor and declared the mystery splendidly solved."
+  },
+  {
+    "id": "gm-02",
+    "caseNumber": 26,
+    "title": "The Scandal on the Edinburgh Sleeper",
+    "difficulty": "grand-manor",
+    "settingBlurb": "As the Royal Caledonian Express glides through the twilight hills, the chef’s secret shortbread ledger disappears! Four passengers in the private coach all hold clues.",
+    "mischiefClue": "A folded train ticket bookmark was dropped in the Parlour Coach—whoever was there took the ledger!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s1",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s2",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s3",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Luggage Van",
+        "icon": "🧳"
+      },
+      {
+        "id": "l1",
+        "name": "Tea Car",
+        "icon": "🫖"
+      },
+      {
+        "id": "l2",
+        "name": "Dining Car",
+        "icon": "🍽️"
+      },
+      {
+        "id": "l3",
+        "name": "Parlour Coach",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o1",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      },
+      {
+        "id": "o2",
+        "name": "Pocket Watch",
+        "icon": "⌚"
+      },
+      {
+        "id": "o3",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Friendly Wager",
+        "icon": "🎲"
+      },
+      {
+        "id": "m1",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m2",
+        "name": "Family Heirloom",
+        "icon": "💎"
+      },
+      {
+        "id": "m3",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      }
+    ],
+    "clues": [
+      "Duchess Clara and Dr. Pemberton carried the Silk Ribbon and the Pocket Watch, in some order.",
+      "Dr. Pemberton had neither “Family Heirloom” nor “Cat’s Mischief” as a motive.",
+      "The guest in the Luggage Van made a Friendly Wager.",
+      "The Tin of Shortbread and the Pocket Watch were found in the Dining Car and the Parlour Coach, in some order.",
+      "The guest with the Silk Ribbon sought a Family Heirloom.",
+      "Aunt Evelyn visited neither the Dining Car nor the Luggage Van."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l3",
+      "objectId": "o0",
+      "motiveId": "m1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o3",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o0",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Aunt Evelyn handed the ledger back from the Parlour Coach next to the Tin of Shortbread, sheepishly explaining it was motivated by covering up a cat’s mischief. The chef laughed and promised everyone the recipe upon arrival in Edinburgh."
+  },
+  {
+    "id": "gm-03",
+    "caseNumber": 27,
+    "title": "The Prize Pumpkin Swap",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At the Windermere Autumn Fair, someone replaced the giant champion pumpkin with a cheerful painted turnip! Four townsfolk had motives as colorful as the autumn leaves.",
+    "mischiefClue": "An overheard whisper revealed the prankster’s motive was \"Secret Recipe\"—deduce who had that motive!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s1",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s3",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Bakehouse",
+        "icon": "🥐"
+      },
+      {
+        "id": "l1",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l2",
+        "name": "Boathouse",
+        "icon": "🚣"
+      },
+      {
+        "id": "l3",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o1",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      },
+      {
+        "id": "o2",
+        "name": "Music Box",
+        "icon": "🎵"
+      },
+      {
+        "id": "o3",
+        "name": "Telescope",
+        "icon": "🔭"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Family Heirloom",
+        "icon": "💎"
+      },
+      {
+        "id": "m1",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m2",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m3",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      }
+    ],
+    "clues": [
+      "The Music Box and the Telescope were found in the Bakehouse and the Croquet Lawn, in some order.",
+      "Dr. Pemberton visited neither the Vicarage Garden nor the Croquet Lawn.",
+      "The guest with the Silver Teapot covered up Cat’s Mischief.",
+      "The guest in the Vicarage Garden wanted the Secret Recipe.",
+      "Chef Barnaby and Sir Reginald had the motives “Family Heirloom” and “Cat’s Mischief”, in some order.",
+      "Sir Reginald carried neither the Music Box nor the Silver Teapot."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l1",
+      "objectId": "o0",
+      "motiveId": "m2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o2",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o1",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o0",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o3",
+          "motiveId": "m0"
+        }
+      ]
+    },
+    "denouement": "Lady Beatrice stepped forward from the Vicarage Garden holding the Tin of Shortbread, confessing the turnip switch was inspired by a secret recipe. The prize pumpkin was wheeled back out intact—and the painted turnip won crowd favorite!"
+  },
+  {
+    "id": "gm-04",
+    "caseNumber": 28,
+    "title": "The Secret of the Music Box Key",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At the Kensington Terrace salon, the antique Swiss music box fell silent when its golden key disappeared! Four cultured guests lingered near the mantelpiece.",
+    "mischiefClue": "A delicate musical note card was tucked beside the Silk Ribbon—whoever held it took the key!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Chef Barnaby",
+        "icon": "👨‍🍳",
+        "bio": "Passionate pastry master fiercely protective of his clotted cream."
+      },
+      {
+        "id": "s1",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      },
+      {
+        "id": "s2",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s3",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Library",
+        "icon": "📚"
+      },
+      {
+        "id": "l1",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l2",
+        "name": "Rose Garden",
+        "icon": "🌹"
+      },
+      {
+        "id": "l3",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o3",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Afternoon Nap",
+        "icon": "😴"
+      },
+      {
+        "id": "m1",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m2",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m3",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      }
+    ],
+    "clues": [
+      "The guest with the Velvet Bookmark either craved an Afternoon Nap or wanted the Secret Recipe.",
+      "Lord Sterling was in either the Library or the Drawing Room.",
+      "The guest in the Sunroom wanted the Secret Recipe, while Vicar Thornton was in the Library.",
+      "The guest with the Silk Ribbon had neither “Cat’s Mischief” nor “Afternoon Nap” as a motive.",
+      "Chef Barnaby carried neither the Sugar Tongs nor the Velvet Bookmark.",
+      "The Brass Lorgnette and the Silk Ribbon were found in the Sunroom and the Library, in some order, while the Brass Lorgnette and the Velvet Bookmark were found in the Sunroom and the Rose Garden, in some order."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l0",
+      "objectId": "o1",
+      "motiveId": "m3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o2",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l3",
+          "objectId": "o0",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o3",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m3"
+        }
+      ]
+    },
+    "denouement": "Vicar Thornton returned the key from the Library alongside the Silk Ribbon, explaining it was borrowed for a missing letter. Moments later, a gentle waltz chimed across the candlelit room."
+  },
+  {
+    "id": "gm-05",
+    "caseNumber": 29,
+    "title": "The Heirloom Lace Tablecloth",
+    "difficulty": "grand-manor",
+    "settingBlurb": "Just before the garden banquet at Chiltern Manor, the famous Nottingham lace tablecloth vanished from the linen chest! Four guests each have a charming alibi to untangle.",
+    "mischiefClue": "A dainty lace tassel snagged on a chair in the Greenhouse—whoever was there moved the cloth!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s1",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s3",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Orchard",
+        "icon": "🍎"
+      },
+      {
+        "id": "l1",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l2",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l3",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o3",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m1",
+        "name": "Blue Ribbon",
+        "icon": "🏅"
+      },
+      {
+        "id": "m2",
+        "name": "Second Helping",
+        "icon": "🍰"
+      },
+      {
+        "id": "m3",
+        "name": "Novel Research",
+        "icon": "📝"
+      }
+    ],
+    "clues": [
+      "The Tin of Shortbread and the Lace Handkerchief were found in the Orchard and the Tea Terrace, in some order.",
+      "The guest in the Greenhouse sneaked a Second Helping, while Sir Reginald carried the Silk Ribbon.",
+      "Lady Beatrice covered up Cat’s Mischief.",
+      "The guest in the Tea Terrace had neither “Novel Research” nor “Cat’s Mischief” as a motive.",
+      "The Croquet Mallet and the Lace Handkerchief were found in the Greenhouse and the Tea Terrace, in some order.",
+      "Colonel Finch had neither “Novel Research” nor “Blue Ribbon” as a motive."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o2",
+      "motiveId": "m2",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o1",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o2",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o0",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o3",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Colonel Finch unfolded the pristine tablecloth in the Greenhouse next to the Croquet Mallet, admitting the detour was all for a second helping. The banquet began right on schedule under twinkling lanterns."
+  },
+  {
+    "id": "gm-06",
+    "caseNumber": 30,
+    "title": "The Vanished Diary of Lady Margaret",
+    "difficulty": "grand-manor",
+    "settingBlurb": "High atop the cliffs at Whitby House, an 1890s travel diary full of hidden garden maps went missing from the desk! Four inquisitive guests were exploring the house.",
+    "mischiefClue": "A scribbled note on the blotter hints the borrower’s motive was \"Secret Recipe\"—find who shares that motive!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s1",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      },
+      {
+        "id": "s2",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s3",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Conservatory",
+        "icon": "🌿"
+      },
+      {
+        "id": "l1",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      },
+      {
+        "id": "l2",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l3",
+        "name": "Pantry",
+        "icon": "🍯"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o1",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o2",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      },
+      {
+        "id": "o3",
+        "name": "Pocket Watch",
+        "icon": "⌚"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Afternoon Nap",
+        "icon": "😴"
+      },
+      {
+        "id": "m1",
+        "name": "Novel Research",
+        "icon": "📝"
+      },
+      {
+        "id": "m2",
+        "name": "Family Heirloom",
+        "icon": "💎"
+      },
+      {
+        "id": "m3",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      }
+    ],
+    "clues": [
+      "The Fountain Pen and the Brass Key were found in the Pantry and the Greenhouse, in some order.",
+      "Vicar Thornton and Miss Rosalind had the motives “Family Heirloom” and “Afternoon Nap”, in some order.",
+      "The guest in the Drawing Room sought a Family Heirloom.",
+      "Miss Rosalind carried neither the Pocket Watch nor the Brass Key.",
+      "Duchess Clara visited neither the Conservatory nor the Greenhouse.",
+      "The guest with the Honey Jar wanted the Secret Recipe."
+    ],
+    "solution": {
+      "culpritId": "s0",
+      "locationId": "l0",
+      "objectId": "o0",
+      "motiveId": "m3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o0",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o3",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l3",
+          "objectId": "o1",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l2",
+          "objectId": "o2",
+          "motiveId": "m0"
+        }
+      ]
+    },
+    "denouement": "Aunt Evelyn returned the diary from the Conservatory beside the Honey Jar, thrilled to share how a secret recipe led them to a forgotten rose arbor on the map. Everyone headed out with teacups to see it."
+  },
+  {
+    "id": "gm-07",
+    "caseNumber": 31,
+    "title": "The Great Scone-Off Sabotage",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At the Sussex Downs Pavilion, someone swapped the baking powder for powdered sugar in the finalist’s mixing bowl! Four enthusiastic guests wandered past the ovens.",
+    "mischiefClue": "A dusting of baking powder coated the Catnip Mouse—whoever carried it made the playful switch!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s1",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s2",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      },
+      {
+        "id": "s3",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Vicarage Garden",
+        "icon": "🌼"
+      },
+      {
+        "id": "l1",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l2",
+        "name": "Clocktower",
+        "icon": "🕰️"
+      },
+      {
+        "id": "l3",
+        "name": "Orangery",
+        "icon": "🍊"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Pocket Watch",
+        "icon": "⌚"
+      },
+      {
+        "id": "o1",
+        "name": "Tin of Shortbread",
+        "icon": "🍪"
+      },
+      {
+        "id": "o2",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      },
+      {
+        "id": "o3",
+        "name": "Catnip Mouse",
+        "icon": "🐭"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      },
+      {
+        "id": "m1",
+        "name": "Novel Research",
+        "icon": "📝"
+      },
+      {
+        "id": "m2",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m3",
+        "name": "Surprise Birthday",
+        "icon": "🎂"
+      }
+    ],
+    "clues": [
+      "Lord Sterling had neither “Secret Recipe” nor “Surprise Birthday” as a motive.",
+      "The Pocket Watch and the Catnip Mouse were found in the Vicarage Garden and the Orangery, in some order.",
+      "The guest in the Bookshop had neither “Surprise Birthday” nor “Novel Research” as a motive.",
+      "The Tin of Shortbread and the Catnip Mouse were found in the Bookshop and the Vicarage Garden, in some order.",
+      "The guest in the Orangery searched for a Missing Letter, while Lady Beatrice was in the Clocktower.",
+      "Clara Vance was doing Novel Research."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o3",
+      "motiveId": "m1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o1",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l2",
+          "objectId": "o2",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o3",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o0",
+          "motiveId": "m0"
+        }
+      ]
+    },
+    "denouement": "Clara Vance owned up in the Vicarage Garden while clutching the Catnip Mouse, admitting novel research got the better of them. Luckily the flat scones tasted like caramelized shortbread and became an instant hit!"
+  },
+  {
+    "id": "gm-08",
+    "caseNumber": 32,
+    "title": "The Missing Emerald Hatpin",
+    "difficulty": "grand-manor",
+    "settingBlurb": "Aboard the Cornwall Riviera Train, a sparkling emerald hatpin vanished right as the train glided through a sunny tunnel! Four passengers shared the plush carriage.",
+    "mischiefClue": "A tiny green sparkle caught the sunlight in the Luggage Van—whoever was there scooped it up!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Inspector Pippin",
+        "icon": "🔍",
+        "bio": "Off-duty detective who simply cannot stop investigating even on holiday."
+      },
+      {
+        "id": "s1",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      },
+      {
+        "id": "s2",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s3",
+        "name": "Colonel Finch",
+        "icon": "🎖️",
+        "bio": "Boisterous collector of vintage clocks who insists on strict punctuality."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Observation Deck",
+        "icon": "🚂"
+      },
+      {
+        "id": "l1",
+        "name": "Dining Car",
+        "icon": "🍽️"
+      },
+      {
+        "id": "l2",
+        "name": "Luggage Van",
+        "icon": "🧳"
+      },
+      {
+        "id": "l3",
+        "name": "Parlour Coach",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      },
+      {
+        "id": "o1",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      },
+      {
+        "id": "o2",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o3",
+        "name": "Telescope",
+        "icon": "🔭"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Novel Research",
+        "icon": "📝"
+      },
+      {
+        "id": "m1",
+        "name": "Blue Ribbon",
+        "icon": "🏅"
+      },
+      {
+        "id": "m2",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      },
+      {
+        "id": "m3",
+        "name": "Afternoon Nap",
+        "icon": "😴"
+      }
+    ],
+    "clues": [
+      "The guest in the Parlour Coach had neither “Missing Letter” nor “Afternoon Nap” as a motive.",
+      "The Pearl Hatpin and the Telescope were found in the Parlour Coach and the Luggage Van, in some order.",
+      "Aunt Evelyn either craved an Afternoon Nap or was doing Novel Research.",
+      "Inspector Pippin carried neither the Fountain Pen nor the Pearl Hatpin.",
+      "The Fountain Pen and the Pearl Hatpin were found in the Dining Car and the Luggage Van, in some order.",
+      "The guest in the Luggage Van hoped to win the Blue Ribbon, while Lord Sterling was doing Novel Research."
+    ],
+    "solution": {
+      "culpritId": "s3",
+      "locationId": "l2",
+      "objectId": "o0",
+      "motiveId": "m1",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l0",
+          "objectId": "o2",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l3",
+          "objectId": "o3",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l1",
+          "objectId": "o1",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l2",
+          "objectId": "o0",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Colonel Finch presented the hatpin safely from the Luggage Van next to the Pearl Hatpin, revealing it was kept safe because of winning the blue ribbon. The afternoon cream tea continued with sea views and warm applause."
+  },
+  {
+    "id": "gm-09",
+    "caseNumber": 33,
+    "title": "The Botanical Seed Vault Caper",
+    "difficulty": "grand-manor",
+    "settingBlurb": "In the glass-domed Winter Garden, a packet of rare blue-lavender seeds went missing before the spring planting! Four clever guests had reasons to admire the shelves.",
+    "mischiefClue": "The head gardener overheard the culprit mention \"Family Heirloom\"—match that motive to unmask them!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Miss Penelope",
+        "icon": "🎨",
+        "bio": "A watercolor painter who notices every shadow and smudge in the room."
+      },
+      {
+        "id": "s1",
+        "name": "Mr. Crumpet",
+        "icon": "🐈",
+        "bio": "The manor’s pampered ginger tabby, treated like royalty by the staff."
+      },
+      {
+        "id": "s2",
+        "name": "Mrs. Marigold",
+        "icon": "🧶",
+        "bio": "Beloved village knitter who somehow hears every whisper in the parish."
+      },
+      {
+        "id": "s3",
+        "name": "Clara Vance",
+        "icon": "🎻",
+        "bio": "Concert violinist traveling with a velvet case and a mischievous smile."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Sunroom",
+        "icon": "☀️"
+      },
+      {
+        "id": "l1",
+        "name": "Pantry",
+        "icon": "🍯"
+      },
+      {
+        "id": "l2",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l3",
+        "name": "Drawing Room",
+        "icon": "🛋️"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o1",
+        "name": "Pearl Hatpin",
+        "icon": "📍"
+      },
+      {
+        "id": "o2",
+        "name": "Velvet Bookmark",
+        "icon": "🔖"
+      },
+      {
+        "id": "o3",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Family Heirloom",
+        "icon": "💎"
+      },
+      {
+        "id": "m1",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      },
+      {
+        "id": "m2",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m3",
+        "name": "Blue Ribbon",
+        "icon": "🏅"
+      }
+    ],
+    "clues": [
+      "The guest with the Sugar Tongs sought a Family Heirloom.",
+      "Miss Penelope visited neither the Sunroom nor the Pantry.",
+      "Clara Vance carried neither the Pearl Hatpin nor the Sugar Tongs.",
+      "Miss Penelope and Mr. Crumpet had the motives “Secret Recipe” and “Missing Letter”, in some order.",
+      "The Velvet Bookmark and the Pearl Hatpin were found in the Drawing Room and the Pantry, in some order.",
+      "The guest in the Sunroom searched for a Missing Letter."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l2",
+      "objectId": "o0",
+      "motiveId": "m0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l3",
+          "objectId": "o1",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o3",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o0",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l1",
+          "objectId": "o2",
+          "motiveId": "m3"
+        }
+      ]
+    },
+    "denouement": "Mrs. Marigold returned the seed packet in the Greenhouse alongside the Sugar Tongs, explaining how a family heirloom sparked their botanical curiosity. Everyone received a tiny packet of lavender to grow at home."
+  },
+  {
+    "id": "gm-10",
+    "caseNumber": 34,
+    "title": "The Switched Violin Bow",
+    "difficulty": "grand-manor",
+    "settingBlurb": "Minutes before the Stratford chamber recital, the soloist’s Pernambuco violin bow was swapped for a conductor’s baton! Four music lovers mingled backstage.",
+    "mischiefClue": "A smudge of violin rosin dusted the Sugar Tongs—whoever carried it made the swap!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Miss Rosalind",
+        "icon": "✍️",
+        "bio": "Mystery novelist forever jotting down overheard dialogue in her notebook."
+      },
+      {
+        "id": "s1",
+        "name": "Aunt Evelyn",
+        "icon": "💐",
+        "bio": "Prize-winning rose gardener with a dry wit and impeccable manners."
+      },
+      {
+        "id": "s2",
+        "name": "Sir Reginald",
+        "icon": "🦉",
+        "bio": "Birdwatching aristocrat who carries binoculars to every garden party."
+      },
+      {
+        "id": "s3",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      },
+      {
+        "id": "l1",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l2",
+        "name": "Clocktower",
+        "icon": "🕰️"
+      },
+      {
+        "id": "l3",
+        "name": "Boathouse",
+        "icon": "🚣"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o1",
+        "name": "Sugar Tongs",
+        "icon": "🥄"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Key",
+        "icon": "🗝️"
+      },
+      {
+        "id": "o3",
+        "name": "Silver Teapot",
+        "icon": "🫖"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Friendly Wager",
+        "icon": "🎲"
+      },
+      {
+        "id": "m1",
+        "name": "Second Helping",
+        "icon": "🍰"
+      },
+      {
+        "id": "m2",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m3",
+        "name": "Blue Ribbon",
+        "icon": "🏅"
+      }
+    ],
+    "clues": [
+      "Miss Rosalind either made a Friendly Wager or hoped to win the Blue Ribbon.",
+      "The guest in the Croquet Lawn had neither “Friendly Wager” nor “Secret Recipe” as a motive.",
+      "The guest in the Boathouse sneaked a Second Helping, while Aunt Evelyn hoped to win the Blue Ribbon.",
+      "The Croquet Mallet and the Sugar Tongs were found in the Croquet Lawn and the Clocktower, in some order.",
+      "The Croquet Mallet and the Brass Key were found in the Clocktower and the Boathouse, in some order.",
+      "Sir Reginald carried neither the Silver Teapot nor the Brass Key."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l0",
+      "objectId": "o1",
+      "motiveId": "m3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l1",
+          "objectId": "o3",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l2",
+          "objectId": "o0",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o2",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Aunt Evelyn brought the bow straight back from the Croquet Lawn with the Sugar Tongs, laughing that winning the blue ribbon inspired the musical jest. The recital opened to a standing ovation and warm encores."
+  },
+  {
+    "id": "gm-11",
+    "caseNumber": 35,
+    "title": "The Riddle of the Golden Tea Caddy",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At the Chatsworth Tea Pavilion, the ornate golden tea caddy was locked and its combination note hidden! Four sharp-witted guests gathered around the pavilion tables.",
+    "mischiefClue": "A scrap of gold foil rested on the floor of the Boathouse—whoever was there hid the note!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Duchess Clara",
+        "icon": "👑",
+        "bio": "Hostess extraordinaire whose prized Persian cat often leads her astray."
+      },
+      {
+        "id": "s1",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s2",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      },
+      {
+        "id": "s3",
+        "name": "Vicar Thornton",
+        "icon": "📖",
+        "bio": "Village chess champion with an unstoppable sweet tooth for scones."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Bookshop",
+        "icon": "📖"
+      },
+      {
+        "id": "l1",
+        "name": "Boathouse",
+        "icon": "🚣"
+      },
+      {
+        "id": "l2",
+        "name": "Tea Pavilion",
+        "icon": "⛺"
+      },
+      {
+        "id": "l3",
+        "name": "Croquet Lawn",
+        "icon": "🏏"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Music Box",
+        "icon": "🎵"
+      },
+      {
+        "id": "o1",
+        "name": "Croquet Mallet",
+        "icon": "🏑"
+      },
+      {
+        "id": "o2",
+        "name": "Lace Handkerchief",
+        "icon": "🤍"
+      },
+      {
+        "id": "o3",
+        "name": "Fountain Pen",
+        "icon": "✒️"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Blue Ribbon",
+        "icon": "🏅"
+      },
+      {
+        "id": "m1",
+        "name": "Surprise Birthday",
+        "icon": "🎂"
+      },
+      {
+        "id": "m2",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m3",
+        "name": "Friendly Wager",
+        "icon": "🎲"
+      }
+    ],
+    "clues": [
+      "The guest with the Fountain Pen either hoped to win the Blue Ribbon or made a Friendly Wager.",
+      "The guest in the Bookshop had neither “Friendly Wager” nor “Secret Recipe” as a motive.",
+      "The Lace Handkerchief and the Music Box were found in the Boathouse and the Croquet Lawn, in some order.",
+      "Professor Aldridge visited neither the Tea Pavilion nor the Croquet Lawn.",
+      "Vicar Thornton carried either the Croquet Mallet or the Lace Handkerchief.",
+      "The guest in the Boathouse hoped to win the Blue Ribbon, while Dr. Pemberton carried the Croquet Mallet."
+    ],
+    "solution": {
+      "culpritId": "s1",
+      "locationId": "l1",
+      "objectId": "o0",
+      "motiveId": "m0",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o3",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o0",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m1"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o2",
+          "motiveId": "m2"
+        }
+      ]
+    },
+    "denouement": "Professor Aldridge unlocked the caddy from the Boathouse beside the Music Box, delighted that winning the blue ribbon gave everyone such a cozy puzzle to solve. Fragrant Assam tea steamed in every cup."
+  },
+  {
+    "id": "gm-12",
+    "caseNumber": 36,
+    "title": "The Midnight Marmalade Heist",
+    "difficulty": "grand-manor",
+    "settingBlurb": "At Bellweather Grand Hotel, the prized cellar jar of vintage Seville marmalade disappeared right before the breakfast gong! Four guests checked in for the weekend retreat.",
+    "mischiefClue": "A polite thank-you note left in the cellar cited \"Second Helping\"—pinpoint who had that motive!",
+    "suspects": [
+      {
+        "id": "s0",
+        "name": "Professor Aldridge",
+        "icon": "🧐",
+        "bio": "A genial retired historian who pockets interesting curios absentmindedly."
+      },
+      {
+        "id": "s1",
+        "name": "Lord Sterling",
+        "icon": "🎩",
+        "bio": "Charming railway enthusiast who knows every train timetable by heart."
+      },
+      {
+        "id": "s2",
+        "name": "Lady Beatrice",
+        "icon": "👒",
+        "bio": "A sharp-eyed botanist who never attends tea without her floral sunhat."
+      },
+      {
+        "id": "s3",
+        "name": "Dr. Pemberton",
+        "icon": "🩺",
+        "bio": "Country physician who swears by chamomile tea and cryptic crosswords."
+      }
+    ],
+    "locations": [
+      {
+        "id": "l0",
+        "name": "Gallery",
+        "icon": "🖼️"
+      },
+      {
+        "id": "l1",
+        "name": "Greenhouse",
+        "icon": "🪴"
+      },
+      {
+        "id": "l2",
+        "name": "Tea Terrace",
+        "icon": "🏡"
+      },
+      {
+        "id": "l3",
+        "name": "Orchard",
+        "icon": "🍎"
+      }
+    ],
+    "objects": [
+      {
+        "id": "o0",
+        "name": "Honey Jar",
+        "icon": "🍯"
+      },
+      {
+        "id": "o1",
+        "name": "Silk Ribbon",
+        "icon": "🎀"
+      },
+      {
+        "id": "o2",
+        "name": "Brass Lorgnette",
+        "icon": "👓"
+      },
+      {
+        "id": "o3",
+        "name": "Porcelain Teacup",
+        "icon": "☕"
+      }
+    ],
+    "motives": [
+      {
+        "id": "m0",
+        "name": "Cat’s Mischief",
+        "icon": "🐾"
+      },
+      {
+        "id": "m1",
+        "name": "Secret Recipe",
+        "icon": "📜"
+      },
+      {
+        "id": "m2",
+        "name": "Missing Letter",
+        "icon": "✉️"
+      },
+      {
+        "id": "m3",
+        "name": "Second Helping",
+        "icon": "🍰"
+      }
+    ],
+    "clues": [
+      "The Silk Ribbon and the Porcelain Teacup were found in the Greenhouse and the Gallery, in some order, while the Honey Jar and the Silk Ribbon were found in the Gallery and the Orchard, in some order.",
+      "Lord Sterling either covered up Cat’s Mischief or wanted the Secret Recipe.",
+      "Dr. Pemberton had neither “Cat’s Mischief” nor “Second Helping” as a motive.",
+      "The guest with the Silk Ribbon either sneaked a Second Helping or searched for a Missing Letter.",
+      "The guest in the Orchard had neither “Cat’s Mischief” nor “Second Helping” as a motive.",
+      "The guest in the Tea Terrace searched for a Missing Letter, while Professor Aldridge searched for a Missing Letter."
+    ],
+    "solution": {
+      "culpritId": "s2",
+      "locationId": "l0",
+      "objectId": "o1",
+      "motiveId": "m3",
+      "assignments": [
+        {
+          "suspectId": "s0",
+          "locationId": "l2",
+          "objectId": "o2",
+          "motiveId": "m2"
+        },
+        {
+          "suspectId": "s1",
+          "locationId": "l1",
+          "objectId": "o3",
+          "motiveId": "m0"
+        },
+        {
+          "suspectId": "s2",
+          "locationId": "l0",
+          "objectId": "o1",
+          "motiveId": "m3"
+        },
+        {
+          "suspectId": "s3",
+          "locationId": "l3",
+          "objectId": "o0",
+          "motiveId": "m1"
+        }
+      ]
+    },
+    "denouement": "Lady Beatrice cheerfully returned the jar from the Gallery beside the Silk Ribbon, revealing that a second helping was behind the sweet caper. Warm crumpets and marmalade were shared by all to celebrate!"
+  }
+]

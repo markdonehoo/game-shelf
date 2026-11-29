@@ -1,7 +1,7 @@
 import type { ComponentType } from 'react';
 
 export type GameStatus = 'playable' | 'coming-soon';
-export type GameAccent = 'amber' | 'teal' | 'navy';
+export type GameAccent = 'amber' | 'teal' | 'navy' | 'plum' | 'terracotta';
 
 export interface GameViewProps {
   onBackToShelf: () => void;

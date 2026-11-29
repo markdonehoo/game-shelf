@@ -2,6 +2,8 @@ import type { GameDefinition } from '../types/game';
 import { wordHiveGame } from './word-hive';
 import { wavelengthGame } from './wavelength';
 import { chronoLineGame } from './chrono-line';
+import { teaTimeWhodunitGame } from './tea-time-whodunit';
+import { cryptogramPostcardsGame } from './cryptogram-postcards';
 
 /**
  * Central Game Registry for Game Shelf.
@@ -12,6 +14,8 @@ export const GAME_REGISTRY: readonly GameDefinition[] = [
   wordHiveGame,
   wavelengthGame,
   chronoLineGame,
+  teaTimeWhodunitGame,
+  cryptogramPostcardsGame,
 ];
 
 export function getGameById(id: string): GameDefinition | undefined {
