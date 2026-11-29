@@ -52,7 +52,7 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
       onSelectGame(game.id);
     } else {
       setComingSoonNotice(
-        `${game.title} is currently being crafted for a future shelf update. Enjoy Word Hive in the meantime!`
+        `${game.title} is currently being crafted for a future shelf update. Enjoy the playable boxes on The Shelf in the meantime!`
       );
     }
   };
@@ -169,7 +169,15 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
 
                 {/* Live progress / streak summary for playable games */}
                 {liveMeta && (
-                  <div className="mb-4 rounded-2xl border border-amber-honey/25 bg-amber-soft/65 px-4 py-2.5 text-sm">
+                  <div
+                    className={`mb-4 rounded-2xl border px-4 py-2.5 text-sm ${
+                      game.accent === 'teal'
+                        ? 'border-teal-deep/20 bg-teal-soft/65'
+                        : game.accent === 'navy'
+                          ? 'border-navy-deep/20 bg-navy-soft/65'
+                          : 'border-amber-honey/25 bg-amber-soft/65'
+                    }`}
+                  >
                     <div className="font-semibold text-ink">{liveMeta.primary}</div>
                     {liveMeta.secondary && (
                       <div className="mt-0.5 text-xs font-medium text-ink-muted">

@@ -1,10 +1,16 @@
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-export default defineConfig({
-  build: {
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, '.', 'VITE_');
+  const rawBase = env.VITE_BASE_PATH || '/';
+  const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+  return {
+    base,
+    build: {
     rollupOptions: {
       output: {
         manualChunks(id) {
@@ -33,6 +39,7 @@ export default defineConfig({
         'icons/apple-touch-icon.png',
       ],
       manifest: {
+        id: base,
         name: 'Game Shelf',
         short_name: 'Game Shelf',
         description:
@@ -41,8 +48,8 @@ export default defineConfig({
         background_color: '#F7F3EB',
         display: 'standalone',
         orientation: 'any',
-        start_url: '/',
-        scope: '/',
+        start_url: base,
+        scope: base,
         categories: ['games', 'entertainment', 'puzzle'],
         icons: [
           {
@@ -78,4 +85,5 @@ export default defineConfig({
       },
     }),
   ],
+  };
 });
