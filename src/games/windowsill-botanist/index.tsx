@@ -8,10 +8,10 @@ export const windowsillBotanistGame: GameDefinition = {
   title: 'Windowsill Botanist',
   subtitle: 'Zero-Guilt Sunny Plant Sanctuary',
   description:
-    'Tend 4 terracotta pots across 12 botanical species—from English Lavender and Teacup Roses to rare variegated Monstera—under toggleable window skies, and press blooms into your Sketchbook.',
+    'Discover ideal soil, mist, and sky recipes across 12 botanical species, arrange adjacent blooms for honeybee hybrid seeds, and press 3-star specimens into your Field Guide.',
   status: 'playable',
   accent: 'sage',
-  tags: ['12 Plant Species', 'Rare Color Morphs', 'Zero Wilting'],
+  tags: ['Botanical Recipes', 'Honeybee Hybrids', 'Zero Wilting'],
   Artwork: WindowsillBotanistArtwork,
   Component: WindowsillBotanistGame,
   getCardMeta: getBotanistCardMeta,

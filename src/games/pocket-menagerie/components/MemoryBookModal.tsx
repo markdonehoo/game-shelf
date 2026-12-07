@@ -1,6 +1,8 @@
 import { BookHeart, Sparkles, X } from 'lucide-react';
 import {
+  KEEPSAKE_META,
   PATTERN_META,
+  RIBBON_META,
   SPECIES_META,
   STAGE_LABEL,
   TRICK_META,
@@ -26,7 +28,6 @@ export function MemoryBookModal({ memories, onClose }: MemoryBookModalProps) {
         className="animate-fade-up flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-3xl border border-oak bg-card shadow-xl"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Header */}
         <div className="flex items-center justify-between border-b border-oak bg-amber-soft/55 px-6 py-4">
           <div className="flex items-center gap-3">
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-meadow text-white shadow-xs">
@@ -37,7 +38,8 @@ export function MemoryBookModal({ memories, onClose }: MemoryBookModalProps) {
                 Meadow Memory Book
               </h2>
               <p className="text-sm text-ink-muted">
-                Every friend set free to roam the wild sunlit meadow lives here forever.
+                Every friend set free to roam the wild sunlit meadow lives here
+                forever—keepsakes, ribbons, and all.
               </p>
             </div>
           </div>
@@ -60,9 +62,9 @@ export function MemoryBookModal({ memories, onClose }: MemoryBookModalProps) {
                 No meadow postcards yet
               </h3>
               <p className="mx-auto mt-1.5 max-w-md text-sm text-ink-muted">
-                When your 3-pet sanctuary is full and you adopt a new egg, you can
-                gently set a grown friend free to the meadow—their portrait, coat
-                colors, and tricks will be treasured right here.
+                When your 3-pet sanctuary is full and you adopt a new egg, you
+                can gently set a grown friend free to the meadow—their keepsake,
+                ribbons, and tricks will be treasured right here.
               </p>
             </div>
           ) : (
@@ -78,6 +80,7 @@ export function MemoryBookModal({ memories, onClose }: MemoryBookModalProps) {
                       stage={pet.stage}
                       palette={pet.palette}
                       pattern={pet.pattern}
+                      keepsake={pet.keepsake}
                       mood="happy"
                       animated={false}
                       className="h-24 w-24 shrink-0"
@@ -93,26 +96,32 @@ export function MemoryBookModal({ memories, onClose }: MemoryBookModalProps) {
                       </span>
                     </div>
                     <p className="text-xs font-semibold text-ink-muted">
-                      {SPECIES_META[pet.species].name} · {pet.palette.name}
+                      {SPECIES_META[pet.species].name} ·{' '}
+                      {PATTERN_META[pet.pattern].label}
                     </p>
-                    <p className="text-[11px] text-ink-soft">
-                      {PATTERN_META[pet.pattern].label} · Bond {pet.bond}
-                    </p>
-                    <div className="mt-2 flex flex-wrap gap-1">
-                      {pet.tricks.length > 0 ? (
-                        pet.tricks.map((t) => (
-                          <span
-                            key={t}
-                            className="rounded-full border border-oak bg-card px-2 py-0.5 text-[10px] font-bold text-ink-muted"
-                          >
-                            {TRICK_META[t].label}
-                          </span>
-                        ))
-                      ) : (
-                        <span className="text-[11px] italic text-ink-soft">
-                          Loved lounging in the sun
+                    {pet.keepsake && (
+                      <p className="text-[11px] font-bold text-amber-honey">
+                        Keepsake: {KEEPSAKE_META[pet.keepsake].label}
+                      </p>
+                    )}
+                    <div className="mt-1.5 flex flex-wrap gap-1">
+                      {pet.ribbons?.map((r) => (
+                        <span
+                          key={r}
+                          title={RIBBON_META[r].label}
+                          className="rounded-full bg-amber-soft px-1.5 py-0.5 text-[10px] font-bold text-ink"
+                        >
+                          {RIBBON_META[r].emoji}
                         </span>
-                      )}
+                      ))}
+                      {pet.tricks.map((t) => (
+                        <span
+                          key={t}
+                          className="rounded-full border border-oak bg-card px-2 py-0.5 text-[10px] font-bold text-ink-muted"
+                        >
+                          {TRICK_META[t].label}
+                        </span>
+                      ))}
                     </div>
                   </div>
                 </article>

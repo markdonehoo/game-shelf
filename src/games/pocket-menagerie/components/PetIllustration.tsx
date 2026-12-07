@@ -1,5 +1,6 @@
 import { useId } from 'react';
 import type {
+  AdultKeepsake,
   CoatPattern,
   GrowthStage,
   HybridSpecies,
@@ -18,6 +19,7 @@ interface PetIllustrationProps {
   stage: GrowthStage;
   palette: PetPalette;
   pattern: CoatPattern;
+  keepsake?: AdultKeepsake;
   eggTaps?: number;
   mood?: PetMoodVisual;
   animated?: boolean;
@@ -162,6 +164,7 @@ export function PetIllustration({
   stage,
   palette,
   pattern,
+  keepsake,
   eggTaps = 0,
   mood = 'idle',
   animated = true,
@@ -1001,6 +1004,77 @@ export function PetIllustration({
                 strokeLinecap="round"
                 fill="none"
               />
+            </g>
+          )}
+
+          {/* ===== CARE-SHAPED ADULT KEEPSAKE ACCESSORY ===== */}
+          {isAdult && keepsake === 'kerchief' && (
+            <path
+              d="M80 113 Q108 124 136 113 L114 134 Q108 138 102 134 Z"
+              fill="#C85046"
+              stroke={STROKE}
+              strokeWidth="2.2"
+              strokeLinejoin="round"
+            />
+          )}
+          {isAdult && keepsake === 'satchel' && (
+            <g>
+              <line
+                x1="80"
+                y1="112"
+                x2="132"
+                y2="156"
+                stroke="#8C5A32"
+                strokeWidth="5"
+                strokeLinecap="round"
+              />
+              <rect
+                x="122"
+                y="144"
+                width="18"
+                height="15"
+                rx="4"
+                fill="#A86B3E"
+                stroke={STROKE}
+                strokeWidth="2"
+              />
+              <circle cx="131" cy="151" r="2.2" fill="#F4BE52" />
+            </g>
+          )}
+          {isAdult && keepsake === 'medallion' && (
+            <g>
+              <path
+                d="M84 114 Q108 124 132 114"
+                stroke="#3E4A7B"
+                strokeWidth="4.5"
+                strokeLinecap="round"
+                fill="none"
+              />
+              <circle
+                cx="108"
+                cy="126"
+                r="7.5"
+                fill="#F4BE52"
+                stroke={STROKE}
+                strokeWidth="1.8"
+              />
+            </g>
+          )}
+          {isAdult && keepsake === 'flower-crown' && (
+            <g transform="translate(108, 49)">
+              {[-14, 0, 14].map((fx, fi) => (
+                <g key={fx} transform={`translate(${fx}, ${fi === 1 ? -3 : 0})`}>
+                  <circle
+                    cx="0"
+                    cy="0"
+                    r="5.5"
+                    fill={fi === 1 ? '#F6DCE1' : '#FFFDF8'}
+                    stroke={STROKE}
+                    strokeWidth="1.3"
+                  />
+                  <circle cx="0" cy="0" r="2.3" fill="#F4BE52" />
+                </g>
+              ))}
             </g>
           )}
         </g>

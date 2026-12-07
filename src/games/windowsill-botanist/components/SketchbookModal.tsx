@@ -1,14 +1,25 @@
-import { BookOpen, Lock, Sparkles, X } from 'lucide-react';
+import { Award, BookOpen, Lock, Sparkles, Star, X } from 'lucide-react';
 import { ALL_SPECIES, getSpeciesById } from '../engine';
-import type { PressedSpecimen } from '../types';
+import {
+  BACKDROP_META,
+  MOISTURE_LABELS,
+  type DiscoveredRecipe,
+  type PlantSpeciesId,
+  type PressedSpecimen,
+} from '../types';
 import { PlantSvg } from './PlantSvg';
 
 interface SketchbookModalProps {
   sketchbook: PressedSpecimen[];
+  discoveredRecipes: Partial<Record<PlantSpeciesId, DiscoveredRecipe>>;
   onClose: () => void;
 }
 
-export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
+export function SketchbookModal({
+  sketchbook,
+  discoveredRecipes,
+  onClose,
+}: SketchbookModalProps) {
   const uniqueSpecies = new Set(sketchbook.map((s) => s.speciesId));
   const rareCount = sketchbook.filter((s) => s.variant.isRare).length;
 
@@ -17,7 +28,7 @@ export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
       className="fixed inset-0 z-50 flex items-center justify-center bg-ink/40 p-4 backdrop-blur-xs"
       role="dialog"
       aria-modal="true"
-      aria-label="Botanical Sketchbook"
+      aria-label="Botanical Sketchbook and Field Guide"
       onClick={onClose}
     >
       <div
@@ -31,13 +42,12 @@ export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
             </span>
             <div>
               <h2 className="font-serif text-2xl font-bold text-ink">
-                Botanical Sketchbook
+                Botanical Sketchbook &amp; Field Guide
               </h2>
               <p className="text-sm text-ink-muted">
-                {uniqueSpecies.size}/{ALL_SPECIES.length} species discovered ·{' '}
-                {sketchbook.length} pressed{' '}
-                {sketchbook.length === 1 ? 'specimen' : 'specimens'}
-                {rareCount > 0 ? ` · ${rareCount} rare morphs` : ''}
+                {uniqueSpecies.size}/{ALL_SPECIES.length} species pressed ·{' '}
+                {rareCount} rare morphs · Discover ideal care recipes for Gold
+                Seals!
               </p>
             </div>
           </div>
@@ -53,39 +63,82 @@ export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
         </div>
 
         <div className="cozy-scroll flex-1 space-y-6 overflow-y-auto px-6 py-5">
-          {/* Species Checklist */}
+          {/* Botanical Recipe Field Guide */}
           <section>
             <h3 className="mb-3 text-xs font-extrabold uppercase tracking-wider text-ink-soft">
-              12 Botanical Species Checklist
+              12 Species Field Guide &amp; Discovered Care Recipes
             </h3>
-            <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
               {ALL_SPECIES.map((sp) => {
                 const specimen = sketchbook.find((s) => s.speciesId === sp.id);
+                const rec = discoveredRecipes[sp.id] ?? {};
+                const goldSeal = Boolean(
+                  rec.moisture && rec.backdrop && rec.care
+                );
+
                 return (
                   <div
                     key={sp.id}
-                    className={`flex flex-col items-center rounded-2xl border p-2.5 text-center ${
-                      specimen
-                        ? 'border-sage/35 bg-sage-soft/45'
-                        : 'border-dashed border-oak-strong bg-linen/50'
+                    className={`flex flex-col justify-between rounded-2xl border p-3 ${
+                      goldSeal
+                        ? 'border-amber-honey/55 bg-amber-soft/35'
+                        : specimen
+                          ? 'border-sage/35 bg-sage-soft/35'
+                          : 'border-dashed border-oak-strong bg-linen/50'
                     }`}
                   >
-                    {specimen ? (
-                      <PlantSvg
-                        speciesId={sp.id}
-                        stage="bloom"
-                        variant={specimen.variant}
-                        showPot={false}
-                        animated={false}
-                        className="h-14 w-14"
-                      />
-                    ) : (
-                      <div className="flex h-14 w-14 items-center justify-center text-ink-soft/50">
-                        <Lock className="h-4 w-4" />
+                    <div className="flex items-center gap-2.5">
+                      {specimen ? (
+                        <PlantSvg
+                          speciesId={sp.id}
+                          stage="bloom"
+                          variant={specimen.variant}
+                          showPot={false}
+                          animated={false}
+                          className="h-12 w-12 shrink-0"
+                        />
+                      ) : (
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-card/70 text-ink-soft/50">
+                          <Lock className="h-4 w-4" />
+                        </div>
+                      )}
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-1">
+                          <span className="truncate font-serif text-sm font-bold text-ink">
+                            {sp.name}
+                          </span>
+                          {goldSeal && (
+                            <Award
+                              className="h-4 w-4 shrink-0 text-amber-honey"
+                              aria-label="Gold Botanical Seal"
+                            />
+                          )}
+                        </div>
+                        <div className="text-[10px] italic text-ink-soft">
+                          {sp.latinName}
+                        </div>
                       </div>
-                    )}
-                    <div className="mt-1 text-xs font-bold text-ink">
-                      {sp.name}
+                    </div>
+
+                    {/* Discovered Recipe Clues */}
+                    <div className="mt-2.5 flex flex-wrap gap-1 border-t border-oak/60 pt-2 text-[10px] font-bold">
+                      <span className="rounded-full bg-card px-2 py-0.5 text-ink-muted">
+                        {rec.moisture
+                          ? MOISTURE_LABELS[sp.idealMoisture]
+                          : 'Soil: ?'}
+                      </span>
+                      <span className="rounded-full bg-card px-2 py-0.5 text-ink-muted">
+                        {rec.backdrop
+                          ? BACKDROP_META[sp.idealBackdrops[0]].shortLabel
+                          : 'Sky: ?'}
+                      </span>
+                      <span className="rounded-full bg-card px-2 py-0.5 text-ink-muted">
+                        {rec.care
+                          ? sp.lovesMist
+                            ? 'Loves Mist'
+                            : 'No Mist + Music'
+                          : 'Care: ?'}
+                      </span>
                     </div>
                   </div>
                 );
@@ -104,20 +157,15 @@ export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
                   Your Herbarium Pages Are Ready
                 </p>
                 <p className="mx-auto mt-1 max-w-md text-xs text-ink-muted">
-                  Grow any plant on your sunny sill to Full Bloom, then tap
-                  “Press &amp; Save to Sketchbook” to archive its color variant
-                  and botanical notes here forever.
+                  Match a plant&apos;s favorite soil, window sky, and misting
+                  each Sun Cycle to earn 3-Star Prize Blooms, then press them
+                  here!
                 </p>
               </div>
             ) : (
               <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                 {sketchbook.map((spec) => {
                   const sp = getSpeciesById(spec.speciesId);
-                  const dateLabel = new Date(spec.pressedAt).toLocaleDateString(
-                    undefined,
-                    { month: 'short', day: 'numeric', year: 'numeric' }
-                  );
-
                   return (
                     <article
                       key={spec.id}
@@ -141,18 +189,28 @@ export function SketchbookModal({ sketchbook, onClose }: SketchbookModalProps) {
                           {spec.variant.isRare && (
                             <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-soft px-2 py-0.5 text-[10px] font-extrabold text-amber-honey">
                               <Sparkles className="h-2.5 w-2.5" />
-                              Rare
+                              Rare Morph
                             </span>
                           )}
                         </div>
-                        <p className="text-[11px] italic text-ink-soft">
-                          {sp.latinName}
-                        </p>
+                        <div className="mt-0.5 flex items-center gap-0.5">
+                          {Array.from({ length: 3 }, (_, i) => (
+                            <Star
+                              key={i}
+                              className={`h-3.5 w-3.5 ${
+                                i < spec.stars
+                                  ? 'fill-amber-honey text-amber-honey'
+                                  : 'text-oak-strong'
+                              }`}
+                            />
+                          ))}
+                        </div>
                         <p className="mt-1 text-xs font-semibold text-sage">
                           {spec.variant.name}
                         </p>
-                        <p className="mt-1 text-[11px] text-ink-muted">
-                          Pressed {dateLabel}
+                        <p className="text-[11px] text-ink-muted">
+                          Grown in {spec.daysGrown}{' '}
+                          {spec.daysGrown === 1 ? 'Sun Cycle' : 'Sun Cycles'}
                         </p>
                       </div>
                     </article>

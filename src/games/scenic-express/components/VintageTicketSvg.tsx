@@ -4,6 +4,7 @@ interface VintageTicketSvgProps {
   route: ScenicRoute;
   stop: StationStop;
   stamped: boolean;
+  goldenSealTitle?: string | null;
   className?: string;
 }
 
@@ -11,22 +12,27 @@ export function VintageTicketSvg({
   route,
   stop,
   stamped,
+  goldenSealTitle = null,
   className = 'w-full max-w-xs',
 }: VintageTicketSvgProps) {
+  const isGolden = Boolean(goldenSealTitle);
+
   return (
     <svg
       viewBox="0 0 280 124"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label={`Souvenir ticket for ${stop.name}`}
+      aria-label={`Souvenir ticket for ${stop.name}${
+        goldenSealTitle ? ` with Golden Pullman Seal: ${goldenSealTitle}` : ''
+      }`}
     >
       {/* Classic Perforated Ticket Silhouette with Corner Notches */}
       <path
         d="M14 8 H266 A6 6 0 0 0 272 14 V50 A12 12 0 0 0 272 74 V110 A6 6 0 0 0 266 116 H14 A6 6 0 0 0 8 110 V74 A12 12 0 0 0 8 50 V14 A6 6 0 0 0 14 8 Z"
-        fill={route.ticketAccent}
-        stroke={route.ticketColor}
-        strokeWidth="2.2"
+        fill={isGolden ? '#FFF8E3' : route.ticketAccent}
+        stroke={isGolden ? '#C88D28' : route.ticketColor}
+        strokeWidth={isGolden ? '2.6' : '2.2'}
       />
       {/* Inner decorative border */}
       <rect
@@ -35,9 +41,9 @@ export function VintageTicketSvg({
         width="184"
         height="92"
         rx="4"
-        stroke={route.ticketColor}
-        strokeOpacity="0.45"
-        strokeWidth="1.2"
+        stroke={isGolden ? '#C88D28' : route.ticketColor}
+        strokeOpacity={isGolden ? '0.75' : '0.45'}
+        strokeWidth="1.3"
       />
       {/* Perforated stub divider */}
       <line
@@ -45,7 +51,7 @@ export function VintageTicketSvg({
         y1="14"
         x2="210"
         y2="110"
-        stroke={route.ticketColor}
+        stroke={isGolden ? '#C88D28' : route.ticketColor}
         strokeWidth="1.5"
         strokeDasharray="4 3"
       />
@@ -54,13 +60,15 @@ export function VintageTicketSvg({
       <text
         x="28"
         y="33"
-        fill={route.ticketColor}
+        fill={isGolden ? '#9C6812' : route.ticketColor}
         fontSize="8.5"
         fontWeight="800"
         letterSpacing="1"
         fontFamily="system-ui, sans-serif"
       >
-        {route.shortName.toUpperCase()}
+        {isGolden
+          ? `★ GOLDEN PULLMAN · ${route.shortName.toUpperCase()}`
+          : route.shortName.toUpperCase()}
       </text>
 
       {/* Station Name */}
@@ -90,21 +98,23 @@ export function VintageTicketSvg({
       <text
         x="28"
         y="97"
-        fill="#857D70"
+        fill={isGolden ? '#9C6812' : '#857D70'}
         fontSize="8.5"
-        fontWeight="600"
+        fontWeight="700"
         fontFamily="Georgia, serif"
         fontStyle="italic"
       >
-        First Class Parlor &amp; Observation Pass
+        {goldenSealTitle
+          ? `Seal: ${goldenSealTitle}`
+          : 'First Class Parlor & Observation Pass'}
       </text>
 
       {/* Right Stub Code */}
       <text
         x="240"
-        y="52"
+        y="48"
         textAnchor="middle"
-        fill={route.ticketColor}
+        fill={isGolden ? '#9C6812' : route.ticketColor}
         fontSize="16"
         fontWeight="800"
         fontFamily="Georgia, serif"
@@ -113,7 +123,7 @@ export function VintageTicketSvg({
       </text>
       <text
         x="240"
-        y="68"
+        y="64"
         textAnchor="middle"
         fill="#5F594F"
         fontSize="8.5"
@@ -122,6 +132,38 @@ export function VintageTicketSvg({
       >
         NO. {stop.id.slice(-2)}
       </text>
+
+      {/* Golden Pullman Embossed Wax/Foil Medallion */}
+      {isGolden && (
+        <g transform="translate(240, 89)">
+          <circle
+            cx="0"
+            cy="0"
+            r="14"
+            fill="#F4C752"
+            stroke="#9C6812"
+            strokeWidth="1.5"
+          />
+          <circle
+            cx="0"
+            cy="0"
+            r="10.5"
+            stroke="#9C6812"
+            strokeWidth="0.8"
+            strokeDasharray="2 1.5"
+          />
+          <text
+            x="0"
+            y="3.5"
+            textAnchor="middle"
+            fill="#5A3905"
+            fontSize="10"
+            fontWeight="900"
+          >
+            ★
+          </text>
+        </g>
+      )}
 
       {/* Conductor's Circular Ink Stamp */}
       {stamped && (

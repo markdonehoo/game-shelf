@@ -38,7 +38,8 @@ export default defineConfig(({ mode }) => {
               id.includes('crossroads-of-history/data/') ||
               id.includes('corner-bookshop/data/') ||
               id.includes('windowsill-botanist/data/') ||
-              id.includes('scenic-express/data/')
+              id.includes('scenic-express/data/') ||
+              id.includes('packing-for-the-trip/data/')
             ) {
               return 'games-data-2';
             }
@@ -64,9 +65,13 @@ export default defineConfig(({ mode }) => {
               id.includes('src/games/crossroads-of-history/') ||
               id.includes('src/games/corner-bookshop/') ||
               id.includes('src/games/windowsill-botanist/') ||
-              id.includes('src/games/scenic-express/')
+              id.includes('src/games/scenic-express/') ||
+              id.includes('src/games/packing-for-the-trip/')
             ) {
               return 'games-pack-3';
+            }
+            if (id.includes('src/games/seasons-gambit/')) {
+              return 'games-pack-4';
             }
             return undefined;
           },

@@ -8,10 +8,10 @@ export const scenicExpressGame: GameDefinition = {
   title: 'The Scenic Express',
   subtitle: 'Cozy Train Travelogue & Album',
   description:
-    'Glide along the New England Autumn Line, Scottish Highlands Express, and Pacific Coast Starlight—spot passing wildlife, chat in the Dining Car, and stamp 27 vintage tickets.',
+    'Ride 3 scenic lines, tap passing wildlife directly inside the moving Pullman window, fulfill cross-station Dining Car passenger favors, and collect Golden Pullman Seals.',
   status: 'playable',
   accent: 'cobalt',
-  tags: ['3 Scenic Routes', '27 Vintage Tickets', 'Dining Car Chats'],
+  tags: ['Live Window Spotting', 'Passenger Favors', '3 Scenic Routes'],
   Artwork: ScenicExpressArtwork,
   Component: ScenicExpressGame,
   getCardMeta: getScenicExpressCardMeta,

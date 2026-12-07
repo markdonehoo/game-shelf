@@ -1,6 +1,7 @@
-import { Plus } from 'lucide-react';
-import { getSpeciesById } from '../engine';
+import { Plus, Sparkles } from 'lucide-react';
+import { getSpeciesById, type PollinatedPair } from '../engine';
 import {
+  MOISTURE_LABELS,
   STAGE_LABELS,
   type CareActionType,
   type PottedPlant,
@@ -12,18 +13,22 @@ interface WindowsillSceneProps {
   pots: (PottedPlant | null)[];
   selectedPotIndex: number;
   backdrop: WindowBackdrop;
+  honeybeePairs: PollinatedPair[];
   activeCareEffect: { potIndex: number; type: CareActionType } | null;
   onSelectPot: (index: number) => void;
   onPlantInEmptyPot: (index: number) => void;
+  onHarvestHybrid: (pair: PollinatedPair) => void;
 }
 
 export function WindowsillScene({
   pots,
   selectedPotIndex,
   backdrop,
+  honeybeePairs,
   activeCareEffect,
   onSelectPot,
   onPlantInEmptyPot,
+  onHarvestHybrid,
 }: WindowsillSceneProps) {
   const skyColors: Record<WindowBackdrop, [string, string]> = {
     'morning-sun': ['#CFEBF5', '#F8F4DF'],
@@ -36,10 +41,9 @@ export function WindowsillScene({
 
   return (
     <div className="relative overflow-hidden rounded-3xl border border-oak bg-card shadow-sm">
-      {/* Window & Outside Sky Backdrop */}
       <div className="relative">
         <svg
-          viewBox="0 0 760 280"
+          viewBox="0 0 760 290"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
           className="block h-auto w-full"
@@ -52,13 +56,9 @@ export function WindowsillScene({
             </linearGradient>
           </defs>
 
-          {/* Warm Cottage Interior Wall framing the window */}
-          <rect width="760" height="280" fill={isNight ? '#EAE1D2' : '#F6EFE2'} />
+          <rect width="760" height="290" fill={isNight ? '#EAE1D2' : '#F6EFE2'} />
+          <rect x="44" y="16" width="672" height="206" rx="8" fill="url(#wb-sky)" />
 
-          {/* Window Glass Panes */}
-          <rect x="44" y="16" width="672" height="202" rx="8" fill="url(#wb-sky)" />
-
-          {/* Backdrop-specific outdoor scenery */}
           {backdrop === 'morning-sun' && (
             <g>
               <circle cx="628" cy="64" r="28" fill="#FDE59A" opacity="0.95" />
@@ -68,10 +68,9 @@ export function WindowsillScene({
                 <ellipse cx="212" cy="54" rx="30" ry="14" />
                 <ellipse cx="430" cy="76" rx="38" ry="13" />
               </g>
-              {/* Soft sunbeams */}
-              <polygon points="540,16 680,16 480,218 350,218" fill="#FFFDF4" opacity="0.18" />
-              <path d="M44 178 Q210 144 410 172 T716 164 V218 H44 Z" fill="#A9C896" />
-              <path d="M44 196 Q290 176 520 194 T716 188 V218 H44 Z" fill="#8FB37C" />
+              <polygon points="540,16 680,16 480,222 350,222" fill="#FFFDF4" opacity="0.18" />
+              <path d="M44 180 Q210 146 410 174 T716 166 V222 H44 Z" fill="#A9C896" />
+              <path d="M44 198 Q290 178 520 196 T716 190 V222 H44 Z" fill="#8FB37C" />
             </g>
           )}
 
@@ -83,7 +82,6 @@ export function WindowsillScene({
                 <ellipse cx="520" cy="62" rx="62" ry="18" />
                 <ellipse cx="566" cy="56" rx="40" ry="15" />
               </g>
-              {/* Soft slanted raindrops */}
               <g stroke="#FFFFFF" strokeWidth="1.6" strokeLinecap="round" opacity="0.55">
                 {[110, 175, 240, 310, 385, 455, 530, 600, 665].map((rx, i) => (
                   <g key={rx}>
@@ -92,20 +90,20 @@ export function WindowsillScene({
                   </g>
                 ))}
               </g>
-              <path d="M44 182 Q240 158 460 178 T716 170 V218 H44 Z" fill="#89A896" />
+              <path d="M44 184 Q240 160 460 180 T716 172 V222 H44 Z" fill="#89A896" />
             </g>
           )}
 
           {backdrop === 'golden-hour' && (
             <g>
-              <circle cx="380" cy="146" r="40" fill="#FFE6A3" opacity="0.92" />
-              <circle cx="380" cy="146" r="68" fill="#FFD384" opacity="0.28" />
+              <circle cx="380" cy="148" r="40" fill="#FFE6A3" opacity="0.92" />
+              <circle cx="380" cy="148" r="68" fill="#FFD384" opacity="0.28" />
               <g fill="#FFEAD1" opacity="0.72">
                 <ellipse cx="180" cy="70" rx="54" ry="14" />
                 <ellipse cx="575" cy="78" rx="52" ry="13" />
               </g>
-              <path d="M44 176 Q220 148 410 174 T716 164 V218 H44 Z" fill="#9E9768" />
-              <path d="M44 196 Q290 180 540 196 T716 190 V218 H44 Z" fill="#7D7B52" />
+              <path d="M44 178 Q220 150 410 176 T716 166 V222 H44 Z" fill="#9E9768" />
+              <path d="M44 198 Q290 182 540 198 T716 192 V222 H44 Z" fill="#7D7B52" />
             </g>
           )}
 
@@ -126,28 +124,42 @@ export function WindowsillScene({
               ].map(([sx, sy], i) => (
                 <circle key={i} cx={sx} cy={sy} r={i % 2 === 0 ? 2.4 : 1.7} fill="#FFFDF5" opacity="0.88" />
               ))}
-              <path d="M44 180 Q240 156 460 176 T716 170 V218 H44 Z" fill="#2A3E3F" />
+              <path d="M44 182 Q240 158 460 178 T716 172 V222 H44 Z" fill="#2A3E3F" />
             </g>
           )}
 
-          {/* Crisp Cottage Window Mullions & Frame */}
-          <line x1="268" y1="16" x2="268" y2="218" stroke="#FFFDF8" strokeWidth="6" />
-          <line x1="492" y1="16" x2="492" y2="218" stroke="#FFFDF8" strokeWidth="6" />
-          <line x1="44" y1="116" x2="716" y2="116" stroke="#FFFDF8" strokeWidth="5" />
-          <rect x="44" y="16" width="672" height="202" rx="8" stroke="#D9CCB6" strokeWidth="6" />
+          <line x1="268" y1="16" x2="268" y2="222" stroke="#FFFDF8" strokeWidth="6" />
+          <line x1="492" y1="16" x2="492" y2="222" stroke="#FFFDF8" strokeWidth="6" />
+          <line x1="44" y1="118" x2="716" y2="118" stroke="#FFFDF8" strokeWidth="5" />
+          <rect x="44" y="16" width="672" height="206" rx="8" stroke="#D9CCB6" strokeWidth="6" />
 
-          {/* Cozy Soft Linen Curtains Tucked on Sides */}
-          <path d="M0 0 H74 Q58 96 42 152 Q24 190 0 218 Z" fill="#EFE4D1" stroke="#C8B69A" strokeWidth="1.5" />
-          <path d="M760 0 H686 Q702 96 718 152 Q736 190 760 218 Z" fill="#EFE4D1" stroke="#C8B69A" strokeWidth="1.5" />
+          <path d="M0 0 H74 Q58 96 42 154 Q24 192 0 222 Z" fill="#EFE4D1" stroke="#C8B69A" strokeWidth="1.5" />
+          <path d="M760 0 H686 Q702 96 718 154 Q736 192 760 222 Z" fill="#EFE4D1" stroke="#C8B69A" strokeWidth="1.5" />
 
-          {/* Warm Painted Wooden Windowsill */}
-          <rect x="14" y="214" width="732" height="20" rx="5" fill="#EFE3CE" stroke="#BCA88B" strokeWidth="2" />
-          <rect x="26" y="234" width="708" height="46" fill="#E3D4BC" />
-          <line x1="26" y1="236" x2="734" y2="236" stroke="#C5B091" strokeWidth="2" />
+          <rect x="14" y="218" width="732" height="20" rx="5" fill="#EFE3CE" stroke="#BCA88B" strokeWidth="2" />
+          <rect x="26" y="238" width="708" height="52" fill="#E3D4BC" />
+          <line x1="26" y1="240" x2="734" y2="240" stroke="#C5B091" strokeWidth="2" />
         </svg>
 
-        {/* Interactive 4 Terracotta Pots Resting Directly on the Windowsill */}
-        <div className="absolute inset-x-4 bottom-2 grid grid-cols-4 items-end gap-1 sm:inset-x-10 sm:bottom-3 sm:gap-3">
+        {/* Floating Honeybee Cross-Pollination Badges Between Compatible Blooming Pots */}
+        {honeybeePairs.map((pair) => {
+          const leftPct = ((pair.leftIndex + 1) / 4) * 100;
+          return (
+            <button
+              key={`${pair.leftIndex}-${pair.rightIndex}`}
+              type="button"
+              onClick={() => onHarvestHybrid(pair)}
+              style={{ left: `${leftPct}%` }}
+              className="pm-breathe absolute top-10 z-30 -translate-x-1/2 inline-flex items-center gap-1 rounded-full border-2 border-amber-honey bg-amber-soft px-3 py-1.5 text-xs font-extrabold text-ink shadow-md transition hover:scale-105 active:scale-95"
+            >
+              <span>🐝</span>
+              <span>Harvest Hybrid Seed!</span>
+            </button>
+          );
+        })}
+
+        {/* 4 Interactive Terracotta Pots */}
+        <div className="absolute inset-x-4 bottom-1.5 grid grid-cols-4 items-end gap-1 sm:inset-x-10 sm:bottom-2.5 sm:gap-3">
           {pots.map((plant, idx) => {
             const isSelected = idx === selectedPotIndex;
             const species = plant ? getSpeciesById(plant.speciesId) : null;
@@ -166,16 +178,23 @@ export function WindowsillScene({
                 }}
                 aria-label={
                   plant && species
-                    ? `Pot ${idx + 1}: ${species.name}, ${STAGE_LABELS[plant.stage]}`
+                    ? `Pot ${idx + 1}: ${species.name}, ${STAGE_LABELS[plant.stage]}, ${MOISTURE_LABELS[plant.moisture]}`
                     : `Pot ${idx + 1}: Empty terracotta pot, tap to plant a seed`
                 }
                 className={`group relative flex flex-col items-center justify-end rounded-2xl px-1 pb-1 pt-2 transition focus:outline-none ${
                   isSelected
-                    ? 'bg-card/45 ring-2 ring-amber-glow shadow-xs backdrop-blur-[1px]'
+                    ? 'bg-card/50 ring-2 ring-amber-glow shadow-xs backdrop-blur-[1px]'
                     : 'hover:bg-card/25'
                 }`}
               >
-                {/* Live Care Animation Overlay */}
+                {/* Hands-On Leaf Task Indicator */}
+                {plant?.leafTask && (
+                  <span className="animate-gentle-pop absolute right-1 top-1 z-20 inline-flex items-center gap-0.5 rounded-full bg-amber-glow px-1.5 py-0.5 text-[9px] font-extrabold text-ink shadow-2xs">
+                    <Sparkles className="h-2.5 w-2.5" />
+                    {plant.leafTask === 'dusty' ? 'Polish' : 'Prune'}
+                  </span>
+                )}
+
                 {careFx && (
                   <div
                     aria-hidden="true"
@@ -185,11 +204,12 @@ export function WindowsillScene({
                     {careFx === 'mist' && '🫧✨'}
                     {careFx === 'sunlight' && '☀️✨'}
                     {careFx === 'music' && '🎵🎶'}
+                    {careFx === 'leaf' && '🌿✨'}
                   </div>
                 )}
 
                 {plant ? (
-                  <div className={careFx === 'sunlight' ? 'pm-wiggle' : ''}>
+                  <div className={careFx === 'sunlight' || careFx === 'leaf' ? 'pm-wiggle' : ''}>
                     <PlantSvg
                       speciesId={plant.speciesId}
                       stage={plant.stage}
@@ -203,7 +223,6 @@ export function WindowsillScene({
                       <Plus className="h-3 w-3" />
                       <span className="hidden sm:inline">Plant</span>
                     </span>
-                    {/* Empty Terracotta Pot SVG */}
                     <svg
                       viewBox="0 0 140 72"
                       fill="none"
@@ -223,16 +242,32 @@ export function WindowsillScene({
                   </div>
                 )}
 
-                {/* Tiny crisp pot label */}
-                <span
-                  className={`mt-0.5 max-w-full truncate rounded-full px-2 py-0.5 text-[10px] font-bold sm:text-xs ${
-                    isSelected
-                      ? 'bg-sage text-white shadow-2xs'
-                      : 'bg-card/85 text-ink'
-                  }`}
-                >
-                  {plant && species ? species.name.split(' ').slice(-1)[0] : `Pot ${idx + 1}`}
-                </span>
+                <div className="mt-0.5 flex flex-wrap items-center justify-center gap-1">
+                  <span
+                    className={`max-w-full truncate rounded-full px-2 py-0.5 text-[10px] font-bold sm:text-xs ${
+                      isSelected
+                        ? 'bg-sage text-white shadow-2xs'
+                        : 'bg-card/88 text-ink'
+                    }`}
+                  >
+                    {plant && species
+                      ? species.name.split(' ').slice(-1)[0]
+                      : `Pot ${idx + 1}`}
+                  </span>
+                  {plant && (
+                    <span
+                      className={`hidden sm:inline-block rounded-full px-1.5 py-0.5 text-[9px] font-extrabold ${
+                        plant.moisture === 'dewy'
+                          ? 'bg-teal-soft text-teal-deep'
+                          : plant.moisture === 'damp'
+                            ? 'bg-sage-soft text-sage'
+                            : 'bg-amber-soft text-amber-honey'
+                      }`}
+                    >
+                      {plant.moisture}
+                    </span>
+                  )}
+                </div>
               </button>
             );
           })}

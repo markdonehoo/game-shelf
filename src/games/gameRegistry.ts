@@ -18,6 +18,8 @@ import { crossroadsOfHistoryGame } from './crossroads-of-history';
 import { cornerBookshopGame } from './corner-bookshop';
 import { windowsillBotanistGame } from './windowsill-botanist';
 import { scenicExpressGame } from './scenic-express';
+import { packingForTheTripGame } from './packing-for-the-trip';
+import { seasonsGambitGame } from './seasons-gambit';
 
 /**
  * Central Game Registry for Game Shelf.
@@ -44,6 +46,8 @@ export const GAME_REGISTRY: readonly GameDefinition[] = [
   cornerBookshopGame,
   windowsillBotanistGame,
   scenicExpressGame,
+  packingForTheTripGame,
+  seasonsGambitGame,
 ];
 
 export function getGameById(id: string): GameDefinition | undefined {

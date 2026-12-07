@@ -91,6 +91,14 @@
   --color-cobalt-hover: #203A62;
   --color-cobalt-soft: #E6EEF8;
 
+  --color-saddle: #9E5727;
+  --color-saddle-hover: #80441D;
+  --color-saddle-soft: #F9ECE2;
+
+  --color-wedgwood: #35627A;
+  --color-wedgwood-hover: #284C5E;
+  --color-wedgwood-soft: #E5EFF4;
+
   --color-rust: #B94A3E;
   --color-rust-soft: #FBE9E7;
 }

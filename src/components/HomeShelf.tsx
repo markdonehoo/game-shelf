@@ -130,6 +130,18 @@ const ACCENT_STYLES: Record<
     pill: 'bg-cobalt-soft/80 text-cobalt',
     borderTop: 'bg-cobalt',
   },
+  saddle: {
+    badge: 'bg-saddle-soft text-saddle border-saddle/25',
+    button: 'bg-saddle text-white hover:bg-saddle-hover',
+    pill: 'bg-saddle-soft/80 text-saddle',
+    borderTop: 'bg-saddle',
+  },
+  wedgwood: {
+    badge: 'bg-wedgwood-soft text-wedgwood border-wedgwood/25',
+    button: 'bg-wedgwood text-white hover:bg-wedgwood-hover',
+    pill: 'bg-wedgwood-soft/80 text-wedgwood',
+    borderTop: 'bg-wedgwood',
+  },
 };
 
 function getGreeting(): string {
@@ -309,7 +321,11 @@ export function HomeShelf({ games, onSelectGame }: HomeShelfProps) {
                                                         ? 'border-sage/25 bg-sage-soft/65'
                                                         : game.accent === 'cobalt'
                                                           ? 'border-cobalt/25 bg-cobalt-soft/65'
-                                                          : 'border-amber-honey/25 bg-amber-soft/65'
+                                                          : game.accent === 'saddle'
+                                                            ? 'border-saddle/25 bg-saddle-soft/65'
+                                                            : game.accent === 'wedgwood'
+                                                              ? 'border-wedgwood/25 bg-wedgwood-soft/65'
+                                                              : 'border-amber-honey/25 bg-amber-soft/65'
                     }`}
                   >
                     <div className="font-semibold text-ink">{liveMeta.primary}</div>

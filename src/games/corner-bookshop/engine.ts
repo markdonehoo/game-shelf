@@ -1,12 +1,16 @@
 import worldJson from './data/world.json';
-import type {
-  BookItem,
-  BookshopWorld,
-  CustomerProgress,
-  CustomerVisit,
-  RecommendationOutcome,
-  TeaId,
-  VillageCustomer,
+import {
+  GENRE_META,
+  type BookGenre,
+  type BookItem,
+  type BookshopWorld,
+  type CustomerProgress,
+  type CustomerVisit,
+  type MorningForecast,
+  type RecommendationOutcome,
+  type ShopUpgradeId,
+  type TeaId,
+  type VillageCustomer,
 } from './types';
 
 export const BOOKSHOP_WORLD: BookshopWorld =
@@ -14,6 +18,10 @@ export const BOOKSHOP_WORLD: BookshopWorld =
 
 export function getCustomerById(id: string): VillageCustomer | undefined {
   return BOOKSHOP_WORLD.customers.find((c) => c.id === id);
+}
+
+export function getBookById(id: string): BookItem | undefined {
+  return BOOKSHOP_WORLD.books.find((b) => b.id === id);
 }
 
 export function getTeaById(id: TeaId) {
@@ -40,10 +48,6 @@ function shuffleWithRng<T>(arr: readonly T[], rng: () => number): T[] {
   return copy;
 }
 
-/**
- * Picks 3 distinct village regulars for the given Day, gently favoring
- * regulars with fewer visits so everyone gets to shine and advance their storyline.
- */
 export function buildDailyVisitorQueue(
   day: number,
   progressMap: Record<string, CustomerProgress>,
@@ -55,7 +59,6 @@ export function buildDailyVisitorQueue(
   const ranked = [...BOOKSHOP_WORLD.customers].sort((a, b) => {
     const visitsA = progressMap[a.id]?.visitsCompleted ?? 0;
     const visitsB = progressMap[b.id]?.visitsCompleted ?? 0;
-    // Slightly deprioritize yesterday's exact trio so each day feels fresh
     const scoreA = visitsA * 3 + (prevSet.has(a.id) ? 4 : 0) + rng() * 2.5;
     const scoreB = visitsB * 3 + (prevSet.has(b.id) ? 4 : 0) + rng() * 2.5;
     return scoreA - scoreB;
@@ -74,40 +77,101 @@ export function getActiveVisitForCustomer(
 }
 
 /**
- * Selects 3 varied books for the current visitor:
- *  - 1 from preferredGenre (Great Match)
- *  - 1 from secondaryGenre (Good Match)
- *  - 1 wild-card from a different genre (Warm Reaction)
- * Deterministically shuffled by day + visitor index so refreshing keeps the same shelf offer.
+ * Generates an accurate Morning Village Weather & Gossip Note derived from
+ * today's actual 3 incoming regulars so attentive morning curation pays off!
  */
-export function pickThreeBookChoices(
-  visit: CustomerVisit,
+export function buildMorningForecast(
   day: number,
-  visitorIndex: number
-): BookItem[] {
-  const rng = createRng(day * 997 + visitorIndex * 131 + visit.prompt.length);
-
-  const preferredPool = BOOKSHOP_WORLD.books.filter(
-    (b) => b.genre === visit.preferredGenre
-  );
-  const secondaryPool = BOOKSHOP_WORLD.books.filter(
-    (b) => b.genre === visit.secondaryGenre
-  );
-  const wildcardPool = BOOKSHOP_WORLD.books.filter(
-    (b) =>
-      b.genre !== visit.preferredGenre && b.genre !== visit.secondaryGenre
-  );
-
-  const pickOne = (pool: BookItem[]) =>
-    pool[Math.floor(rng() * pool.length)] ?? BOOKSHOP_WORLD.books[0];
-
-  const trio = [
-    pickOne(preferredPool),
-    pickOne(secondaryPool),
-    pickOne(wildcardPool),
+  todayQueue: readonly string[],
+  progressMap: Record<string, CustomerProgress>
+): MorningForecast {
+  const weatherHeadlines = [
+    'Sunlit Market Morning',
+    'Gentle Rain on the Cobbles',
+    'Crisp Autumn Breeze',
+    'Misty Meadow Dawn',
   ];
+  const headline = weatherHeadlines[(day - 1) % weatherHeadlines.length];
 
-  return shuffleWithRng(trio, rng);
+  const genres: BookGenre[] = [];
+  let suggestedTea: TeaId = 'earl-grey';
+
+  todayQueue.forEach((cid, idx) => {
+    const cust = getCustomerById(cid);
+    if (!cust) return;
+    if (idx === 0) suggestedTea = cust.favoriteTea;
+    const visit = getActiveVisitForCustomer(cust, progressMap[cid]);
+    if (!genres.includes(visit.preferredGenre)) {
+      genres.push(visit.preferredGenre);
+    }
+  });
+
+  const genreNames = genres.map((g) => GENRE_META[g].label).join(', ');
+  const teaName = getTeaById(suggestedTea)?.name ?? 'Earl Grey';
+
+  return {
+    headline,
+    likelyGenres: genres,
+    suggestedTea,
+    note: `Village word says neighbors are in the mood for ${genreNames} today—and ${teaName} smells especially inviting!`,
+  };
+}
+
+/**
+ * Deals 9 varied backroom books for morning curation, guaranteeing at least
+ * 1 book matching each of today's 3 visitors' preferred genres + rich variety!
+ */
+export function getMorningBackroomCrate(
+  day: number,
+  todayQueue: readonly string[],
+  progressMap: Record<string, CustomerProgress>
+): BookItem[] {
+  const rng = createRng(day * 1777 + 41);
+  const chosen: BookItem[] = [];
+  const usedIds = new Set<string>();
+
+  for (const cid of todayQueue) {
+    const cust = getCustomerById(cid);
+    if (!cust) continue;
+    const visit = getActiveVisitForCustomer(cust, progressMap[cid]);
+    const pool = shuffleWithRng(
+      BOOKSHOP_WORLD.books.filter(
+        (b) => b.genre === visit.preferredGenre && !usedIds.has(b.id)
+      ),
+      rng
+    );
+    if (pool[0]) {
+      chosen.push(pool[0]);
+      usedIds.add(pool[0].id);
+    }
+  }
+
+  const rest = shuffleWithRng(
+    BOOKSHOP_WORLD.books.filter((b) => !usedIds.has(b.id)),
+    rng
+  );
+  for (const b of rest) {
+    if (chosen.length >= 9) break;
+    chosen.push(b);
+    usedIds.add(b.id);
+  }
+
+  return shuffleWithRng(chosen, rng);
+}
+
+export function fetchEmergencyBackroomBook(
+  preferredGenre: BookGenre,
+  currentShelfIds: readonly string[]
+): BookItem {
+  const shelfSet = new Set(currentShelfIds);
+  const match = BOOKSHOP_WORLD.books.find(
+    (b) => b.genre === preferredGenre && !shelfSet.has(b.id)
+  );
+  return (
+    match ??
+    BOOKSHOP_WORLD.books.find((b) => !shelfSet.has(b.id)) ??
+    BOOKSHOP_WORLD.books[0]
+  );
 }
 
 export function evaluateRecommendation(
@@ -115,8 +179,11 @@ export function evaluateRecommendation(
   visit: CustomerVisit,
   book: BookItem,
   teaId: TeaId | null,
-  existingMilestones: readonly string[]
+  existingMilestones: readonly string[],
+  ownedUpgrades: readonly ShopUpgradeId[]
 ): RecommendationOutcome {
+  const has = (id: ShopUpgradeId) => ownedUpgrades.includes(id);
+
   let quality: 'great' | 'good' | 'warm';
   let baseCoins: number;
   let friendshipGained: number;
@@ -125,7 +192,7 @@ export function evaluateRecommendation(
   if (book.genre === visit.preferredGenre) {
     quality = 'great';
     baseCoins = 14;
-    friendshipGained = 2;
+    friendshipGained = 2 + (has('fairy-lights') ? 1 : 0);
     replyText = visit.greatReply;
   } else if (book.genre === visit.secondaryGenre) {
     quality = 'good';
@@ -138,6 +205,11 @@ export function evaluateRecommendation(
     friendshipGained = 1;
     replyText = visit.mildReply;
   }
+
+  let perkBonusCoins = 0;
+  if (has('fireplace')) perkBonusCoins += 3;
+  if (quality === 'great' && has('flower-vase')) perkBonusCoins += 2;
+  if (quality === 'warm' && has('window-cushions')) perkBonusCoins += 3;
 
   const tea = teaId ? getTeaById(teaId) : null;
   const teaMatched = Boolean(tea && tea.id === customer.favoriteTea);
@@ -161,7 +233,8 @@ export function evaluateRecommendation(
     tea,
     quality,
     teaMatched,
-    coinsEarned: baseCoins + teaBonusCoins,
+    coinsEarned: baseCoins + teaBonusCoins + perkBonusCoins,
+    perkBonusCoins,
     friendshipGained,
     replyText,
     teaReplyText,

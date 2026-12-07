@@ -20,7 +20,11 @@ export type WindowBackdrop =
   | 'golden-hour'
   | 'starry-night';
 
-export type CareActionType = 'water' | 'mist' | 'sunlight' | 'music';
+export type SoilMoisture = 'dry' | 'damp' | 'dewy';
+
+export type LeafCareTask = 'dusty' | 'prune' | null;
+
+export type CareActionType = 'water' | 'mist' | 'sunlight' | 'music' | 'leaf';
 
 export interface PlantVariant {
   id: string;
@@ -37,6 +41,12 @@ export interface PlantSpecies {
   name: string;
   latinName: string;
   funFact: string;
+  idealMoisture: SoilMoisture;
+  idealBackdrops: WindowBackdrop[];
+  lovesMist: boolean;
+  lovesMusic: boolean;
+  pollinatesWith: PlantSpeciesId;
+  hybridYield: PlantSpeciesId;
   variants: PlantVariant[];
 }
 
@@ -46,6 +56,14 @@ export interface PottedPlant {
   variant: PlantVariant;
   growth: number; // 0..100
   stage: PlantStage;
+  moisture: SoilMoisture;
+  mistedToday: boolean;
+  turnedToday: boolean;
+  musicToday: boolean;
+  leafTask: LeafCareTask;
+  harmonyPoints: number; // earns 1..3 Bloom Stars!
+  daysGrown: number;
+  hybridSeedHarvested?: boolean;
   plantedAt: number;
   careActions: number;
 }
@@ -54,14 +72,24 @@ export interface PressedSpecimen {
   id: string;
   speciesId: PlantSpeciesId;
   variant: PlantVariant;
+  stars: 1 | 2 | 3;
   pressedAt: number;
-  careActions: number;
+  daysGrown: number;
+}
+
+export interface DiscoveredRecipe {
+  moisture?: boolean;
+  backdrop?: boolean;
+  care?: boolean;
 }
 
 export interface BotanistStorageState {
+  sunDay: number;
   pots: (PottedPlant | null)[]; // length 4
   selectedPotIndex: number;
   backdrop: WindowBackdrop;
+  rareSeeds: PlantSpeciesId[]; // earned via Honeybee Cross-Pollination!
+  discoveredRecipes: Partial<Record<PlantSpeciesId, DiscoveredRecipe>>;
   sketchbook: PressedSpecimen[];
 }
 
@@ -70,6 +98,12 @@ export const STAGE_LABELS: Record<PlantStage, string> = {
   sprout: 'Sprout',
   budding: 'Budding',
   bloom: 'Full Bloom',
+};
+
+export const MOISTURE_LABELS: Record<SoilMoisture, string> = {
+  dry: 'Dry Soil',
+  damp: 'Damp Soil',
+  dewy: 'Dewy Soil',
 };
 
 export const BACKDROP_ORDER: WindowBackdrop[] = [
@@ -87,39 +121,4 @@ export const BACKDROP_META: Record<
   'gentle-rain': { label: 'Gentle Rain', shortLabel: 'Rain' },
   'golden-hour': { label: 'Golden Hour', shortLabel: 'Golden' },
   'starry-night': { label: 'Starry Night', shortLabel: 'Starry' },
-};
-
-export const CARE_META: Record<
-  CareActionType,
-  {
-    label: string;
-    boost: number;
-    verb: string;
-    emojis: string[];
-  }
-> = {
-  water: {
-    label: 'Water',
-    boost: 18,
-    verb: 'drank up the cool spring water happily!',
-    emojis: ['💧', '💦', '✨'],
-  },
-  mist: {
-    label: 'Mist Leaves',
-    boost: 15,
-    verb: 'glistens with a soft dewy mist!',
-    emojis: ['🫧', '✨', '🌿'],
-  },
-  sunlight: {
-    label: 'Turn Pot',
-    boost: 16,
-    verb: 'basked in a warm window sunbeam!',
-    emojis: ['☀️', '✨', '💛'],
-  },
-  music: {
-    label: 'Play Music',
-    boost: 20,
-    verb: 'swayed happily to your gentle melody!',
-    emojis: ['🎵', '🎶', '✨'],
-  },
 };

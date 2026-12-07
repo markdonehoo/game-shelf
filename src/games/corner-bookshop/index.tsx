@@ -8,10 +8,10 @@ export const cornerBookshopGame: GameDefinition = {
   title: 'The Corner Bookshop',
   subtitle: 'Zero-Stress Shopkeeper RPG',
   description:
-    'Run a cozy village bookshop and tea nook—pair books and warm tea for 16 quirky regulars across multi-visit storylines and watch your illustrated shop come alive with upgrades.',
+    'Curate your morning book display and freshly brewed teas from the village forecast, pair reads for 16 regulars, and unlock cozy shop upgrades with real counter perks.',
   status: 'playable',
   accent: 'walnut',
-  tags: ['16 Regulars', 'Live Shop Upgrades', 'Zero Stress'],
+  tags: ['Morning Curation', 'Shop Upgrade Perks', '16 Regulars'],
   Artwork: CornerBookshopArtwork,
   Component: CornerBookshopGame,
   getCardMeta: getBookshopCardMeta,

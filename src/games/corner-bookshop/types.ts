@@ -69,10 +69,17 @@ export interface BookshopWorld {
 }
 
 export interface CustomerProgress {
-  friendship: number; // 0..10+
+  friendship: number;
   visitsCompleted: number;
   discoveredTea: boolean;
   milestones: string[];
+}
+
+export interface MorningForecast {
+  headline: string;
+  note: string;
+  likelyGenres: BookGenre[];
+  suggestedTea: TeaId;
 }
 
 export interface RecommendationOutcome {
@@ -82,6 +89,7 @@ export interface RecommendationOutcome {
   quality: 'great' | 'good' | 'warm';
   teaMatched: boolean;
   coinsEarned: number;
+  perkBonusCoins: number;
   friendshipGained: number;
   replyText: string;
   teaReplyText: string | null;
@@ -90,11 +98,16 @@ export interface RecommendationOutcome {
 
 export interface BookshopStorageState {
   day: number;
+  dayPhase: 'morning-prep' | 'open';
   coins: number;
   totalServed: number;
   purchasedUpgrades: ShopUpgradeId[];
   customerProgress: Record<string, CustomerProgress>;
-  todayQueue: string[]; // 3 customer IDs for the current day
+  todayQueue: string[];
+  todayShelfIds: string[]; // books curated onto today's front display table
+  todayBrewedTeas: TeaId[]; // teas brewed for today's service
+  usedCatHintToday: boolean;
+  usedLadderToday: boolean;
   todayIndex: number; // 0, 1, 2 (3 = day complete)
   todayCoinsEarned: number;
   todayHighlights: string[];
@@ -107,6 +120,17 @@ export const GENRE_META: Record<BookGenre, { label: string }> = {
   nature: { label: 'Garden & Nature' },
   comfort: { label: 'Baking & Comfort' },
   poetry: { label: 'Poetry & Reflection' },
+};
+
+export const UPGRADE_PERK_LABELS: Record<ShopUpgradeId, string> = {
+  'flower-vase': 'Perk: +2 Cozy Coins bonus on every Spot-On book match',
+  'tea-kettle': 'Perk: Brew 3 teas each morning instead of 2',
+  'fairy-lights': 'Perk: +1 extra Friendship on every Spot-On match',
+  'window-cushions': 'Perk: +3 Cozy Coins comfort bonus on wild-card picks',
+  'vintage-globe': 'Perk: Stock 6 display books each morning instead of 5',
+  'oak-ladder': 'Perk: 1×/day fetch an emergency book from the backroom',
+  'shop-cat': 'Perk: 1×/day pet Marmalade to reveal a customer’s exact wishes',
+  fireplace: 'Perk: +3 Hearth Tip Coins on every customer served',
 };
 
 export function getFriendshipTier(points: number): {

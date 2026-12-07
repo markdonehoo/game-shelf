@@ -20,7 +20,9 @@ export type GameAccent =
   | 'bronze'
   | 'walnut'
   | 'sage'
-  | 'cobalt';
+  | 'cobalt'
+  | 'saddle'
+  | 'wedgwood';
 
 export interface GameViewProps {
   onBackToShelf: () => void;

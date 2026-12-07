@@ -8,10 +8,10 @@ export const pocketMenagerieGame: GameDefinition = {
   title: 'Pocket Menagerie',
   subtitle: 'Zero-Guilt Virtual Pet Sanctuary',
   description:
-    'Hatch and care for up to 3 adorable hybrid critters—Monkey-Ducks, Kitty-Saurs, Sheep-Aroos, and Pony-Foxes—with cozy coat patterns, playful mini-games, learnable tricks, and zero decay.',
+    'Hatch and raise adorable hybrid critters—forage clover treats, match daily mood cravings, master rhythm trick showcases for ribbons, and shape adult keepsake accessories with zero decay.',
   status: 'playable',
   accent: 'meadow',
-  tags: ['4 Hybrids', '5 Patterns & Tricks', 'Zero Guilt'],
+  tags: ['Cravings & Foraging', 'Rhythm Tricks', 'Zero Guilt'],
   Artwork: PocketMenagerieArtwork,
   Component: PocketMenagerieGame,
   getCardMeta: getMenagerieCardMeta,

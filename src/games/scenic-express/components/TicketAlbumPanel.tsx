@@ -1,5 +1,8 @@
-import { Binoculars, CheckCircle2, Lock, Ticket } from 'lucide-react';
+import { Award, Binoculars, CheckCircle2, Lock, Ticket } from 'lucide-react';
 import {
+  getCompletedFavorForStop,
+  getFavorsForRoute,
+  getTotalFavorsCount,
   getTotalSightingsCount,
   getTotalStopsCount,
   SCENIC_DATA,
@@ -9,14 +12,17 @@ import { VintageTicketSvg } from './VintageTicketSvg';
 interface TicketAlbumPanelProps {
   stampedStopIds: readonly string[];
   spottedSightingIds: readonly string[];
+  completedFavorIds: readonly string[];
 }
 
 export function TicketAlbumPanel({
   stampedStopIds,
   spottedSightingIds,
+  completedFavorIds,
 }: TicketAlbumPanelProps) {
   const stampedSet = new Set(stampedStopIds);
   const spottedSet = new Set(spottedSightingIds);
+  const completedFavorSet = new Set(completedFavorIds);
 
   return (
     <div className="animate-fade-up space-y-6">
@@ -27,8 +33,9 @@ export function TicketAlbumPanel({
             Ticket &amp; Sightings Album
           </h3>
           <p className="text-sm text-ink-muted">
-            Collect stamped souvenir tickets at every depot and spot passing
-            wildlife from the Observation Deck.
+            Stamp depot tickets, spot passing wildlife directly in the moving
+            window, and fulfill Dining Car passenger favors for Golden Pullman
+            Seals.
           </p>
         </div>
 
@@ -41,6 +48,10 @@ export function TicketAlbumPanel({
             <Binoculars className="h-4 w-4" />
             {spottedSightingIds.length}/{getTotalSightingsCount()} Sightings
           </span>
+          <span className="inline-flex items-center gap-1.5 rounded-2xl border border-amber-honey/45 bg-amber-soft px-3.5 py-2 text-ink">
+            <Award className="h-4 w-4 text-amber-honey" />
+            {completedFavorIds.length}/{getTotalFavorsCount()} Golden Seals
+          </span>
         </div>
       </div>
 
@@ -51,6 +62,10 @@ export function TicketAlbumPanel({
         ).length;
         const routeSightings = route.sightings.filter((s) =>
           spottedSet.has(s.id)
+        ).length;
+        const routeFavors = getFavorsForRoute(route.id);
+        const routeFavorsDone = routeFavors.filter((f) =>
+          completedFavorSet.has(f.id)
         ).length;
 
         return (
@@ -67,7 +82,8 @@ export function TicketAlbumPanel({
               </div>
               <span className="text-xs font-bold text-ink-muted">
                 {routeTickets}/{route.stops.length} tickets · {routeSightings}/
-                {route.sightings.length} sightings
+                {route.sightings.length} sightings · {routeFavorsDone}/
+                {routeFavors.length} gold seals
               </span>
             </div>
 
@@ -75,12 +91,17 @@ export function TicketAlbumPanel({
             <div className="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {route.stops.map((stop) => {
                 const collected = stampedSet.has(stop.id);
+                const favorDone = getCompletedFavorForStop(
+                  stop.id,
+                  completedFavorIds
+                );
                 return collected ? (
                   <div key={stop.id} className="flex justify-center">
                     <VintageTicketSvg
                       route={route}
                       stop={stop}
                       stamped={true}
+                      goldenSealTitle={favorDone?.sealTitle ?? null}
                       className="w-full"
                     />
                   </div>
@@ -101,10 +122,51 @@ export function TicketAlbumPanel({
               })}
             </div>
 
+            {/* Golden Pullman Seals (Passenger Favors) */}
+            <div className="mb-5">
+              <div className="mb-2 text-xs font-extrabold uppercase tracking-wider text-ink-soft">
+                Golden Pullman Seals (Dining Car Passenger Favors)
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                {routeFavors.map((favor) => {
+                  const done = completedFavorSet.has(favor.id);
+                  const stop = route.stops.find(
+                    (s) => s.id === favor.targetStopId
+                  );
+                  return (
+                    <div
+                      key={favor.id}
+                      className={`flex items-start gap-2.5 rounded-2xl border px-3.5 py-2.5 text-xs ${
+                        done
+                          ? 'border-amber-honey bg-amber-soft/70'
+                          : 'border-dashed border-oak bg-linen/40 text-ink-soft'
+                      }`}
+                    >
+                      <Award
+                        className={`mt-0.5 h-4 w-4 shrink-0 ${
+                          done ? 'text-amber-honey' : 'opacity-45'
+                        }`}
+                      />
+                      <div>
+                        <div className="font-bold text-ink">
+                          {done ? favor.sealTitle : 'Unclaimed Golden Seal'}
+                        </div>
+                        <div className="text-[11px] text-ink-muted">
+                          {done
+                            ? `${favor.itemTitle} (${stop?.name ?? ''})`
+                            : `Chat in Dining Car · Depot: ${stop?.name ?? ''}`}
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
             {/* Sightings Chips */}
             <div>
               <div className="mb-2 text-xs font-extrabold uppercase tracking-wider text-ink-soft">
-                Observation Deck Sightings
+                Window Sightings Logged
               </div>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {route.sightings.map((s) => {
@@ -130,7 +192,7 @@ export function TicketAlbumPanel({
                         <div className="text-[11px] text-ink-muted">
                           {seen
                             ? s.spotNote
-                            : `Spot along ${route.shortName}`}
+                            : `Spot through the moving window on ${route.shortName}`}
                         </div>
                       </div>
                     </div>

@@ -12,6 +12,7 @@ import {
   Plus,
   Sparkles,
   Sun,
+  Trees,
 } from 'lucide-react';
 import type { GameViewProps } from '../../types/game';
 import {
@@ -19,18 +20,30 @@ import {
   computeGrowthStage,
   createFoundEgg,
   getGrowthProgress,
+  resolveAdultKeepsake,
+  rollNextCraving,
 } from './engine';
 import { loadMenagerieState, saveMenagerieState } from './storage';
 import {
+  CRAVING_META,
   EGG_HATCH_TAPS,
+  KEEPSAKE_META,
   MAX_ACTIVE_PETS,
+  MAX_DAILY_PAWS,
   PATTERN_META,
+  RIBBON_META,
   SPECIES_META,
   STAGE_LABEL,
+  TREAT_META,
+  TREAT_ORDER,
   TRICK_META,
+  type CareAffinity,
   type HybridSpecies,
   type MenageriePet,
   type MenagerieStorageState,
+  type PetCraving,
+  type TalentRibbonId,
+  type TreatId,
   type TrickId,
 } from './types';
 import {
@@ -41,6 +54,7 @@ import { FindEggModal } from './components/FindEggModal';
 import { NamePetModal } from './components/NamePetModal';
 import { MemoryBookModal } from './components/MemoryBookModal';
 import { TricksDrawer } from './components/TricksDrawer';
+import { ForageModal } from './components/ForageModal';
 
 interface FloatingParticle {
   id: number;
@@ -51,8 +65,8 @@ interface FloatingParticle {
 
 interface BubbleTarget {
   id: number;
-  x: number; // %
-  y: number; // %
+  x: number;
+  y: number;
   size: number;
   popped: boolean;
 }
@@ -78,6 +92,8 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
   );
   const [showFindEgg, setShowFindEgg] = useState(false);
   const [showMemoryBook, setShowMemoryBook] = useState(false);
+  const [showForage, setShowForage] = useState(false);
+  const [showPantry, setShowPantry] = useState(false);
   const [showTricks, setShowTricks] = useState(false);
   const [namingTarget, setNamingTarget] = useState<{
     petId: string;
@@ -86,9 +102,9 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
 
   const [animClass, setAnimClass] = useState<string>('');
   const [tempMood, setTempMood] = useState<PetMoodVisual | null>(null);
-  const [propOverlay, setPropOverlay] = useState<'treat' | 'water' | null>(null);
+  const [propOverlay, setPropOverlay] = useState<string | null>(null);
   const [statusMessage, setStatusMessage] = useState<string>(
-    'Tap your friend anytime for gentle pets!'
+    'Match your pet’s Thought-Bubble Craving for 3× Bond, forage treats in the clover, then take a Starlight Nap!'
   );
   const [particles, setParticles] = useState<FloatingParticle[]>([]);
   const [playGame, setPlayGame] = useState<ActivePlayGame>(null);
@@ -116,12 +132,15 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
   }, [store.activePets, store.selectedPetId]);
 
   const spawnParticles = useCallback((emojis: string[], count = 5) => {
-    const created: FloatingParticle[] = Array.from({ length: count }, (_, i) => ({
-      id: particleIdRef.current++,
-      emoji: emojis[i % emojis.length],
-      leftPct: 30 + Math.random() * 40,
-      topPct: 26 + Math.random() * 28,
-    }));
+    const created: FloatingParticle[] = Array.from(
+      { length: count },
+      (_, i) => ({
+        id: particleIdRef.current++,
+        emoji: emojis[i % emojis.length],
+        leftPct: 30 + Math.random() * 40,
+        topPct: 26 + Math.random() * 28,
+      })
+    );
     setParticles((prev) => [...prev, ...created]);
     const ids = new Set(created.map((p) => p.id));
     window.setTimeout(() => {
@@ -134,13 +153,12 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
       css: string,
       mood: PetMoodVisual | null,
       durationMs = 950,
-      prop: 'treat' | 'water' | null = null
+      prop: string | null = null
     ) => {
       if (animTimerRef.current) window.clearTimeout(animTimerRef.current);
       setAnimClass('');
       setTempMood(mood);
       setPropOverlay(prop);
-      // Force re-trigger on next frame if the same trick is clicked twice
       window.requestAnimationFrame(() => {
         setAnimClass(css);
       });
@@ -157,40 +175,76 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
     (petId: string, updater: (pet: MenageriePet) => MenageriePet) => {
       setStore((prev) => ({
         ...prev,
-        activePets: prev.activePets.map((p) => (p.id === petId ? updater(p) : p)),
+        activePets: prev.activePets.map((p) =>
+          p.id === petId ? updater(p) : p
+        ),
       }));
     },
     []
   );
 
-  const addBondAndMessage = useCallback(
+  /**
+   * Spends 1 Action Paw, checks Thought-Bubble Craving match (3x Bond!),
+   * updates care affinity, and assigns a care-shaped Adult Keepsake on reaching Adult!
+   */
+  const spendPawAndReward = useCallback(
     (
       pet: MenageriePet,
-      deltaBond: number,
-      baseMessage: string,
+      actionType: PetCraving,
+      affinityKey: keyof CareAffinity,
+      bonusBond: number,
+      messagePrefix: string,
       carePatch?: Partial<MenageriePet['care']>,
-      extraTricks?: TrickId[]
+      extraPatch?: Partial<MenageriePet>
     ) => {
-      const nextBond = pet.bond + deltaBond;
+      const matchedCraving = pet.craving === actionType;
+      const baseGain = matchedCraving ? 36 : 12;
+      const totalGain = baseGain + bonusBond;
+      const nextBond = pet.bond + totalGain;
       const nextStage = computeGrowthStage(pet.stage, nextBond);
       const grewUp = nextStage !== pet.stage;
+
+      const nextAffinity: CareAffinity = {
+        ...pet.affinity,
+        [affinityKey]: pet.affinity[affinityKey] + (matchedCraving ? 2 : 1),
+      };
+      const nextKeepsake =
+        nextStage === 'adult' && !pet.keepsake
+          ? resolveAdultKeepsake(nextAffinity)
+          : pet.keepsake;
+
+      const nextCare = { ...pet.care, ...(carePatch ?? {}) };
+      const nextPaws = Math.max(0, pet.pawsLeft - 1);
 
       updatePet(pet.id, (prev) => ({
         ...prev,
         bond: nextBond,
         stage: nextStage,
-        care: { ...prev.care, ...(carePatch ?? {}) },
-        tricks: extraTricks ?? prev.tricks,
+        pawsLeft: nextPaws,
+        craving: rollNextCraving(nextCare, prev.craving),
+        affinity: nextAffinity,
+        keepsake: nextKeepsake,
+        care: nextCare,
         interactionsCount: prev.interactionsCount + 1,
+        ...(extraPatch ?? {}),
       }));
 
-      if (grewUp) {
+      if (grewUp && nextStage === 'adult' && nextKeepsake) {
+        spawnParticles(['🌟', '✨', '💛', '🎀'], 8);
+        setStatusMessage(
+          `🌟 ${pet.name} grew into an Adult and earned the "${KEEPSAKE_META[nextKeepsake].label}" (${KEEPSAKE_META[nextKeepsake].styleNote})!`
+        );
+      } else if (grewUp) {
         spawnParticles(['🌟', '✨', '💛', '🌿'], 7);
         setStatusMessage(
           `✨ Wonderful! ${pet.name} grew into a happy ${STAGE_LABEL[nextStage]}!`
         );
       } else {
-        setStatusMessage(baseMessage);
+        setStatusMessage(
+          `${messagePrefix} (+${totalGain} Bond${
+            matchedCraving ? ' · Craving Matched 3×!' : ''
+          })`
+        );
       }
     },
     [spawnParticles, updatePet]
@@ -225,6 +279,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
 
       setShowFindEgg(false);
       setPlayGame(null);
+      setShowPantry(false);
       setShowTricks(false);
       setStatusMessage(
         'You found a warm patterned egg in the clover! Tap it gently 3 times to hatch.'
@@ -233,18 +288,9 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
     []
   );
 
-  const handleSelectPet = useCallback((petId: string) => {
-    setStore((prev) => ({ ...prev, selectedPetId: petId }));
-    setPlayGame(null);
-    setAnimClass('');
-    setTempMood(null);
-    setPropOverlay(null);
-  }, []);
-
   const handleTapPet = useCallback(() => {
     if (!activePet || playGame) return;
 
-    // Egg tapping flow
     if (activePet.stage === 'egg') {
       const nextTaps = activePet.eggTaps + 1;
       if (nextTaps >= EGG_HATCH_TAPS) {
@@ -252,16 +298,15 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
           ...prev,
           eggTaps: EGG_HATCH_TAPS,
           stage: 'baby',
+          pawsLeft: MAX_DAILY_PAWS,
+          craving: 'treat',
         }));
         spawnParticles(['✨', '💛', '🌸', '🌟'], 8);
         triggerAnimation('pm-trick-hop', 'happy', 900);
         setNamingTarget({ petId: activePet.id, isNewHatch: true });
         setStatusMessage('Your cozy egg hatched!');
       } else {
-        updatePet(activePet.id, (prev) => ({
-          ...prev,
-          eggTaps: nextTaps,
-        }));
+        updatePet(activePet.id, (prev) => ({ ...prev, eggTaps: nextTaps }));
         spawnParticles(['✨', '💛'], 3);
         triggerAnimation('pm-egg-wobble', null, 550);
         setStatusMessage(
@@ -273,81 +318,160 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
       return;
     }
 
-    // Wake up if napping
     if (activePet.care.asleep) {
-      triggerAnimation('pm-wiggle', 'happy', 800);
-      spawnParticles(['☀️', '✨', '💛'], 4);
-      addBondAndMessage(
-        activePet,
-        10,
-        `${activePet.name} stretched and woke up refreshed!`,
-        { asleep: false, fed: false, watered: false, played: false }
+      setStatusMessage(
+        'Tap “Wake to Morning Sun” below to start a brand-new Sanctuary Day!'
       );
       return;
     }
 
-    // Petting for happy wiggle
     triggerAnimation('pm-wiggle', 'happy', 750);
     spawnParticles(['💛', '💕', '✨'], 4);
-    addBondAndMessage(
+
+    if (activePet.pawsLeft <= 0) {
+      setStatusMessage(
+        `${activePet.name} purred sleepily — out of Action Paws today! Tap “Starlight Nap” to rest until morning.`
+      );
+      return;
+    }
+
+    spendPawAndReward(
       activePet,
-      6,
-      `${activePet.name} wiggled happily from your gentle pets!`
+      'cuddle',
+      'cuddler',
+      0,
+      `${activePet.name} leaned into your gentle cuddles!`
     );
   }, [
     activePet,
-    addBondAndMessage,
     playGame,
     spawnParticles,
+    spendPawAndReward,
     triggerAnimation,
     updatePet,
   ]);
 
-  const handleFeed = useCallback(() => {
-    if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) return;
-    setPlayGame(null);
-    const treat = SPECIES_META[activePet.species].favoriteTreat;
-    triggerAnimation('pm-trick-hop', 'eating', 1050, 'treat');
-    spawnParticles(['💕', '🍪', '💛'], 5);
-    addBondAndMessage(
+  const handleFeedTreat = useCallback(
+    (treatId: TreatId) => {
+      if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) {
+        return;
+      }
+      if (activePet.care.fed) {
+        triggerAnimation('pm-wiggle', 'happy', 600);
+        setStatusMessage(
+          `${activePet.name}’s tummy is already full today! Try another activity or take a Starlight Nap.`
+        );
+        return;
+      }
+      if (activePet.pawsLeft <= 0) {
+        setStatusMessage(
+          `${activePet.name} is ready for a Starlight Nap before breakfast!`
+        );
+        return;
+      }
+      if ((store.pantry[treatId] ?? 0) <= 0) {
+        setStatusMessage(
+          `Out of ${TREAT_META[treatId].name}! Forage in the Meadow Clover to gather more.`
+        );
+        return;
+      }
+
+      const isFav = SPECIES_META[activePet.species].favoriteTreatId === treatId;
+      setStore((prev) => ({
+        ...prev,
+        pantry: {
+          ...prev.pantry,
+          [treatId]: Math.max(0, prev.pantry[treatId] - 1),
+        },
+      }));
+
+      setShowPantry(false);
+      triggerAnimation(
+        'pm-trick-hop',
+        'eating',
+        1050,
+        TREAT_META[treatId].emoji
+      );
+      spawnParticles(['💕', TREAT_META[treatId].emoji, '💛'], 6);
+
+      spendPawAndReward(
+        activePet,
+        'treat',
+        'foodie',
+        isFav ? 15 : 0,
+        isFav
+          ? `🎉 Favorite Treat! ${activePet.name} ADORES ${TREAT_META[treatId].name}!`
+          : `${activePet.name} happily munched a ${TREAT_META[treatId].name}!`,
+        { fed: true },
+        isFav ? { discoveredFavoriteTreat: true } : undefined
+      );
+    },
+    [
       activePet,
-      14,
-      `${activePet.name} happily munched a ${treat}! (+14 Bond)`,
-      { fed: true, played: false }
-    );
-  }, [activePet, addBondAndMessage, spawnParticles, triggerAnimation]);
+      spawnParticles,
+      spendPawAndReward,
+      store.pantry,
+      triggerAnimation,
+    ]
+  );
 
   const handleWater = useCallback(() => {
-    if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) return;
+    if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) {
+      return;
+    }
+    if (activePet.care.watered) {
+      setStatusMessage(
+        `${activePet.name} is already cool and refreshed today!`
+      );
+      return;
+    }
+    if (activePet.pawsLeft <= 0) {
+      setStatusMessage(
+        `${activePet.name} is out of Action Paws today — tap Starlight Nap to rest!`
+      );
+      return;
+    }
     setPlayGame(null);
-    triggerAnimation('pm-wiggle', 'drinking', 1000, 'water');
+    setShowPantry(false);
+    triggerAnimation('pm-wiggle', 'drinking', 1000, '💧');
     spawnParticles(['💧', '✨', '💙'], 5);
-    addBondAndMessage(
+    spendPawAndReward(
       activePet,
-      12,
-      `${activePet.name} sipped cool spring water and feels refreshed! (+12 Bond)`,
+      'water',
+      'cuddler',
+      0,
+      `${activePet.name} sipped cool spring water!`,
       { watered: true }
     );
-  }, [activePet, addBondAndMessage, spawnParticles, triggerAnimation]);
+  }, [activePet, spawnParticles, spendPawAndReward, triggerAnimation]);
 
   const handleStartPlay = useCallback(() => {
-    if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) return;
+    if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) {
+      return;
+    }
+    if (activePet.pawsLeft <= 0) {
+      setStatusMessage(
+        `${activePet.name} is sleepy from a full day! Tap Starlight Nap to wake up energized.`
+      );
+      return;
+    }
     setShowTricks(false);
+    setShowPantry(false);
     const useBubbles = playToggle % 2 === 0;
     setPlayToggle((n) => n + 1);
 
     if (useBubbles) {
-      const bubbles: BubbleTarget[] = [
-        { id: 1, x: 18, y: 26, size: 54, popped: false },
-        { id: 2, x: 76, y: 24, size: 58, popped: false },
-        { id: 3, x: 30, y: 54, size: 50, popped: false },
-        { id: 4, x: 68, y: 56, size: 52, popped: false },
-        { id: 5, x: 50, y: 18, size: 56, popped: false },
-      ];
-      setPlayGame({ kind: 'bubbles', bubbles });
-      setStatusMessage(
-        `Pop all 5 meadow bubbles with ${activePet.name}!`
-      );
+      setPlayGame({
+        kind: 'bubbles',
+        bubbles: [
+          { id: 1, x: 18, y: 26, size: 54, popped: false },
+          { id: 2, x: 76, y: 24, size: 58, popped: false },
+          { id: 3, x: 30, y: 54, size: 50, popped: false },
+          { id: 4, x: 68, y: 56, size: 52, popped: false },
+          { id: 5, x: 50, y: 18, size: 56, popped: false },
+        ],
+      });
+      setStatusMessage(`Pop all 5 meadow bubbles with ${activePet.name}!`);
     } else {
       setPlayGame({
         kind: 'ball',
@@ -358,7 +482,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
         petOffsetX: 0,
       });
       setStatusMessage(
-        `Tap anywhere on the sunlit meadow to toss the ball for ${activePet.name}!`
+        `Tap anywhere on the meadow grass 3 times to toss the ball for ${activePet.name}!`
       );
     }
   }, [activePet, playToggle]);
@@ -368,13 +492,15 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
     setPlayGame(null);
     triggerAnimation('pm-trick-hop', 'happy', 950);
     spawnParticles(['🌟', '💛', '✨', '🌿'], 6);
-    addBondAndMessage(
+    spendPawAndReward(
       activePet,
-      22,
-      `What a joyful playtime! ${activePet.name} is beaming and content. (+22 Bond)`,
-      { played: true, fed: false, watered: false }
+      'play',
+      'playful',
+      6,
+      `What a joyful playtime with ${activePet.name}!`,
+      { played: true }
     );
-  }, [activePet, addBondAndMessage, spawnParticles, triggerAnimation]);
+  }, [activePet, spawnParticles, spendPawAndReward, triggerAnimation]);
 
   const handlePopBubble = useCallback(
     (bubbleId: number) => {
@@ -385,8 +511,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
       triggerAnimation('pm-trick-hop', 'happy', 550);
       spawnParticles(['🫧', '✨'], 3);
 
-      const allPopped = nextBubbles.every((b) => b.popped);
-      if (allPopped) {
+      if (nextBubbles.every((b) => b.popped)) {
         finishPlaySession();
       } else {
         setPlayGame({ kind: 'bubbles', bubbles: nextBubbles });
@@ -413,88 +538,150 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
       triggerAnimation('pm-trick-hop', 'happy', 650);
       spawnParticles(['⚽', '✨'], 3);
 
+      setPlayGame({
+        ...playGame,
+        catches: nextCatches,
+        ballX: xPct,
+        ballY: yPct,
+        petOffsetX: offsetPx,
+      });
+
       if (nextCatches >= playGame.targetCatches) {
-        setPlayGame({
-          ...playGame,
-          catches: nextCatches,
-          ballX: xPct,
-          ballY: yPct,
-          petOffsetX: offsetPx,
-        });
         window.setTimeout(() => {
           finishPlaySession();
-        }, 550);
-      } else {
-        setPlayGame({
-          ...playGame,
-          catches: nextCatches,
-          ballX: xPct,
-          ballY: yPct,
-          petOffsetX: offsetPx,
-        });
+        }, 520);
       }
     },
     [finishPlaySession, playGame, spawnParticles, triggerAnimation]
   );
 
-  const handlePerformOrTeachTrick = useCallback(
+  const handleAnimateTrickStep = useCallback(
     (trick: TrickId) => {
+      const meta = TRICK_META[trick];
+      triggerAnimation(meta.cssClass, 'happy', 700);
+      spawnParticles([meta.sparkle], 2);
+    },
+    [spawnParticles, triggerAnimation]
+  );
+
+  const handleCompleteTrickRoutine = useCallback(
+    (learnedNewTrick?: TrickId, earnedRibbon?: TalentRibbonId) => {
       if (!activePet || activePet.stage === 'egg' || activePet.care.asleep) {
         return;
       }
-      const meta = TRICK_META[trick];
-      const alreadyLearned = activePet.tricks.includes(trick);
-      const nextTricks = alreadyLearned
-        ? activePet.tricks
-        : [...activePet.tricks, trick];
+      const nextTricks =
+        learnedNewTrick && !activePet.tricks.includes(learnedNewTrick)
+          ? [...activePet.tricks, learnedNewTrick]
+          : activePet.tricks;
+      const nextRibbons =
+        earnedRibbon && !activePet.ribbons.includes(earnedRibbon)
+          ? [...activePet.ribbons, earnedRibbon]
+          : activePet.ribbons;
 
-      triggerAnimation(meta.cssClass, 'happy', 1050);
-      spawnParticles([meta.sparkle, '✨', '💛'], 5);
+      spawnParticles(['🌟', '✨', '🏅'], 7);
 
-      if (alreadyLearned) {
-        addBondAndMessage(
-          activePet,
-          8,
-          `${activePet.name} ${meta.verb} (+8 Bond)`,
-          undefined,
-          nextTricks
-        );
-      } else {
-        addBondAndMessage(
-          activePet,
-          18,
-          `🎉 ${activePet.name} learned "${meta.label}" and ${meta.verb} (+18 Bond)`,
-          undefined,
-          nextTricks
-        );
+      if (activePet.pawsLeft <= 0) {
+        updatePet(activePet.id, (prev) => ({
+          ...prev,
+          tricks: nextTricks,
+          ribbons: nextRibbons,
+        }));
+        return;
       }
+
+      const msg = earnedRibbon
+        ? `🏅 ${activePet.name} won the ${RIBBON_META[earnedRibbon].label}!`
+        : learnedNewTrick
+          ? `🎉 ${activePet.name} mastered "${TRICK_META[learnedNewTrick].label}"!`
+          : `${activePet.name} nailed the trick performance!`;
+
+      spendPawAndReward(
+        activePet,
+        'trick',
+        'acrobat',
+        earnedRibbon ? 18 : learnedNewTrick ? 10 : 0,
+        msg,
+        undefined,
+        { tricks: nextTricks, ribbons: nextRibbons }
+      );
     },
-    [activePet, addBondAndMessage, spawnParticles, triggerAnimation]
+    [activePet, spawnParticles, spendPawAndReward, updatePet]
   );
 
-  const handleToggleSleep = useCallback(() => {
+  // Starlight Nap / Wake to Next Sanctuary Day
+  const handleToggleSanctuarySleep = useCallback(() => {
     if (!activePet || activePet.stage === 'egg') return;
     setPlayGame(null);
-    if (activePet.care.asleep) {
+    setShowPantry(false);
+    setShowTricks(false);
+
+    const anyAsleep = store.activePets.some(
+      (p) => p.stage !== 'egg' && p.care.asleep
+    );
+
+    if (anyAsleep) {
+      // Wake ALL pets into a fresh Sanctuary Morning with 3 Paws, fresh cravings, and 1 Forage!
+      setStore((prev) => ({
+        ...prev,
+        sanctuaryDay: prev.sanctuaryDay + 1,
+        foragesLeftToday: 1,
+        activePets: prev.activePets.map((p) => {
+          if (p.stage === 'egg') return p;
+          const freshCare = {
+            fed: false,
+            watered: false,
+            played: false,
+            asleep: false,
+          };
+          return {
+            ...p,
+            pawsLeft: MAX_DAILY_PAWS,
+            craving: rollNextCraving(freshCare, p.craving),
+            care: freshCare,
+          };
+        }),
+      }));
       triggerAnimation('pm-wiggle', 'happy', 850);
-      spawnParticles(['☀️', '✨', '💛'], 4);
-      addBondAndMessage(
-        activePet,
-        10,
-        `Good morning! ${activePet.name} woke up cozy and refreshed! (+10 Bond)`,
-        { asleep: false, fed: false, watered: false, played: false }
+      spawnParticles(['☀️', '✨', '💛'], 5);
+      setStatusMessage(
+        `Good morning, Day ${store.sanctuaryDay + 1}! Every pet has 3 fresh Action Paws and a new meadow foraging stroll awaits!`
       );
     } else {
-      setShowTricks(false);
-      updatePet(activePet.id, (prev) => ({
+      // Tuck all hatched pets in under the stars
+      setStore((prev) => ({
         ...prev,
-        care: { ...prev.care, asleep: true },
+        activePets: prev.activePets.map((p) =>
+          p.stage === 'egg'
+            ? p
+            : { ...p, care: { ...p.care, asleep: true } }
+        ),
       }));
       setStatusMessage(
-        `${activePet.name} curled up for a peaceful nap under the stars.`
+        'Starlight settles over the meadow… Tap “Wake to Morning Sun” whenever you’re ready for a fresh day!'
       );
     }
-  }, [activePet, addBondAndMessage, spawnParticles, triggerAnimation, updatePet]);
+  }, [activePet, spawnParticles, store.activePets, store.sanctuaryDay, triggerAnimation]);
+
+  const handleFinishForage = useCallback(
+    (found: Record<TreatId, number>) => {
+      const count = Object.values(found).reduce((a, b) => a + b, 0);
+      setStore((prev) => ({
+        ...prev,
+        foragesLeftToday: Math.max(0, prev.foragesLeftToday - 1),
+        pantry: {
+          banana: prev.pantry.banana + found.banana,
+          berry: prev.pantry.berry + found.berry,
+          clover: prev.pantry.clover + found.clover,
+          acorn: prev.pantry.acorn + found.acorn,
+        },
+      }));
+      setShowForage(false);
+      setStatusMessage(
+        `🍀 Gathered ${count} meadow treats into your Pantry Jar!`
+      );
+    },
+    []
+  );
 
   const handleSaveName = useCallback(
     (newName: string) => {
@@ -516,6 +703,10 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
     : tempMood ?? 'idle';
 
   const growth = activePet ? getGrowthProgress(activePet) : null;
+  const totalPantryTreats = Object.values(store.pantry).reduce(
+    (a, b) => a + b,
+    0
+  );
 
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col px-4 pb-12 pt-4 sm:px-6">
@@ -532,11 +723,16 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
           </button>
 
           <div>
-            <h2 className="font-serif text-xl font-bold text-ink sm:text-2xl">
-              Pocket Menagerie
-            </h2>
+            <div className="flex items-center gap-2">
+              <h2 className="font-serif text-xl font-bold text-ink sm:text-2xl">
+                Pocket Menagerie
+              </h2>
+              <span className="rounded-full bg-meadow-soft px-2.5 py-0.5 text-xs font-extrabold text-meadow">
+                Day {store.sanctuaryDay}
+              </span>
+            </div>
             <p className="text-xs text-ink-muted">
-              Zero timers · Zero guilt · Always happy to see you
+              Match Cravings for 3× Bond · Forage treats · Earn Talent Ribbons
             </p>
           </div>
         </div>
@@ -544,25 +740,34 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
+            disabled={store.foragesLeftToday <= 0}
+            onClick={() => setShowForage(true)}
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-2xl border border-amber-honey/45 bg-amber-soft px-3.5 py-2 text-xs font-bold text-ink shadow-2xs transition hover:bg-amber-glow/55 disabled:opacity-45 sm:text-sm"
+          >
+            <Trees className="h-4 w-4 text-meadow" />
+            <span>
+              {store.foragesLeftToday > 0
+                ? 'Forage Clover (1)'
+                : `Pantry (${totalPantryTreats})`}
+            </span>
+          </button>
+
+          <button
+            type="button"
             onClick={() => setShowMemoryBook(true)}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-2xl border border-oak bg-card px-3.5 py-2 text-sm font-bold text-ink transition hover:border-meadow/50 hover:bg-meadow-soft/45"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-2xl border border-oak bg-card px-3.5 py-2 text-xs font-bold text-ink transition hover:border-meadow/50 hover:bg-meadow-soft/45 sm:text-sm"
           >
             <BookHeart className="h-4 w-4 text-meadow" />
-            <span>Meadow Book</span>
-            {store.memoryBook.length > 0 && (
-              <span className="rounded-full bg-meadow-soft px-2 py-0.5 text-xs font-extrabold text-meadow">
-                {store.memoryBook.length}
-              </span>
-            )}
+            <span>Book ({store.memoryBook.length})</span>
           </button>
 
           <button
             type="button"
             onClick={() => setShowFindEgg(true)}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-2xl bg-meadow px-4 py-2 text-sm font-bold text-white shadow-xs transition hover:bg-meadow-hover active:scale-[0.98]"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-2xl bg-meadow px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-meadow-hover active:scale-[0.98] sm:text-sm"
           >
             <Egg className="h-4 w-4" />
-            <span>Find an Egg</span>
+            <span>Find Egg</span>
           </button>
         </div>
       </div>
@@ -590,7 +795,11 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
             <button
               key={pet.id}
               type="button"
-              onClick={() => handleSelectPet(pet.id)}
+              onClick={() => {
+                setStore((prev) => ({ ...prev, selectedPetId: pet.id }));
+                setPlayGame(null);
+                setShowPantry(false);
+              }}
               className={`flex min-h-[74px] items-center gap-2 rounded-2xl border px-2.5 py-2 text-left transition active:scale-[0.98] sm:gap-3 sm:px-3.5 ${
                 isSelected
                   ? 'border-meadow bg-meadow-soft/80 shadow-xs ring-2 ring-meadow/25'
@@ -602,6 +811,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 stage={pet.stage}
                 palette={pet.palette}
                 pattern={pet.pattern}
+                keepsake={pet.keepsake}
                 eggTaps={pet.eggTaps}
                 mood={pet.care.asleep ? 'sleeping' : 'idle'}
                 animated={false}
@@ -612,14 +822,18 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                   <span className="truncate font-serif text-sm font-bold text-ink sm:text-base">
                     {pet.name}
                   </span>
-                  {pet.care.asleep && pet.stage !== 'egg' && (
-                    <Moon className="h-3.5 w-3.5 shrink-0 text-indigo-ink" />
+                  {pet.ribbons.length > 0 && (
+                    <span className="text-xs">
+                      {RIBBON_META[pet.ribbons[pet.ribbons.length - 1]].emoji}
+                    </span>
                   )}
                 </div>
                 <div className="truncate text-[11px] font-semibold text-ink-muted">
                   {pet.stage === 'egg'
                     ? 'Egg · Tap to hatch'
-                    : `${STAGE_LABEL[pet.stage]} ${SPECIES_META[pet.species].name}`}
+                    : pet.care.asleep
+                      ? 'Starlight Nap 💤'
+                      : `${pet.pawsLeft}/${MAX_DAILY_PAWS} Paws · ${CRAVING_META[pet.craving].emoji}`}
                 </div>
               </div>
             </button>
@@ -627,7 +841,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
         })}
       </div>
 
-      {/* Main Meadow Stage OR Empty Welcome Clearing */}
+      {/* Main Meadow Stage */}
       {!activePet ? (
         <section className="flex flex-col items-center justify-center rounded-3xl border border-oak bg-gradient-to-b from-[#DCEEF4] via-[#ECF6E8] to-[#C6DEB8] px-6 py-12 text-center shadow-sm">
           <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-card/90 text-meadow shadow-sm">
@@ -637,9 +851,10 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
             Welcome to Your Sunlit Meadow
           </h3>
           <p className="mt-2 max-w-lg text-sm leading-relaxed text-ink-muted">
-            Discover up to 3 adorable hybrid critters—Monkey-Ducks, Kitty-Saurs,
-            Sheep-Aroos, and Pony-Foxes—each with unique cozy colors and coat
-            patterns. They never get sick or sad while you&apos;re away.
+            Discover up to 3 hybrid critters, forage clover treats to discover
+            their secret favorites, teach Simon-Says rhythm tricks for Talent
+            Ribbons, and shape their Adult Keepsakes—all with zero real-time
+            decay.
           </p>
           <button
             type="button"
@@ -652,7 +867,6 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
         </section>
       ) : (
         <div className="flex flex-col gap-4">
-          {/* Interactive Sunlit Meadow / Starry Cozy Nap Habitat */}
           <section
             className={`relative overflow-hidden rounded-3xl border border-oak shadow-sm transition-colors duration-700 ${
               isAsleep
@@ -660,7 +874,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 : 'bg-gradient-to-b from-[#D4EBF4] via-[#E9F5E3] to-[#BCD7AA]'
             }`}
           >
-            {/* Sky & Hills SVG Scenery */}
+            {/* Sky & Hills Scenery */}
             <svg
               viewBox="0 0 800 360"
               fill="none"
@@ -671,7 +885,6 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
             >
               {isAsleep ? (
                 <>
-                  {/* Crescent Moon & Twinkling Stars */}
                   <circle cx="690" cy="64" r="24" fill="#F9E5A5" />
                   <circle cx="700" cy="58" r="20" fill="#23314D" />
                   {[
@@ -681,64 +894,22 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                     [410, 44],
                     [532, 62],
                     [615, 36],
-                    [742, 110],
-                    [130, 112],
                   ].map(([sx, sy], i) => (
-                    <circle
-                      key={i}
-                      cx={sx}
-                      cy={sy}
-                      r={i % 2 === 0 ? 2.5 : 1.8}
-                      fill="#FFF8DF"
-                      opacity="0.85"
-                    />
+                    <circle key={i} cx={sx} cy={sy} r="2.2" fill="#FFF8DF" />
                   ))}
-                  <path
-                    d="M0 245 Q220 205 430 236 T800 226 L800 360 L0 360 Z"
-                    fill="#344C42"
-                  />
-                  <path
-                    d="M0 278 Q280 250 540 274 T800 264 L800 360 L0 360 Z"
-                    fill="#2B4037"
-                  />
+                  <path d="M0 245 Q220 205 430 236 T800 226 L800 360 L0 360 Z" fill="#344C42" />
+                  <path d="M0 278 Q280 250 540 274 T800 264 L800 360 L0 360 Z" fill="#2B4037" />
                 </>
               ) : (
                 <>
-                  {/* Warm Sun & Fluffy Clouds */}
                   <circle cx="704" cy="58" r="30" fill="#FDE59B" opacity="0.92" />
-                  <circle cx="704" cy="58" r="44" fill="#FDE59B" opacity="0.25" />
                   <g fill="#FFFDF8" opacity="0.85">
                     <ellipse cx="145" cy="56" rx="46" ry="16" />
                     <ellipse cx="172" cy="48" rx="30" ry="15" />
                     <ellipse cx="475" cy="70" rx="38" ry="13" />
-                    <ellipse cx="496" cy="63" rx="24" ry="12" />
                   </g>
-                  {/* Rolling Meadow Hills */}
-                  <path
-                    d="M0 242 Q210 198 430 232 T800 220 L800 360 L0 360 Z"
-                    fill="#B2D19E"
-                  />
-                  <path
-                    d="M0 274 Q260 245 530 272 T800 262 L800 360 L0 360 Z"
-                    fill="#95BC7E"
-                  />
-                  {/* Tiny Meadow Wildflowers */}
-                  {[
-                    [96, 294, '#FFFDF8'],
-                    [152, 312, '#F7D774'],
-                    [652, 298, '#FFFDF8'],
-                    [712, 316, '#F4C5C1'],
-                    [232, 304, '#FFFDF8'],
-                  ].map(([fx, fy, col], i) => (
-                    <circle
-                      key={i}
-                      cx={fx as number}
-                      cy={fy as number}
-                      r="4"
-                      fill={col as string}
-                      opacity="0.9"
-                    />
-                  ))}
+                  <path d="M0 242 Q210 198 430 232 T800 220 L800 360 L0 360 Z" fill="#B2D19E" />
+                  <path d="M0 274 Q260 245 530 272 T800 262 L800 360 L0 360 Z" fill="#95BC7E" />
                 </>
               )}
             </svg>
@@ -749,7 +920,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 className={`inline-flex items-center gap-2 rounded-2xl px-3.5 py-2 backdrop-blur-sm ${
                   isAsleep
                     ? 'bg-ink/35 text-white'
-                    : 'bg-card/85 text-ink shadow-2xs'
+                    : 'bg-card/88 text-ink shadow-2xs'
                 }`}
               >
                 <span className="font-serif text-lg font-bold">
@@ -787,37 +958,39 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 </span>
               </div>
 
-              {/* Coat Color & Pattern Tag */}
-              <div
-                className={`inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-bold backdrop-blur-sm ${
-                  isAsleep
-                    ? 'bg-ink/35 text-white/90'
-                    : 'bg-card/85 text-ink-muted shadow-2xs'
-                }`}
-              >
-                <span
-                  className="h-3 w-3 rounded-full border border-ink/25"
-                  style={{ backgroundColor: activePet.palette.primary }}
-                />
-                <span
-                  className="h-3 w-3 rounded-full border border-ink/25"
-                  style={{ backgroundColor: activePet.palette.secondary }}
-                />
-                <span>
-                  {activePet.palette.name} ·{' '}
-                  {PATTERN_META[activePet.pattern].label}
-                </span>
-              </div>
+              {/* Daily Action Paws Meter */}
+              {activePet.stage !== 'egg' && (
+                <div
+                  className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-extrabold backdrop-blur-sm ${
+                    isAsleep
+                      ? 'bg-ink/35 text-white'
+                      : 'bg-card/88 text-ink shadow-2xs'
+                  }`}
+                >
+                  <span>Action Paws:</span>
+                  <span className="flex items-center gap-1">
+                    {Array.from({ length: MAX_DAILY_PAWS }, (_, i) => (
+                      <span
+                        key={i}
+                        className={
+                          i < activePet.pawsLeft ? 'opacity-100' : 'opacity-25'
+                        }
+                      >
+                        🐾
+                      </span>
+                    ))}
+                  </span>
+                </div>
+              )}
             </div>
 
             {/* Interactive Play & Pet Stage */}
             <div
               onClick={playGame?.kind === 'ball' ? handleTossBall : undefined}
-              className={`relative z-10 flex min-h-[290px] sm:min-h-[320px] flex-col items-center justify-end px-4 pb-6 pt-4 ${
+              className={`relative z-10 flex min-h-[295px] sm:min-h-[320px] flex-col items-center justify-end px-4 pb-6 pt-4 ${
                 playGame?.kind === 'ball' ? 'cursor-crosshair' : ''
               }`}
             >
-              {/* Floating Reaction Particles */}
               {particles.map((p) => (
                 <span
                   key={p.id}
@@ -829,7 +1002,20 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 </span>
               ))}
 
-              {/* Mini-Game 1: Meadow Bubbles */}
+              {/* Thought-Bubble Mood Craving */}
+              {activePet.stage !== 'egg' &&
+                !isAsleep &&
+                !playGame &&
+                activePet.pawsLeft > 0 && (
+                  <div className="animate-fade-up mb-1 inline-flex items-center gap-2 rounded-full border-2 border-amber-honey/60 bg-card/95 px-4 py-1.5 text-xs font-extrabold text-ink shadow-sm">
+                    <span>{CRAVING_META[activePet.craving].emoji}</span>
+                    <span>{CRAVING_META[activePet.craving].label}</span>
+                    <span className="rounded-full bg-amber-soft px-2 py-0.5 text-[10px] text-amber-honey">
+                      3× Bond
+                    </span>
+                  </div>
+                )}
+
               {playGame?.kind === 'bubbles' && (
                 <div className="pointer-events-none absolute inset-0 z-20">
                   {playGame.bubbles.map(
@@ -850,15 +1036,12 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                           }}
                           aria-label="Pop meadow bubble"
                           className="pm-breathe pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white/90 bg-gradient-to-br from-white/80 via-[#C8ECFF]/65 to-[#EBD8FF]/70 shadow-md transition hover:scale-110 active:scale-90"
-                        >
-                          <span className="absolute left-2.5 top-2 h-2.5 w-2.5 rounded-full bg-white/90" />
-                        </button>
+                        />
                       )
                   )}
                 </div>
               )}
 
-              {/* Mini-Game 2: Meadow Ball Toss */}
               {playGame?.kind === 'ball' && (
                 <div
                   aria-hidden="true"
@@ -866,37 +1049,10 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                     left: `${playGame.ballX}%`,
                     top: `${playGame.ballY}%`,
                   }}
-                  className="pointer-events-none absolute z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-ink/30 bg-gradient-to-br from-[#FDE28A] to-[#E28A3B] text-lg shadow-md transition-all duration-300"
-                >
-                  <span className="h-3 w-3 rounded-full bg-white/60" />
-                </div>
+                  className="pointer-events-none absolute z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-ink/30 bg-gradient-to-br from-[#FDE28A] to-[#E28A3B] shadow-md transition-all duration-300"
+                />
               )}
 
-              {/* Play Mini-Game Banner & Early Exit */}
-              {playGame && (
-                <div className="absolute top-2 z-30 flex items-center gap-3 rounded-full border border-amber-honey/45 bg-card/95 px-4 py-1.5 text-xs font-bold text-ink shadow-sm">
-                  <Sparkles className="h-3.5 w-3.5 text-amber-honey" />
-                  <span>
-                    {playGame.kind === 'bubbles'
-                      ? `Pop the bubbles! (${
-                          playGame.bubbles.filter((b) => b.popped).length
-                        }/${playGame.bubbles.length})`
-                      : `Tap the meadow to toss the ball! (${playGame.catches}/${playGame.targetCatches})`}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      finishPlaySession();
-                    }}
-                    className="rounded-full bg-meadow-soft px-2 py-0.5 text-[11px] font-bold text-meadow hover:bg-meadow hover:text-white"
-                  >
-                    Done
-                  </button>
-                </div>
-              )}
-
-              {/* Pet Centerpiece with Live CSS Trick & Care Animations */}
               <div
                 style={
                   playGame?.kind === 'ball'
@@ -908,13 +1064,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 <button
                   type="button"
                   onClick={handleTapPet}
-                  aria-label={
-                    activePet.stage === 'egg'
-                      ? 'Tap egg gently to help it hatch'
-                      : isAsleep
-                        ? `Wake up ${activePet.name}`
-                        : `Pet ${activePet.name}`
-                  }
+                  aria-label={`Interact with ${activePet.name}`}
                   className={`group relative flex items-center justify-center rounded-full focus:outline-none ${animClass}`}
                 >
                   <PetIllustration
@@ -922,35 +1072,26 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                     stage={activePet.stage}
                     palette={activePet.palette}
                     pattern={activePet.pattern}
+                    keepsake={activePet.keepsake}
                     eggTaps={activePet.eggTaps}
                     mood={displayMood}
-                    className="h-52 w-52 transition-transform group-active:scale-95 sm:h-60 sm:w-60"
+                    className="h-52 w-52 transition-transform group-active:scale-95 sm:h-56 sm:w-56"
                   />
                 </button>
 
-                {/* Cute Treat / Water Bowl Prop Overlay */}
-                {propOverlay === 'treat' && (
+                {propOverlay && (
                   <div
                     aria-hidden="true"
                     className="animate-gentle-pop pointer-events-none absolute bottom-4 right-2 flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-honey/40 bg-card/95 text-2xl shadow-md"
                   >
-                    🍪
-                  </div>
-                )}
-                {propOverlay === 'water' && (
-                  <div
-                    aria-hidden="true"
-                    className="animate-gentle-pop pointer-events-none absolute bottom-4 left-2 flex h-12 w-12 items-center justify-center rounded-2xl border border-teal-deep/30 bg-card/95 text-2xl shadow-md"
-                  >
-                    💧
+                    {propOverlay}
                   </div>
                 )}
               </div>
 
-              {/* Warm Cozy Status Caption */}
               <div
                 role="status"
-                className={`mt-1 max-w-lg rounded-2xl px-4 py-2 text-center text-sm font-semibold backdrop-blur-sm ${
+                className={`mt-1 max-w-lg rounded-2xl px-4 py-2 text-center text-xs font-semibold backdrop-blur-sm sm:text-sm ${
                   isAsleep
                     ? 'bg-ink/40 text-white'
                     : 'bg-card/88 text-ink shadow-2xs'
@@ -960,58 +1101,37 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
               </div>
             </div>
 
-            {/* Care States & Bond / Growth Bar Strip */}
+            {/* Bottom Habitat Strip: Coat, Favorite Treat, Ribbons & Bond Bar */}
             <div className="relative z-10 border-t border-oak/70 bg-card/95 px-5 py-3.5">
               <div className="flex flex-wrap items-center justify-between gap-3">
-                {/* Gentle Positive Care States (Zero Decay) */}
-                {activePet.stage !== 'egg' ? (
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    <span
-                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
-                        activePet.care.fed
-                          ? 'bg-meadow-soft text-meadow'
-                          : 'bg-amber-soft text-amber-honey'
-                      }`}
-                    >
-                      {activePet.care.fed ? 'Full & Happy' : 'Ready for Snack'}
-                    </span>
-                    <span
-                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
-                        activePet.care.watered
-                          ? 'bg-teal-soft text-teal-deep'
-                          : 'bg-linen text-ink-muted'
-                      }`}
-                    >
-                      {activePet.care.watered ? 'Refreshed' : 'Ready for Water'}
-                    </span>
-                    <span
-                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
-                        activePet.care.played
-                          ? 'bg-orchid-soft text-orchid'
-                          : 'bg-linen text-ink-muted'
-                      }`}
-                    >
-                      {activePet.care.played ? 'Content' : 'Playful'}
-                    </span>
-                    <span
-                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
-                        isAsleep
-                          ? 'bg-indigo-ink-soft text-indigo-ink'
-                          : 'bg-linen text-ink-muted'
-                      }`}
-                    >
-                      {isAsleep ? 'Cozy Nap' : 'Awake'}
-                    </span>
-                  </div>
-                ) : (
-                  <span className="text-xs font-bold text-meadow">
-                    Tap the cozy egg {EGG_HATCH_TAPS - activePet.eggTaps} more{' '}
-                    {EGG_HATCH_TAPS - activePet.eggTaps === 1 ? 'time' : 'times'}{' '}
-                    to hatch!
+                <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold">
+                  <span className="rounded-full bg-linen px-2.5 py-1 text-ink-muted">
+                    {PATTERN_META[activePet.pattern].label}
                   </span>
-                )}
+                  {activePet.stage !== 'egg' && (
+                    <span className="rounded-full bg-amber-soft px-2.5 py-1 text-ink">
+                      Fav Treat:{' '}
+                      {activePet.discoveredFavoriteTreat
+                        ? SPECIES_META[activePet.species].favoriteTreat
+                        : '? (Try snacks!)'}
+                    </span>
+                  )}
+                  {activePet.keepsake && (
+                    <span className="rounded-full bg-orchid-soft px-2.5 py-1 text-orchid">
+                      {KEEPSAKE_META[activePet.keepsake].label}
+                    </span>
+                  )}
+                  {activePet.ribbons.map((r) => (
+                    <span
+                      key={r}
+                      title={RIBBON_META[r].label}
+                      className="rounded-full bg-emerald-soft px-2 py-1 text-emerald"
+                    >
+                      {RIBBON_META[r].emoji} {RIBBON_META[r].label}
+                    </span>
+                  ))}
+                </div>
 
-                {/* Bond & Growth Progress */}
                 {growth && (
                   <div className="flex min-w-[200px] flex-1 items-center justify-end gap-3">
                     <div className="text-right">
@@ -1037,7 +1157,7 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
             </div>
           </section>
 
-          {/* Large Tactile Bottom Care Action Buttons */}
+          {/* Bottom Tactile Care Bar */}
           {activePet.stage === 'egg' ? (
             <button
               type="button"
@@ -1054,31 +1174,38 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
               <button
                 type="button"
                 disabled={isAsleep}
-                onClick={handleFeed}
-                className="flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border border-oak bg-card px-2 py-2 text-xs font-bold text-ink shadow-2xs transition hover:border-amber-honey hover:bg-amber-soft/65 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-45 sm:text-sm"
+                onClick={() => {
+                  setShowTricks(false);
+                  setShowPantry((prev) => !prev);
+                }}
+                className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] disabled:opacity-45 sm:text-sm ${
+                  showPantry
+                    ? 'border-amber-honey bg-amber-soft text-ink'
+                    : 'border-oak bg-card text-ink hover:border-amber-honey'
+                }`}
               >
                 <Cookie className="h-5 w-5 text-amber-honey" />
-                <span>Feed</span>
+                <span>Pantry ({totalPantryTreats})</span>
               </button>
 
               <button
                 type="button"
-                disabled={isAsleep}
+                disabled={isAsleep || activePet.care.watered}
                 onClick={handleWater}
-                className="flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border border-oak bg-card px-2 py-2 text-xs font-bold text-ink shadow-2xs transition hover:border-teal-deep hover:bg-teal-soft/65 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-45 sm:text-sm"
+                className="flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border border-oak bg-card px-2 py-2 text-xs font-bold text-ink shadow-2xs transition hover:border-teal-deep hover:bg-teal-soft/65 active:scale-[0.97] disabled:opacity-45 sm:text-sm"
               >
                 <Droplets className="h-5 w-5 text-teal-deep" />
-                <span>Water</span>
+                <span>{activePet.care.watered ? 'Refreshed' : 'Water'}</span>
               </button>
 
               <button
                 type="button"
-                disabled={isAsleep}
+                disabled={isAsleep || activePet.pawsLeft <= 0}
                 onClick={handleStartPlay}
-                className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-45 sm:text-sm ${
+                className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] disabled:opacity-45 sm:text-sm ${
                   playGame
                     ? 'border-meadow bg-meadow text-white'
-                    : 'border-oak bg-card text-ink hover:border-meadow hover:bg-meadow-soft/65'
+                    : 'border-oak bg-card text-ink hover:border-meadow'
                 }`}
               >
                 <Sparkles
@@ -1092,12 +1219,13 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
                 disabled={isAsleep}
                 onClick={() => {
                   setPlayGame(null);
+                  setShowPantry(false);
                   setShowTricks((prev) => !prev);
                 }}
-                className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-45 sm:text-sm ${
+                className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] disabled:opacity-45 sm:text-sm ${
                   showTricks
-                    ? 'border-amber-honey bg-amber-soft text-ink ring-2 ring-amber-glow/45'
-                    : 'border-oak bg-card text-ink hover:border-amber-honey hover:bg-amber-soft/65'
+                    ? 'border-amber-honey bg-amber-soft text-ink'
+                    : 'border-oak bg-card text-ink hover:border-amber-honey'
                 }`}
               >
                 <Award className="h-5 w-5 text-amber-honey" />
@@ -1106,36 +1234,100 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
 
               <button
                 type="button"
-                onClick={handleToggleSleep}
+                onClick={handleToggleSanctuarySleep}
                 className={`flex min-h-[68px] flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2 text-xs font-bold shadow-2xs transition active:scale-[0.97] sm:text-sm ${
                   isAsleep
-                    ? 'border-indigo-ink bg-indigo-ink text-white hover:bg-indigo-ink-hover'
-                    : 'border-oak bg-card text-ink hover:border-indigo-ink hover:bg-indigo-ink-soft/65'
+                    ? 'border-amber-honey bg-amber-honey text-white'
+                    : activePet.pawsLeft === 0
+                      ? 'ps-hint-pulse border-indigo-ink bg-indigo-ink text-white'
+                      : 'border-oak bg-card text-ink hover:border-indigo-ink'
                 }`}
               >
                 {isAsleep ? (
                   <>
-                    <Sun className="h-5 w-5 text-amber-glow" />
-                    <span>Wake Up</span>
+                    <Sun className="h-5 w-5" />
+                    <span>Wake to Day {store.sanctuaryDay + 1}</span>
                   </>
                 ) : (
                   <>
-                    <Moon className="h-5 w-5 text-indigo-ink" />
-                    <span>Sleep</span>
+                    <Moon
+                      className={`h-5 w-5 ${
+                        activePet.pawsLeft === 0 ? 'text-amber-glow' : 'text-indigo-ink'
+                      }`}
+                    />
+                    <span>Starlight Nap</span>
                   </>
                 )}
               </button>
             </div>
           )}
 
-          {/* Tricks Drawer */}
+          {/* 4-Treat Pantry Jar Drawer */}
+          {showPantry && activePet.stage !== 'egg' && (
+            <div className="animate-fade-up rounded-3xl border border-oak bg-card p-4 shadow-xs">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <span className="font-serif text-base font-bold text-ink">
+                  Meadow Pantry Jar · Pick a Snack for {activePet.name}
+                </span>
+                {store.foragesLeftToday > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setShowForage(true)}
+                    className="rounded-xl bg-meadow-soft px-3 py-1 text-xs font-bold text-meadow hover:bg-meadow hover:text-white"
+                  >
+                    + Forage More in Clover
+                  </button>
+                )}
+              </div>
+              <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+                {TREAT_ORDER.map((tId) => {
+                  const stock = store.pantry[tId] ?? 0;
+                  const meta = TREAT_META[tId];
+                  const isKnownFav =
+                    activePet.discoveredFavoriteTreat &&
+                    SPECIES_META[activePet.species].favoriteTreatId === tId;
+
+                  return (
+                    <button
+                      key={tId}
+                      type="button"
+                      disabled={
+                        stock <= 0 ||
+                        activePet.care.fed ||
+                        activePet.pawsLeft <= 0
+                      }
+                      onClick={() => handleFeedTreat(tId)}
+                      className={`flex flex-col items-center rounded-2xl border p-3 text-center transition active:scale-95 disabled:opacity-45 ${
+                        isKnownFav
+                          ? 'border-amber-honey bg-amber-soft/75'
+                          : 'border-oak bg-card-warm/70 hover:border-meadow'
+                      }`}
+                    >
+                      <span className="text-2xl">{meta.emoji}</span>
+                      <span className="mt-1 text-xs font-bold text-ink">
+                        {meta.name}
+                      </span>
+                      <span className="mt-0.5 text-[11px] font-semibold text-ink-muted">
+                        {stock} in jar {isKnownFav ? '· ★ Favorite!' : ''}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* Simon-Says Rhythm Tricks & Talent Ribbons Drawer */}
           {showTricks && activePet.stage !== 'egg' && (
             <TricksDrawer
               petName={activePet.name}
               learnedTricks={activePet.tricks}
+              earnedRibbons={activePet.ribbons}
               isAsleep={isAsleep}
+              pawsLeft={activePet.pawsLeft}
               disabled={Boolean(playGame)}
-              onPerformOrTeach={handlePerformOrTeachTrick}
+              onAnimateStep={handleAnimateTrickStep}
+              onCompleteTrickAction={handleCompleteTrickRoutine}
             />
           )}
         </div>
@@ -1147,6 +1339,13 @@ export function PocketMenagerieGame({ onBackToShelf }: GameViewProps) {
           activePets={store.activePets}
           onAdoptEgg={handleAdoptEgg}
           onClose={() => setShowFindEgg(false)}
+        />
+      )}
+
+      {showForage && (
+        <ForageModal
+          onFinishForage={handleFinishForage}
+          onClose={() => setShowForage(false)}
         />
       )}
 

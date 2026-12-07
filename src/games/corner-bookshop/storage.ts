@@ -2,17 +2,22 @@ import type { GameCardMeta } from '../../types/game';
 import { BOOKSHOP_WORLD, buildDailyVisitorQueue } from './engine';
 import type { BookshopStorageState } from './types';
 
-const STORAGE_KEY = 'game-shelf:corner-bookshop:v1';
+const STORAGE_KEY = 'game-shelf:corner-bookshop:v2';
 
 function createDefaultState(): BookshopStorageState {
   const initialQueue = buildDailyVisitorQueue(1, {});
   return {
     day: 1,
-    coins: 12, // A cozy little till of starter coins
+    dayPhase: 'morning-prep',
+    coins: 15,
     totalServed: 0,
     purchasedUpgrades: [],
     customerProgress: {},
     todayQueue: initialQueue,
+    todayShelfIds: [],
+    todayBrewedTeas: ['earl-grey', 'chamomile'],
+    usedCatHintToday: false,
+    usedLadderToday: false,
     todayIndex: 0,
     todayCoinsEarned: 0,
     todayHighlights: [],
@@ -21,7 +26,9 @@ function createDefaultState(): BookshopStorageState {
 
 export function loadBookshopState(): BookshopStorageState {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      window.localStorage.getItem('game-shelf:corner-bookshop:v1');
     if (!raw) return createDefaultState();
     const parsed = JSON.parse(raw) as Partial<BookshopStorageState>;
     const defaults = createDefaultState();
@@ -35,9 +42,16 @@ export function loadBookshopState(): BookshopStorageState {
       Array.isArray(parsed.todayQueue) && parsed.todayQueue.length === 3
         ? parsed.todayQueue
         : buildDailyVisitorQueue(day, customerProgress);
+    const todayShelfIds = Array.isArray(parsed.todayShelfIds)
+      ? parsed.todayShelfIds
+      : [];
 
     return {
       day,
+      dayPhase:
+        parsed.dayPhase === 'open' && todayShelfIds.length > 0
+          ? 'open'
+          : 'morning-prep',
       coins: typeof parsed.coins === 'number' ? parsed.coins : defaults.coins,
       totalServed: Number(parsed.totalServed) || 0,
       purchasedUpgrades: Array.isArray(parsed.purchasedUpgrades)
@@ -45,6 +59,14 @@ export function loadBookshopState(): BookshopStorageState {
         : [],
       customerProgress,
       todayQueue,
+      todayShelfIds,
+      todayBrewedTeas:
+        Array.isArray(parsed.todayBrewedTeas) &&
+        parsed.todayBrewedTeas.length > 0
+          ? parsed.todayBrewedTeas
+          : defaults.todayBrewedTeas,
+      usedCatHintToday: Boolean(parsed.usedCatHintToday),
+      usedLadderToday: Boolean(parsed.usedLadderToday),
       todayIndex:
         typeof parsed.todayIndex === 'number'
           ? Math.max(0, Math.min(3, parsed.todayIndex))
@@ -77,7 +99,7 @@ export function getBookshopCardMeta(): GameCardMeta | null {
     const totalUpgrades = BOOKSHOP_WORLD.upgrades.length;
     return {
       primary: `Day ${state.day} · ${state.coins} Cozy Coins`,
-      secondary: `${state.purchasedUpgrades.length}/${totalUpgrades} shop upgrades · ${state.totalServed} regulars served`,
+      secondary: `${state.purchasedUpgrades.length}/${totalUpgrades} perk upgrades · ${state.totalServed} regulars served`,
     };
   } catch {
     return null;

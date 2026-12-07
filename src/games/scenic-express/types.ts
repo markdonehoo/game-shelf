@@ -51,6 +51,25 @@ export interface PassengerVignette {
   choices: [VignetteChoice, VignetteChoice];
 }
 
+export interface PassengerFavor {
+  id: string;
+  routeId: ScenicRouteId;
+  targetStopId: string;
+  itemTitle: string;
+  requestText: string;
+  thankYouNote: string;
+  sealTitle: string;
+}
+
+export interface GlidingWindowSighting {
+  sighting: RouteSighting;
+  /** Vertical lane percentage inside the window pane (22..72) */
+  topPct: number;
+  /** Progress window [startPct, endPct] within 0..100 ride progress */
+  enterAt: number;
+  exitAt: number;
+}
+
 export interface ScenicExpressDataset {
   routes: ScenicRoute[];
   vignettes: PassengerVignette[];
@@ -62,4 +81,8 @@ export interface ScenicExpressStorageState {
   stampedStopIds: string[];
   spottedSightingIds: string[];
   seenVignetteIds: string[];
+  /** Active passenger favor ID per route (if accepted in Dining Car) */
+  activeFavorByRoute: Partial<Record<ScenicRouteId, string>>;
+  /** Completed passenger favor IDs (unlocks Golden Pullman Seals) */
+  completedFavorIds: string[];
 }

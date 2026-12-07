@@ -1,6 +1,6 @@
 import { CheckCircle2, Coins, Sparkles } from 'lucide-react';
 import { BOOKSHOP_WORLD } from '../engine';
-import type { ShopUpgradeId } from '../types';
+import { UPGRADE_PERK_LABELS, type ShopUpgradeId } from '../types';
 
 interface ShopUpgradesPanelProps {
   coins: number;
@@ -20,12 +20,12 @@ export function ShopUpgradesPanel({
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h3 className="font-serif text-2xl font-bold text-ink">
-            Shop Upgrades ({purchasedUpgrades.length}/
+            Shop Upgrades &amp; Cozy Perks ({purchasedUpgrades.length}/
             {BOOKSHOP_WORLD.upgrades.length})
           </h3>
           <p className="text-sm text-ink-muted">
-            Every permanent upgrade immediately appears inside your bookshop
-            scene above.
+            Every upgrade visibly transforms your bookshop scene AND unlocks a
+            permanent shopkeeping perk!
           </p>
         </div>
         <div className="inline-flex items-center gap-1.5 rounded-2xl border border-amber-honey/35 bg-amber-soft px-3.5 py-2 text-sm font-extrabold text-ink">
@@ -56,7 +56,7 @@ export function ShopUpgradesPanel({
                   {owned ? (
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-soft px-2.5 py-0.5 text-xs font-bold text-emerald">
                       <CheckCircle2 className="h-3.5 w-3.5" />
-                      Placed
+                      Active
                     </span>
                   ) : (
                     <span className="inline-flex items-center gap-1 rounded-full border border-amber-honey/35 bg-amber-soft px-2.5 py-0.5 text-xs font-extrabold text-ink">
@@ -65,8 +65,11 @@ export function ShopUpgradesPanel({
                     </span>
                   )}
                 </div>
-                <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
+                <p className="mt-1 text-xs leading-relaxed text-ink-muted">
                   {up.description}
+                </p>
+                <p className="mt-2 rounded-xl bg-card/85 px-2.5 py-1.5 text-[11px] font-extrabold text-walnut">
+                  ✨ {UPGRADE_PERK_LABELS[up.id]}
                 </p>
               </div>
 
@@ -80,7 +83,7 @@ export function ShopUpgradesPanel({
                   <Sparkles className="h-3.5 w-3.5" />
                   <span>
                     {canAfford
-                      ? `Buy & Place (${up.cost} Coins)`
+                      ? `Buy & Unlock Perk (${up.cost} Coins)`
                       : `Need ${up.cost - coins} more coins`}
                   </span>
                 </button>

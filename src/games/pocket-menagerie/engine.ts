@@ -1,19 +1,19 @@
 import {
+  MAX_DAILY_PAWS,
   PATTERN_ORDER,
   SPECIES_ORDER,
   STAGE_THRESHOLDS,
+  type AdultKeepsake,
   type ArchivedPet,
+  type CareAffinity,
   type CoatPattern,
   type GrowthStage,
   type HybridSpecies,
   type MenageriePet,
+  type PetCraving,
   type PetPalette,
 } from './types';
 
-/**
- * Curated harmonious 2-color cozy palettes (warm creams, cinnamon, sage,
- * sky blue, soft lilac, honey gold, slate, berry — zero clashing neons).
- */
 export const COZY_PALETTES: readonly PetPalette[] = [
   {
     id: 'cream-cinnamon',
@@ -144,16 +144,6 @@ export const CUTE_NAMES: readonly string[] = [
   'Puffin',
   'Turnip',
   'Chai',
-  'Poppy',
-  'Tansy',
-  'Cinnamon',
-  'Fern',
-  'Honeydew',
-  'Bumble',
-  'Noodle',
-  'Lark',
-  'Brioche',
-  'Dandelion',
 ];
 
 function randomItem<T>(list: readonly T[]): T {
@@ -170,6 +160,32 @@ export function pickRandomSpecies(): HybridSpecies {
   return randomItem(SPECIES_ORDER);
 }
 
+export function rollNextCraving(
+  care: MenageriePet['care'],
+  exclude?: PetCraving
+): PetCraving {
+  const candidates: PetCraving[] = ['cuddle', 'trick'];
+  if (!care.fed) candidates.push('treat');
+  if (!care.watered) candidates.push('water');
+  if (!care.played) candidates.push('play');
+
+  const filtered = exclude
+    ? candidates.filter((c) => c !== exclude)
+    : candidates;
+  return randomItem(filtered.length > 0 ? filtered : candidates);
+}
+
+export function resolveAdultKeepsake(affinity: CareAffinity): AdultKeepsake {
+  const entries: [AdultKeepsake, number][] = [
+    ['kerchief', affinity.foodie],
+    ['satchel', affinity.playful],
+    ['medallion', affinity.acrobat],
+    ['flower-crown', affinity.cuddler],
+  ];
+  entries.sort((a, b) => b[1] - a[1]);
+  return entries[0][0];
+}
+
 export function createFoundEgg(
   speciesChoice: HybridSpecies | 'surprise',
   existingPalettes: string[] = []
@@ -177,7 +193,6 @@ export function createFoundEgg(
   const species =
     speciesChoice === 'surprise' ? pickRandomSpecies() : speciesChoice;
 
-  // Prefer a palette not currently held by active pets so the roster stays colorful
   const freshPalettes = COZY_PALETTES.filter(
     (p) => !existingPalettes.includes(p.id)
   );
@@ -195,6 +210,11 @@ export function createFoundEgg(
     palette,
     pattern,
     bond: 0,
+    pawsLeft: MAX_DAILY_PAWS,
+    craving: 'treat',
+    discoveredFavoriteTreat: false,
+    affinity: { foodie: 0, playful: 0, acrobat: 0, cuddler: 0 },
+    ribbons: [],
     tricks: [],
     care: {
       fed: false,
@@ -250,7 +270,7 @@ export function getGrowthProgress(pet: MenageriePet): {
     return {
       percent: pct,
       label: `Bond ${pet.bond} / ${STAGE_THRESHOLDS.adult}`,
-      nextStageLabel: 'Grows to Adult',
+      nextStageLabel: 'Grows to Adult + Keepsake',
     };
   }
   return {
@@ -269,6 +289,8 @@ export function archivePetToMemoryBook(pet: MenageriePet): ArchivedPet {
     palette: pet.palette,
     pattern: pet.pattern,
     bond: pet.bond,
+    keepsake: pet.keepsake,
+    ribbons: [...pet.ribbons],
     tricks: [...pet.tricks],
     adoptedAt: pet.adoptedAt,
     releasedAt: Date.now(),
