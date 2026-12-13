@@ -1,6 +1,22 @@
 import type { ComponentType } from 'react';
 
 export type GameStatus = 'playable' | 'coming-soon';
+
+export type ShelfCategoryId =
+  | 'wordplay'
+  | 'logic-cards'
+  | 'stories-history'
+  | 'cozy-sims'
+  | 'party';
+
+export type ShelfFilterTagId =
+  | 'quick-5-min'
+  | 'relaxing'
+  | 'regency-lit'
+  | 'us-history'
+  | 'mystery-deduction'
+  | 'collectibles'
+  | 'pass-and-play';
 export type GameAccent =
   | 'amber'
   | 'teal'
@@ -41,6 +57,8 @@ export interface GameDefinition {
   status: GameStatus;
   accent: GameAccent;
   tags: string[];
+  category?: ShelfCategoryId;
+  filterTags?: ShelfFilterTagId[];
   Artwork: ComponentType<{ className?: string }>;
   Component?: ComponentType<GameViewProps>;
   getCardMeta?: () => GameCardMeta | null;

@@ -37,3 +37,48 @@ export function loadAppSettings(): AppSettings {
 export function saveAppSettings(settings: AppSettings): void {
   writeStorage('settings', settings);
 }
+
+export interface ShelfPreferences {
+  favoriteGameIds: string[];
+  recentGameIds: string[];
+  quickShelfCollapsed: boolean;
+}
+
+const DEFAULT_SHELF_PREFS: ShelfPreferences = {
+  favoriteGameIds: [],
+  recentGameIds: [],
+  quickShelfCollapsed: false,
+};
+
+export function loadShelfPreferences(): ShelfPreferences {
+  const stored = readStorage<Partial<ShelfPreferences>>('shelf-prefs', {});
+  return {
+    favoriteGameIds: Array.isArray(stored.favoriteGameIds)
+      ? stored.favoriteGameIds
+      : DEFAULT_SHELF_PREFS.favoriteGameIds,
+    recentGameIds: Array.isArray(stored.recentGameIds)
+      ? stored.recentGameIds
+      : DEFAULT_SHELF_PREFS.recentGameIds,
+    quickShelfCollapsed: Boolean(stored.quickShelfCollapsed),
+  };
+}
+
+export function saveShelfPreferences(prefs: ShelfPreferences): void {
+  writeStorage('shelf-prefs', prefs);
+}
+
+export function recordRecentlyPlayedGame(
+  prefs: ShelfPreferences,
+  gameId: string
+): ShelfPreferences {
+  const deduped = [
+    gameId,
+    ...prefs.recentGameIds.filter((id) => id !== gameId),
+  ].slice(0, 8);
+  const next: ShelfPreferences = {
+    ...prefs,
+    recentGameIds: deduped,
+  };
+  saveShelfPreferences(next);
+  return next;
+}

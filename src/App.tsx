@@ -5,16 +5,23 @@ import { BuyMeACoffeeFooter } from './components/BuyMeACoffeeFooter';
 import { GAME_REGISTRY, getGameById } from './games/gameRegistry';
 import {
   loadAppSettings,
+  loadShelfPreferences,
   readStorage,
+  recordRecentlyPlayedGame,
   saveAppSettings,
+  saveShelfPreferences,
   writeStorage,
   type AppSettings,
+  type ShelfPreferences,
 } from './lib/storage';
 
 const ACTIVE_GAME_KEY = 'active-game-id';
 
 export function App() {
   const [settings, setSettings] = useState<AppSettings>(() => loadAppSettings());
+  const [shelfPrefs, setShelfPrefs] = useState<ShelfPreferences>(() =>
+    loadShelfPreferences()
+  );
   const [activeGameId, setActiveGameId] = useState<string | null>(() => {
     const saved = readStorage<string | null>(ACTIVE_GAME_KEY, null);
     if (!saved) return null;
@@ -53,9 +60,36 @@ export function App() {
   const handleSelectGame = (gameId: string) => {
     const found = getGameById(gameId);
     if (found && found.status === 'playable' && found.Component) {
+      setShelfPrefs((prev) => recordRecentlyPlayedGame(prev, gameId));
       setActiveGameId(gameId);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
+  };
+
+  const handleToggleFavoriteGame = (gameId: string) => {
+    setShelfPrefs((prev) => {
+      const exists = prev.favoriteGameIds.includes(gameId);
+      const nextFavs = exists
+        ? prev.favoriteGameIds.filter((id) => id !== gameId)
+        : [gameId, ...prev.favoriteGameIds];
+      const next: ShelfPreferences = {
+        ...prev,
+        favoriteGameIds: nextFavs,
+      };
+      saveShelfPreferences(next);
+      return next;
+    });
+  };
+
+  const handleToggleQuickShelfCollapsed = () => {
+    setShelfPrefs((prev) => {
+      const next: ShelfPreferences = {
+        ...prev,
+        quickShelfCollapsed: !prev.quickShelfCollapsed,
+      };
+      saveShelfPreferences(next);
+      return next;
+    });
   };
 
   const handleBackToShelf = () => {
@@ -77,7 +111,15 @@ export function App() {
       {activeGame && ActiveGameComponent ? (
         <ActiveGameComponent onBackToShelf={handleBackToShelf} />
       ) : (
-        <HomeShelf games={[...GAME_REGISTRY]} onSelectGame={handleSelectGame} />
+        <HomeShelf
+          games={[...GAME_REGISTRY]}
+          onSelectGame={handleSelectGame}
+          favoriteGameIds={shelfPrefs.favoriteGameIds}
+          recentGameIds={shelfPrefs.recentGameIds}
+          quickShelfCollapsed={shelfPrefs.quickShelfCollapsed}
+          onToggleFavoriteGame={handleToggleFavoriteGame}
+          onToggleQuickShelfCollapsed={handleToggleQuickShelfCollapsed}
+        />
       )}
 
       <BuyMeACoffeeFooter />

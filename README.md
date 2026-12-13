@@ -11,7 +11,7 @@ A cozy, **100% offline-first** collection of 21 calm touchscreen word, logic, ta
 - **Zero Timers, Zero Ads, Zero Guilt:** No countdown stress, no paywalls, and no real-time decay penalties. Virtual pets and windowsill plants stay patient and happy whether you check in five times a day or once a month.
 - **100% Offline Progressive Web App (PWA):** All fonts (`Fraunces` & `Plus Jakarta Sans`), SVG artwork, maps, lexicons, story trees, and solver-verified puzzle packs are bundled locally and precached by a Workbox service worker—zero external API calls required.
 - **Surface Touchscreen & Keyboard Friendly:** Generous touch targets, drag-to-paint and pointer-stylus support, smart one-tap card moves, a global **Large Text** toggle in the top bar, and full physical keyboard shortcuts.
-- **Automatic Local Persistence:** Every active board, note, sketchbook, and completed milestone is saved automatically in `localStorage` on your device—even closing mid-hand on an airplane preserves your exact spot.
+- **Automatic Local Persistence & Organized Shelves:** Every active board, note, sketchbook, and completed milestone is saved automatically in `localStorage`—organized across **5 wooden shelves** (*Wordplay*, *Logic & Cards*, *Stories & History*, *Cozy Sims*, and *Party*) with `★` pinned Favorites, a *Continue Playing* top shelf, and clickable mood/theme filter tags.
 
 ---
 
@@ -95,8 +95,8 @@ All puzzle packs and branching story graphs are pre-generated and committed unde
 
 Every game is a self-contained module under `src/games/<game-id>/` implementing `GameDefinition` (`src/types/game.ts`):
 
-1. Create `src/games/<game-id>/index.tsx` exporting a `GameDefinition` object (`id`, `title`, `subtitle`, `description`, `status: 'playable'`, `accent`, `tags`, `Artwork`, `Component`, and optional `getCardMeta`).
-2. Add your exported game definition to `GAME_REGISTRY` in `src/games/gameRegistry.ts`.
+1. Create `src/games/<game-id>/index.tsx` exporting a `GameDefinition` object (`id`, `title`, `subtitle`, `description`, `status: 'playable'`, `accent`, `tags`, optional `category` & `filterTags`, `Artwork`, `Component`, and optional `getCardMeta`).
+2. Add your exported game definition to `GAME_REGISTRY` in `src/games/gameRegistry.ts` (and optionally fine-tune its shelf placement in `src/games/shelfCatalog.ts`).
 3. Run `npm run build`—the Home Shelf automatically renders its box cover, accent spine, live progress badge, and offline PWA cache!
 
 ---
